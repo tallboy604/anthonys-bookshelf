@@ -165,6 +165,71 @@ export function getRatingTier(rating, ratingLabel) {
 }
 
 /**
+ * Extracts major literary award badges (winners only, ignoring finalists/shortlists/nominees)
+ * for Nobel, Pulitzer, Booker, and National Book Award.
+ * @param {string | undefined | null} awardsStr
+ * @returns {Array<{ key: string, shortLabel: string, name: string, badgeClass: string }>}
+ */
+export function getMajorAwards(awardsStr) {
+  const raw = String(awardsStr || '').trim();
+  if (!raw) return [];
+
+  const clauses = [];
+  let current = '';
+  let depth = 0;
+  for (const ch of raw) {
+    if (ch === '(') depth += 1;
+    else if (ch === ')') depth = Math.max(0, depth - 1);
+
+    if (ch === ',' && depth === 0) {
+      if (current.trim()) clauses.push(current.trim());
+      current = '';
+    } else {
+      current += ch;
+    }
+  }
+  if (current.trim()) clauses.push(current.trim());
+
+  const found = new Map();
+  for (const clause of clauses) {
+    const lower = clause.toLowerCase();
+    if (/\b(finalist|shortlist|longlist|nominee)\b/.test(lower)) continue;
+
+    if (lower.includes('nobel prize') && !found.has('nobel')) {
+      found.set('nobel', {
+        key: 'nobel',
+        shortLabel: 'N',
+        name: 'Nobel Prize in Literature',
+        badgeClass: 'award-nobel'
+      });
+    } else if (lower.includes('pulitzer prize') && !found.has('pulitzer')) {
+      found.set('pulitzer', {
+        key: 'pulitzer',
+        shortLabel: 'P',
+        name: 'Pulitzer Prize',
+        badgeClass: 'award-pulitzer'
+      });
+    } else if (lower.includes('booker prize') && !found.has('booker')) {
+      found.set('booker', {
+        key: 'booker',
+        shortLabel: 'B',
+        name: lower.includes('international booker') ? 'International Booker Prize' : 'Booker Prize',
+        badgeClass: 'award-booker'
+      });
+    } else if (lower.includes('national book award') && !found.has('nba')) {
+      found.set('nba', {
+        key: 'nba',
+        shortLabel: 'NBA',
+        name: 'National Book Award',
+        badgeClass: 'award-nba'
+      });
+    }
+  }
+
+  return [...found.values()];
+}
+
+/**
  * Determines relative luminance (0..1) for hex colors to guarantee high contrast.
  * @param {string} hex
  * @returns {number}
@@ -342,6 +407,7 @@ export function normalizeBook(raw, index) {
     format: String(raw.format || 'paperback').toLowerCase(),
     publisher: raw.publisher ? String(raw.publisher).trim() : '',
     awards: raw.awards ? String(raw.awards).trim() : '',
+    majorAwards: getMajorAwards(raw.awards),
     dateRead: raw.dateRead ? String(raw.dateRead).trim() : '',
     dateReadDisplay: formatDateReadText(raw.dateRead ? String(raw.dateRead).trim() : ''),
     finishedInfo: formatRelativeDateFinished(raw.dateRead ? String(raw.dateRead).trim() : ''),

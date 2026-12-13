@@ -189,11 +189,12 @@ body {
 }
 
 .spine-legend {
+  margin-top: 10px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
-  font-size: 0.8rem;
+  gap: 8px 12px;
+  font-size: 0.78rem;
   color: var(--ink-secondary);
 }
 
@@ -203,10 +204,21 @@ body {
   gap: 6px;
 }
 
-.legend-tier-sample {
+.legend-ratings,
+.legend-awards {
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+
+.legend-sep {
+  color: var(--ink-muted);
+}
+
+.legend-pair,
+.legend-award-pair {
   display: inline-flex;
   align-items: center;
-  gap: 3px;
+  gap: 5px;
 }
 
 /* ==========================================================================
@@ -690,17 +702,191 @@ body {
   color: #fef2f2;
 }
 
-/* Tier Rating Pill Overlaying the Bottom Edge of Shelf Cover */
-.shelf-rating-tier {
+/* Color-Coded Bookmark Ribbons (S=Purple, A=Green, B=Blue, C=Amber, D=Red, Read Unrated=Grey) */
+.rating-ribbon-badge {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 17px;
+  height: 26px;
+  filter:
+    drop-shadow(0 2px 3px rgba(0, 0, 0, 0.55))
+    drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35));
+}
+
+.rating-ribbon-badge svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.rating-ribbon-badge path {
+  fill: var(--ribbon-bg, #64748b);
+  stroke: none;
+}
+
+.rating-ribbon-letter {
   position: absolute;
-  bottom: 5px;
-  left: 50%;
-  transform: translateX(-50%);
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 5px;
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--ribbon-fg, #ffffff);
+  pointer-events: none;
+}
+
+.rating-ribbon-badge.is-micro {
+  width: 13px;
+  height: 19px;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.28));
+}
+
+.rating-ribbon-badge.is-micro .rating-ribbon-letter {
+  padding-bottom: 4px;
+  font-size: 0.5rem;
+}
+
+.rating-ribbon-badge.tier-s {
+  --ribbon-bg: #7c3aed;
+  --ribbon-fg: #faf5ff;
+}
+
+.rating-ribbon-badge.tier-a {
+  --ribbon-bg: #16a34a;
+  --ribbon-fg: #f0fdf4;
+}
+
+.rating-ribbon-badge.tier-b {
+  --ribbon-bg: #2563eb;
+  --ribbon-fg: #eff6ff;
+}
+
+.rating-ribbon-badge.tier-c {
+  --ribbon-bg: #d97706;
+  --ribbon-fg: #fffbeb;
+}
+
+.rating-ribbon-badge.tier-d {
+  --ribbon-bg: #dc2626;
+  --ribbon-fg: #fef2f2;
+}
+
+.rating-ribbon-badge.tier-unrated {
+  --ribbon-bg: #64748b;
+  --ribbon-fg: #f8fafc;
+}
+
+/* Bookmark Ribbon Overlaying Top-Left of Shelf Cover */
+.shelf-rating-ribbon {
+  position: absolute;
+  top: -4px;
+  left: 7px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   z-index: 5;
   pointer-events: none;
+}
+
+/* Differentiable Literary Award Seals (Nobel, Pulitzer, Booker, National Book Award) */
+.cover-award-badges {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 3px;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.cover-award-badges.is-log {
+  top: 4px;
+  right: 4px;
+  gap: 2px;
+}
+
+.award-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  border: 1.25px solid transparent;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
+  pointer-events: auto;
+}
+
+.award-badge.is-log {
+  width: 16px;
+  height: 16px;
+  font-size: 0.52rem;
+}
+
+.award-badge.is-micro {
+  width: 16px;
+  height: 16px;
+  font-size: 0.52rem;
+  box-shadow: none;
+}
+
+/* Nobel: Gold Coin Circle */
+.award-badge.award-nobel {
+  border-radius: 999px;
+  background: linear-gradient(145deg, #facc15 0%, #ca8a04 100%);
+  border-color: #fef08a;
+  color: #2b1a00;
+}
+
+/* Pulitzer: Crimson Rounded Square */
+.award-badge.award-pulitzer {
+  border-radius: 4px;
+  background: linear-gradient(145deg, #e11d48 0%, #9f1239 100%);
+  border-color: #fecdd3;
+  color: #fff1f2;
+}
+
+/* Booker: Teal Heraldic Shield */
+.award-badge.award-booker {
+  border-radius: 4px 4px 10px 10px;
+  background: linear-gradient(145deg, #0d9488 0%, #115e59 100%);
+  border-color: #99f6e4;
+  color: #f0fdfa;
+}
+
+/* National Book Award: Obsidian & Amber Banner Tag */
+.award-badge.award-nba {
+  width: auto;
+  min-width: 24px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 3px;
+  font-size: 0.52rem;
+  letter-spacing: 0.02em;
+  background: linear-gradient(145deg, #292524 0%, #0c0a09 100%);
+  border-color: #f59e0b;
+  color: #fbbf24;
+}
+
+.award-badge.award-nba.is-log,
+.award-badge.award-nba.is-micro {
+  width: auto;
+  min-width: 20px;
+  height: 15px;
+  padding: 0 3px;
+  font-size: 0.45rem;
 }
 
 /* ==========================================================================
@@ -1375,14 +1561,17 @@ body {
   }
 
   .intro-controls {
-    width: 100%;
-    justify-content: space-between;
-    gap: 8px;
+    width: auto;
   }
 
   .spine-legend {
-    font-size: 0.72rem;
-    gap: 8px;
+    margin-top: 8px;
+    font-size: 0.7rem;
+    gap: 5px 8px;
+  }
+
+  .legend-sep {
+    display: none;
   }
 
   .reading-log-tile {
@@ -1473,13 +1662,38 @@ body {
     height: 15px;
   }
 
-  .shelf-rating-tier {
-    bottom: 4px;
+  .shelf-rating-ribbon {
+    top: -3px;
+    left: 5px;
   }
 
-  .rating-tier-pill.is-compact {
-    padding: 1.5px 6px;
-    font-size: 0.58rem;
+  .rating-ribbon-badge {
+    width: 14px;
+    height: 21px;
+  }
+
+  .rating-ribbon-letter {
+    padding-bottom: 4px;
+    font-size: 0.52rem;
+  }
+
+  .cover-award-badges {
+    top: 3px;
+    right: 3px;
+    gap: 2px;
+  }
+
+  .award-badge {
+    width: 16px;
+    height: 16px;
+    font-size: 0.52rem;
+  }
+
+  .award-badge.award-nba {
+    min-width: 20px;
+    height: 14px;
+    padding: 0 3px;
+    font-size: 0.44rem;
   }
 
   .book-modal,

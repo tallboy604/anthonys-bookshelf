@@ -82,19 +82,59 @@
                 Reading Log
               </button>
             </div>
-
-            <!-- Quiet Indicator Key (Bookcase View) -->
-            <div class="spine-legend" x-show="activeView === 'shelf'" aria-label="Shelf indicator key">
-              <span class="legend-item">
-                <span class="legend-tier-sample" aria-hidden="true">
-                  <span class="rating-tier-pill is-micro tier-s">S</span>
-                  <span class="rating-tier-pill is-micro tier-a">A</span>
-                  <span class="rating-tier-pill is-micro tier-b">B</span>
-                </span>
-                <span>= Rating Tier</span>
-              </span>
-            </div>
           </div>
+        </div>
+
+        <!-- Quiet Indicator Key (Bookcase View) -->
+        <div class="spine-legend" x-show="activeView === 'shelf'" aria-label="Shelf indicator key">
+          <span class="legend-item legend-ratings">
+            <span class="legend-pair">
+              <span class="rating-ribbon-badge is-micro tier-s" aria-hidden="true">
+                <svg viewBox="0 0 18 28"><path d="M1.5 1.5 H16.5 V26.5 L9 20.5 L1.5 26.5 Z" /></svg>
+                <span class="rating-ribbon-letter">S</span>
+              </span>
+              <span>S - Masterpiece</span>
+            </span>
+            <span class="legend-pair">
+              <span class="rating-ribbon-badge is-micro tier-a" aria-hidden="true">
+                <svg viewBox="0 0 18 28"><path d="M1.5 1.5 H16.5 V26.5 L9 20.5 L1.5 26.5 Z" /></svg>
+                <span class="rating-ribbon-letter">A</span>
+              </span>
+              <span>A - Standout</span>
+            </span>
+            <span class="legend-pair">
+              <span class="rating-ribbon-badge is-micro tier-b" aria-hidden="true">
+                <svg viewBox="0 0 18 28"><path d="M1.5 1.5 H16.5 V26.5 L9 20.5 L1.5 26.5 Z" /></svg>
+                <span class="rating-ribbon-letter">B</span>
+              </span>
+              <span>B - Solid</span>
+            </span>
+            <span class="legend-pair">
+              <span class="rating-ribbon-badge is-micro tier-unrated" aria-hidden="true">
+                <svg viewBox="0 0 18 28"><path d="M1.5 1.5 H16.5 V26.5 L9 20.5 L1.5 26.5 Z" /></svg>
+              </span>
+              <span>Read (unrated)</span>
+            </span>
+          </span>
+          <span class="legend-sep" aria-hidden="true">·</span>
+          <span class="legend-item legend-awards">
+            <span class="legend-award-pair">
+              <span class="award-badge is-micro award-nobel" aria-hidden="true">N</span>
+              <span>Nobel</span>
+            </span>
+            <span class="legend-award-pair">
+              <span class="award-badge is-micro award-pulitzer" aria-hidden="true">P</span>
+              <span>Pulitzer</span>
+            </span>
+            <span class="legend-award-pair">
+              <span class="award-badge is-micro award-booker" aria-hidden="true">B</span>
+              <span>Booker</span>
+            </span>
+            <span class="legend-award-pair">
+              <span class="award-badge is-micro award-nba" aria-hidden="true">NBA</span>
+              <span>Nat'l Book</span>
+            </span>
+          </span>
         </div>
       </section>
 
@@ -301,19 +341,42 @@
                           <!-- Subtle spine hinge highlight & page-block edge -->
                           <span class="cover-hinge-sheen" aria-hidden="true"></span>
 
-                          <!-- Color-coded tier rating pill overlaying the bottom edge of the cover -->
+                          <!-- Differentiable Award Seals (Nobel, Pulitzer, Booker, National Book Award) -->
                           <span
-                            class="shelf-rating-tier"
-                            x-show="item.book.ratingTier !== null"
-                            aria-hidden="true"
+                            class="cover-award-badges"
+                            x-show="item.book.majorAwards.length > 0"
                           >
-                            <template x-if="item.book.ratingTier">
+                            <template x-for="award in item.book.majorAwards" :key="award.key">
                               <span
-                                class="rating-tier-pill is-compact"
-                                :class="item.book.ratingTier.tierClass"
-                                x-text="item.book.ratingTier.letter"
+                                class="award-badge"
+                                :class="award.badgeClass"
+                                :title="award.name"
+                                :aria-label="award.name"
+                                x-text="award.shortLabel"
                               ></span>
                             </template>
+                          </span>
+
+                          <!-- Color-coded bookmark ribbon at top-left (grey when read & unrated) -->
+                          <span
+                            class="shelf-rating-ribbon"
+                            x-show="item.book.read || item.book.ratingTier !== null"
+                            aria-hidden="true"
+                          >
+                            <span
+                              class="rating-ribbon-badge"
+                              :class="item.book.ratingTier ? item.book.ratingTier.tierClass : 'tier-unrated'"
+                            >
+                              <svg viewBox="0 0 18 28" aria-hidden="true">
+                                <path d="M1.5 1.5 H16.5 V26.5 L9 20.5 L1.5 26.5 Z" />
+                              </svg>
+                              <template x-if="item.book.ratingTier">
+                                <span
+                                  class="rating-ribbon-letter"
+                                  x-text="item.book.ratingTier.letter"
+                                ></span>
+                              </template>
+                            </span>
                           </span>
                         </button>
 
@@ -394,6 +457,19 @@
                   />
                 </template>
                 <span class="cover-hinge-sheen" aria-hidden="true"></span>
+                <span
+                  class="cover-award-badges is-log"
+                  x-show="book.majorAwards.length > 0"
+                >
+                  <template x-for="award in book.majorAwards" :key="award.key">
+                    <span
+                      class="award-badge is-log"
+                      :class="award.badgeClass"
+                      :title="award.name"
+                      x-text="award.shortLabel"
+                    ></span>
+                  </template>
+                </span>
               </div>
 
               <div class="log-tile-body">

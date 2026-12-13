@@ -14,11 +14,26 @@
     "translator": "",
     "genre": "Fantasy, Classics",
     "publisher": "Puffin Books",
-    "awards": "Carnegie Medal (1972), Guardian Children's Fiction Prize (1972)",
+    "awards": [
+      {
+        "award": "Carnegie Medal",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      },
+      {
+        "award": "Guardian Children's Fiction Prize",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -40,11 +55,26 @@
     "translator": "",
     "genre": "Fantasy, Classics",
     "publisher": "Oneworld Classics",
-    "awards": "Carnegie Medal (1972), Guardian Children's Fiction Prize (1972)",
+    "awards": [
+      {
+        "award": "Carnegie Medal",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      },
+      {
+        "award": "Guardian Children's Fiction Prize",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-09-27",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -66,7 +96,7 @@
     "translator": "N. K. Sandars",
     "genre": "Epic Poetry, Classics",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -86,7 +116,14 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Del Rey / Ballantine Books",
-    "awards": "Hugo Award for Best All-Time Series (1966)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best All-Time Series",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -106,7 +143,14 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Del Rey / Ballantine Books",
-    "awards": "Hugo Award for Best All-Time Series (1966)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best All-Time Series",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -126,7 +170,20 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Del Rey / Ballantine Books",
-    "awards": "Hugo Award for Best Novel (1983), Locus Award for Best Science Fiction Novel (1983)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novel",
+        "place": "Winner",
+        "year": "1983",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award for Best Science Fiction Novel",
+        "place": "Winner",
+        "year": "1983",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -146,11 +203,20 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Bantam Spectra",
-    "awards": "Locus Award nominee (1989)",
+    "awards": [
+      {
+        "award": "Locus Award",
+        "place": "Nominee",
+        "year": "1989",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2015-04-01",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -172,7 +238,14 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Del Rey / Ballantine Books",
-    "awards": "Locus Award nominee (1986)",
+    "awards": [
+      {
+        "award": "Locus Award",
+        "place": "Nominee",
+        "year": "1986",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -192,7 +265,14 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Del Rey / Ballantine Books",
-    "awards": "Hugo Award for Best All-Time Series (1966)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best All-Time Series",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -212,7 +292,26 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Del Rey / Ballantine Books",
-    "awards": "Hugo Award for Best Novel (1973), Nebula Award for Best Novel (1972), Locus Award for Best Science Fiction Novel (1973)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novel",
+        "place": "Winner",
+        "year": "1973",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award for Best Science Fiction Novel",
+        "place": "Winner",
+        "year": "1973",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -232,7 +331,20 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Del Rey / Ballantine Books",
-    "awards": "Hugo Award nominee (1984), Locus Award nominee (1984)",
+    "awards": [
+      {
+        "award": "Hugo Award",
+        "place": "Nominee",
+        "year": "1984",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award",
+        "place": "Nominee",
+        "year": "1984",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -252,7 +364,20 @@
     "translator": "",
     "genre": "Historical Fiction, Speculative Fiction",
     "publisher": "McClelland & Stewart",
-    "awards": "Booker Prize (2000), Hammett Prize (2000)",
+    "awards": [
+      {
+        "award": "Booker Prize",
+        "place": "Winner",
+        "year": "2000",
+        "notes": ""
+      },
+      {
+        "award": "Hammett Prize",
+        "place": "Winner",
+        "year": "2000",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -272,7 +397,7 @@
     "translator": "Maxwell Staniforth",
     "genre": "Philosophy",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -292,7 +417,7 @@
     "translator": "",
     "genre": "Classics",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -312,7 +437,7 @@
     "translator": "",
     "genre": "Memoir, Biography",
     "publisher": "Douglas & McIntyre",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -332,7 +457,20 @@
     "translator": "Natasha Wimmer",
     "genre": "Literary Fiction",
     "publisher": "Picador",
-    "awards": "National Book Critics Circle Award for Fiction (2008), Time Novel of the Year (2008)",
+    "awards": [
+      {
+        "award": "National Book Critics Circle Award for Fiction",
+        "place": "Winner",
+        "year": "2008",
+        "notes": ""
+      },
+      {
+        "award": "Time Novel of the Year",
+        "place": "Winner",
+        "year": "2008",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -352,7 +490,7 @@
     "translator": "Chris Andrews",
     "genre": "Short Stories, Literary Fiction",
     "publisher": "Picador",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -372,7 +510,20 @@
     "translator": "Natasha Wimmer",
     "genre": "Literary Fiction",
     "publisher": "Picador",
-    "awards": "Rómulo Gallegos Prize (1999), Herralde Prize (1998)",
+    "awards": [
+      {
+        "award": "Rómulo Gallegos Prize",
+        "place": "Winner",
+        "year": "1999",
+        "notes": ""
+      },
+      {
+        "award": "Herralde Prize",
+        "place": "Winner",
+        "year": "1998",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -392,7 +543,14 @@
     "translator": "Anthony Kerrigan",
     "genre": "Magical Realism, Short Stories",
     "publisher": "Grove Press / Everyman's Library",
-    "awards": "Prix International (1961)",
+    "awards": [
+      {
+        "award": "Prix International",
+        "place": "Winner",
+        "year": "1961",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -412,7 +570,7 @@
     "translator": "",
     "genre": "Mystery, Detective Fiction",
     "publisher": "Macmillan / Vintage",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -432,7 +590,7 @@
     "translator": "",
     "genre": "Travel, Food & Culinary",
     "publisher": "Ecco",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -452,11 +610,13 @@
     "translator": "",
     "genre": "Memoir, Food & Culinary",
     "publisher": "Ecco",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2010-02-02",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": ""
       }
     ],
@@ -478,7 +638,7 @@
     "translator": "",
     "genre": "Memoir, Food & Culinary",
     "publisher": "Ecco",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -498,11 +658,13 @@
     "translator": "",
     "genre": "Graphic Novel, Action",
     "publisher": "Vertigo / DC Comics",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2015-12-15",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": ""
       }
     ],
@@ -524,7 +686,7 @@
     "translator": "",
     "genre": "Graphic Novel, Horror, Anthology",
     "publisher": "Berger Books / Dark Horse",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -544,7 +706,7 @@
     "translator": "",
     "genre": "Graphic Novel, Action",
     "publisher": "Vertigo / DC Comics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -564,12 +726,14 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Bantam / Spectra",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-10-21",
         "dnf": false,
-        "notes": ""
+        "rating": 3,
+        "ratingLabel": "B - Solid",
+        "notes": "Took me a while to understand that eavh chapter was a separate independent but interrelated chronologically ordered story. didn't particularly like the prose and general writing style but the ending made it all worth it. Probably deserves a reread."
       }
     ],
     "rating": 3,
@@ -590,7 +754,7 @@
     "translator": "",
     "genre": "Gothic Romance, Victorian Fiction",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -610,7 +774,7 @@
     "translator": "",
     "genre": "Gothic Fiction, Victorian Fiction",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -630,7 +794,20 @@
     "translator": "",
     "genre": "Historical Fiction",
     "publisher": "Washington Square Press / Pocket Books",
-    "awards": "Nobel Prize in Literature (1938, Author), Pulitzer Prize for Fiction (1932)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1938",
+        "notes": "Author"
+      },
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1932",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -650,7 +827,7 @@
     "translator": "Mirra Ginsburg",
     "genre": "Magical Realism, Satire, Literary Fiction",
     "publisher": "Grove Press",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -670,7 +847,14 @@
     "translator": "",
     "genre": "Dystopian, Science Fiction",
     "publisher": "Grand Central Publishing",
-    "awards": "Nebula Award nominee (1995)",
+    "awards": [
+      {
+        "award": "Nebula Award",
+        "place": "Nominee",
+        "year": "1995",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -690,7 +874,7 @@
     "translator": "",
     "genre": "Memoir, Non-Fiction",
     "publisher": "International Collectors Library",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -710,7 +894,7 @@
     "translator": "William Weaver",
     "genre": "Postmodern Fiction, Magical Realism",
     "publisher": "Vintage Classics (Penguin)",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -730,11 +914,20 @@
     "translator": "Joseph Laredo",
     "genre": "Philosophical Fiction, Classics",
     "publisher": "Penguin Modern Classics",
-    "awards": "Nobel Prize in Literature (1957, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1957",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-10-28",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": ""
       }
     ],
@@ -756,12 +949,21 @@
     "translator": "Robin Buss",
     "genre": "Philosophical Fiction, Classics",
     "publisher": "Penguin Modern Classics",
-    "awards": "Nobel Prize in Literature (1957, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1957",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-09-20",
         "dnf": false,
-        "notes": ""
+        "rating": 4,
+        "ratingLabel": "A - Standout",
+        "notes": "A fascinating insight into how an epidemic impacted a city in the 1940s and how the city and propel reacted. Beautifully written slow burn with a lot of parallels to how it felt during COVID."
       }
     ],
     "rating": 4,
@@ -782,11 +984,20 @@
     "translator": "Stuart Gilbert & Justin O'Brien",
     "genre": "Philosophical Fiction, Essays",
     "publisher": "Everyman's Library",
-    "awards": "Nobel Prize in Literature (1957, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1957",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-09-20",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": "The Plague"
       }
     ],
@@ -808,7 +1019,14 @@
     "translator": "",
     "genre": "True Crime, Non-Fiction",
     "publisher": "Vintage International",
-    "awards": "Edgar Award for Best Fact Crime (1966)",
+    "awards": [
+      {
+        "award": "Edgar Award for Best Fact Crime",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -828,11 +1046,13 @@
     "translator": "",
     "genre": "Crime Fiction, Thriller",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2013-07-31",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -854,7 +1074,7 @@
     "translator": "",
     "genre": "Memoir, Biography",
     "publisher": "Grafton Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -874,7 +1094,7 @@
     "translator": "",
     "genre": "Mystery, Crime Fiction",
     "publisher": "William Morrow",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -894,7 +1114,38 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Ballantine Books",
-    "awards": "Hugo Award for Best Novel (1974), Nebula Award for Best Novel (1973), BSFA Award (1973), Locus Award (1974), John W. Campbell Memorial Award (1974)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novel",
+        "place": "Winner",
+        "year": "1974",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Winner",
+        "year": "1973",
+        "notes": ""
+      },
+      {
+        "award": "BSFA Award",
+        "place": "Winner",
+        "year": "1973",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award",
+        "place": "Winner",
+        "year": "1974",
+        "notes": ""
+      },
+      {
+        "award": "John W. Campbell Memorial Award",
+        "place": "Winner",
+        "year": "1974",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -914,7 +1165,7 @@
     "translator": "",
     "genre": "Historical Fiction, Adventure",
     "publisher": "Dell Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -934,7 +1185,7 @@
     "translator": "",
     "genre": "Historical Fiction, War Fiction",
     "publisher": "Dell Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -954,7 +1205,7 @@
     "translator": "",
     "genre": "Historical Fiction, Adventure",
     "publisher": "Dell Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -974,7 +1225,7 @@
     "translator": "",
     "genre": "Historical Fiction, Adventure",
     "publisher": "Dell Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -994,7 +1245,7 @@
     "translator": "",
     "genre": "Historical Fiction, Adventure",
     "publisher": "Dell Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1014,7 +1265,7 @@
     "translator": "",
     "genre": "Historical Fiction, Adventure",
     "publisher": "Dell Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1034,12 +1285,14 @@
     "translator": "",
     "genre": "Literary Fiction, Adventure",
     "publisher": "The Viking Portable Library",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-11-20",
         "dnf": false,
-        "notes": "Heart of Darkness"
+        "rating": 4,
+        "ratingLabel": "A - Standout",
+        "notes": "Heart of Darkness — \"The horror, the horror!\" Very dark, moody and amazingly poetic prose. Need to reread."
       }
     ],
     "rating": 4,
@@ -1060,7 +1313,7 @@
     "translator": "",
     "genre": "Literary Fiction, Satire",
     "publisher": "Random House Canada",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1080,7 +1333,7 @@
     "translator": "",
     "genre": "Short Stories, Literary Fiction",
     "publisher": "Pocket Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1100,7 +1353,7 @@
     "translator": "",
     "genre": "Literary Fiction, Satire",
     "publisher": "HarperCollins / Flamingo",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1120,7 +1373,14 @@
     "translator": "",
     "genre": "Mystery, Medical Thriller",
     "publisher": "Signet / NAL",
-    "awards": "Edgar Award for Best Novel (1969)",
+    "awards": [
+      {
+        "award": "Edgar Award for Best Novel",
+        "place": "Winner",
+        "year": "1969",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1140,7 +1400,7 @@
     "translator": "",
     "genre": "Techno-Thriller",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1160,7 +1420,7 @@
     "translator": "",
     "genre": "Science Fiction, Thriller",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1180,7 +1440,7 @@
     "translator": "",
     "genre": "Historical Fiction, Adventure",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1200,7 +1460,7 @@
     "translator": "",
     "genre": "Science Fiction, Techno-Thriller",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1220,7 +1480,7 @@
     "translator": "",
     "genre": "Science Fiction, Techno-Thriller",
     "publisher": "HarperFiction",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1240,7 +1500,7 @@
     "translator": "",
     "genre": "Science Fiction, Techno-Thriller",
     "publisher": "Avon Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1260,11 +1520,13 @@
     "translator": "",
     "genre": "Crime Fiction, Thriller",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2014-12-16",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -1286,7 +1548,7 @@
     "translator": "",
     "genre": "Science Fiction, Techno-Thriller",
     "publisher": "HarperFiction",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1306,7 +1568,7 @@
     "translator": "",
     "genre": "Techno-Thriller",
     "publisher": "Avon Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1326,7 +1588,7 @@
     "translator": "",
     "genre": "Science Fiction, Techno-Thriller",
     "publisher": "Dell Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1346,7 +1608,7 @@
     "translator": "",
     "genre": "Historical Fiction, Thriller",
     "publisher": "Avon Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1366,7 +1628,7 @@
     "translator": "",
     "genre": "Science Fiction, Techno-Thriller",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1386,7 +1648,7 @@
     "translator": "",
     "genre": "Science Fiction, Techno-Thriller",
     "publisher": "Avon Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1406,7 +1668,7 @@
     "translator": "",
     "genre": "Science Fiction, Historical Fiction",
     "publisher": "Ballantine Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1426,7 +1688,20 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Picador",
-    "awards": "Pulitzer Prize for Fiction (1999), PEN/Faulkner Award (1999)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1999",
+        "notes": ""
+      },
+      {
+        "award": "PEN/Faulkner Award",
+        "place": "Winner",
+        "year": "1999",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1446,7 +1721,7 @@
     "translator": "",
     "genre": "Literary Fiction, Postmodern Fiction",
     "publisher": "Picador",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1466,7 +1741,20 @@
     "translator": "",
     "genre": "Historical Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "Irish Times Aer Lingus International Fiction Prize (1989), National Book Critics Circle Award finalist (1988)",
+    "awards": [
+      {
+        "award": "Irish Times Aer Lingus International Fiction Prize",
+        "place": "Winner",
+        "year": "1989",
+        "notes": ""
+      },
+      {
+        "award": "National Book Critics Circle Award",
+        "place": "Finalist",
+        "year": "1988",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1486,7 +1774,14 @@
     "translator": "",
     "genre": "Postmodern Fiction, Satire",
     "publisher": "Penguin Classics Deluxe Edition",
-    "awards": "National Book Award for Fiction (1985)",
+    "awards": [
+      {
+        "award": "National Book Award for Fiction",
+        "place": "Winner",
+        "year": "1985",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1506,7 +1801,26 @@
     "translator": "",
     "genre": "Western, Dark Comedy",
     "publisher": "House of Anansi Press / Ecco",
-    "awards": "Governor General's Literary Award (2011), Rogers Writers' Trust Fiction Prize (2011), Booker Prize shortlist (2011)",
+    "awards": [
+      {
+        "award": "Governor General's Literary Award",
+        "place": "Winner",
+        "year": "2011",
+        "notes": ""
+      },
+      {
+        "award": "Rogers Writers' Trust Fiction Prize",
+        "place": "Winner",
+        "year": "2011",
+        "notes": ""
+      },
+      {
+        "award": "Booker Prize",
+        "place": "Shortlist",
+        "year": "2011",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1526,7 +1840,7 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Mariner Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1546,7 +1860,7 @@
     "translator": "",
     "genre": "Victorian Fiction, Bildungsroman",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1566,7 +1880,20 @@
     "translator": "",
     "genre": "Historical Fiction",
     "publisher": "Scribner",
-    "awards": "Pulitzer Prize for Fiction (2015), Andrew Carnegie Medal for Excellence in Fiction (2015)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "2015",
+        "notes": ""
+      },
+      {
+        "award": "Andrew Carnegie Medal for Excellence in Fiction",
+        "place": "Winner",
+        "year": "2015",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1586,7 +1913,14 @@
     "translator": "",
     "genre": "Historical Fiction, Speculative Fiction",
     "publisher": "Scribner",
-    "awards": "National Book Award finalist (2021)",
+    "awards": [
+      {
+        "award": "National Book Award",
+        "place": "Finalist",
+        "year": "2021",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1606,12 +1940,14 @@
     "translator": "Constance Garnett",
     "genre": "Psychological Fiction, Classics",
     "publisher": "Wordsworth Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-10-16",
         "dnf": false,
-        "notes": ""
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
+        "notes": "A page turner once you get past the first chapter which I could not comprehend on first reading. A beautiful character study and emotional rollercoaster about how a man is punished, not only externally by society but more so by his inner conflict and internal conflict."
       }
     ],
     "rating": 5,
@@ -1632,7 +1968,7 @@
     "translator": "Constance Garnett",
     "genre": "Political Fiction, Philosophical Fiction",
     "publisher": "Wordsworth Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1652,7 +1988,7 @@
     "translator": "Constance Garnett",
     "genre": "Philosophical Fiction, Classics",
     "publisher": "Wordsworth Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1672,7 +2008,7 @@
     "translator": "Constance Garnett",
     "genre": "Philosophical Fiction, Classics",
     "publisher": "Wordsworth Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1692,7 +2028,7 @@
     "translator": "Constance Garnett",
     "genre": "Literary Fiction, Semi-Autobiographical",
     "publisher": "Wordsworth Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1712,7 +2048,7 @@
     "translator": "Constance Garnett",
     "genre": "Psychological Fiction, Classics",
     "publisher": "Wordsworth Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1732,7 +2068,7 @@
     "translator": "",
     "genre": "Mystery, Detective Fiction",
     "publisher": "Barnes & Noble Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1752,7 +2088,7 @@
     "translator": "",
     "genre": "Mystery, Detective Fiction",
     "publisher": "Oxford World's Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1772,7 +2108,14 @@
     "translator": "",
     "genre": "Poetry",
     "publisher": "Signature Editions",
-    "awards": "Fred Kerner Book Award (2020)",
+    "awards": [
+      {
+        "award": "Fred Kerner Book Award",
+        "place": "Winner",
+        "year": "2020",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1792,7 +2135,7 @@
     "translator": "",
     "genre": "Victorian Fiction, Literary Realism",
     "publisher": "Oxford World's Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1812,7 +2155,14 @@
     "translator": "William Johnston",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Picador Modern Classics",
-    "awards": "Tanizaki Prize (1966)",
+    "awards": [
+      {
+        "award": "Tanizaki Prize",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1832,12 +2182,21 @@
     "translator": "",
     "genre": "Southern Gothic, Literary Fiction",
     "publisher": "Vintage International",
-    "awards": "Nobel Prize in Literature (1949, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1949",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-11-29",
         "dnf": false,
-        "notes": ""
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
+        "notes": "p71 \"In a strange room you must empty yourself for sleep. And before you are emptied for sleep, what are you. And when you are emptied for sleep, you are not. And when you are filled with sleep, you never were.\""
       }
     ],
     "rating": 5,
@@ -1858,7 +2217,14 @@
     "translator": "",
     "genre": "Southern Gothic, Literary Fiction",
     "publisher": "W. W. Norton & Company",
-    "awards": "Nobel Prize in Literature (1949, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1949",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1878,11 +2244,20 @@
     "translator": "",
     "genre": "Memoir, Sports, Travel",
     "publisher": "Penguin Books",
-    "awards": "Pulitzer Prize for Biography or Autobiography (2016)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Biography or Autobiography",
+        "place": "Winner",
+        "year": "2016",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-11-18",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -1904,11 +2279,13 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Penguin Modern Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-11-02",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": ""
       }
     ],
@@ -1930,7 +2307,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1950,7 +2327,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1970,7 +2347,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -1990,7 +2367,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2010,7 +2387,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2030,7 +2407,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2050,7 +2427,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2070,7 +2447,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2090,7 +2467,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2110,7 +2487,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2130,7 +2507,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2150,7 +2527,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2170,7 +2547,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2190,7 +2567,7 @@
     "translator": "",
     "genre": "Spy Fiction, Thriller",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2210,7 +2587,7 @@
     "translator": "",
     "genre": "Historical Fiction",
     "publisher": "Pan Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2230,7 +2607,7 @@
     "translator": "",
     "genre": "Postmodern Fiction, Psychological Thriller",
     "publisher": "Vintage Classics (Penguin)",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2250,11 +2627,13 @@
     "translator": "Ilse Lasch",
     "genre": "Memoir, Psychology",
     "publisher": "Beacon Press",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2012-02-21",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -2276,7 +2655,7 @@
     "translator": "",
     "genre": "Short Stories, Anthology",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2296,7 +2675,20 @@
     "translator": "Gregory Rabassa",
     "genre": "Magical Realism",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "Nobel Prize in Literature (1982, Author), Rómulo Gallegos Prize (1972)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1982",
+        "notes": "Author"
+      },
+      {
+        "award": "Rómulo Gallegos Prize",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2316,7 +2708,14 @@
     "translator": "Gregory Rabassa",
     "genre": "Magical Realism, Literary Fiction, Political Fiction",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "Nobel Prize in Literature (1982, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1982",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2336,7 +2735,14 @@
     "translator": "",
     "genre": "Adventure, Thriller",
     "publisher": "Riverhead Books",
-    "awards": "Betty Trask Award (1997)",
+    "awards": [
+      {
+        "award": "Betty Trask Award",
+        "place": "Winner",
+        "year": "1997",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2356,7 +2762,14 @@
     "translator": "",
     "genre": "Allegorical Fiction, Classics",
     "publisher": "Faber and Faber",
-    "awards": "Nobel Prize in Literature (1983, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1983",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2376,7 +2789,14 @@
     "translator": "",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Riverhead Books",
-    "awards": "Nobel Prize in Literature (2021, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "2021",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2396,7 +2816,14 @@
     "translator": "",
     "genre": "Children's Picture Book",
     "publisher": "Tundra Books",
-    "awards": "Marilyn Baillie Picture Book Award finalist (2017)",
+    "awards": [
+      {
+        "award": "Marilyn Baillie Picture Book Award",
+        "place": "Finalist",
+        "year": "2017",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2416,7 +2843,7 @@
     "translator": "",
     "genre": "History, Non-Fiction",
     "publisher": "William Collins",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2436,7 +2863,7 @@
     "translator": "",
     "genre": "Popular Science, Non-Fiction",
     "publisher": "Bantam Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2456,7 +2883,14 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Ace Books",
-    "awards": "Hugo Award for Best Novel (1962)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novel",
+        "place": "Winner",
+        "year": "1962",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2476,7 +2910,14 @@
     "translator": "",
     "genre": "War Fiction, Modernist Fiction",
     "publisher": "Scribner",
-    "awards": "Nobel Prize in Literature (1954, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1954",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2496,7 +2937,14 @@
     "translator": "",
     "genre": "Memoir, Non-Fiction, Classics",
     "publisher": "Vintage",
-    "awards": "Nobel Prize in Literature (1954, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1954",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2516,12 +2964,21 @@
     "translator": "",
     "genre": "Short Stories, Literary Fiction",
     "publisher": "Scribner",
-    "awards": "Nobel Prize in Literature (1954, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1954",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-10-26",
         "dnf": false,
-        "notes": "The Snows of Kilamanjaro, Hills Like White Elephants, The Short Happy Life of Francis Macomber, Big Two-Hearted River"
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
+        "notes": "The Snows of Kilamanjaro (Need to reread this for sure), Hills Like White Elephants, The Short Happy Life of Francis Macomber, Big Two-Hearted River"
       }
     ],
     "rating": 5,
@@ -2542,16 +2999,33 @@
     "translator": "",
     "genre": "Literary Fiction, Novella",
     "publisher": "Scribner",
-    "awards": "Nobel Prize in Literature (1954, Author), Pulitzer Prize for Fiction (1953)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1954",
+        "notes": "Author"
+      },
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1953",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2009-01-13",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": ""
       },
       {
         "date": "2026-10-27",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -2573,7 +3047,14 @@
     "translator": "",
     "genre": "Modernist Fiction, Literary Fiction",
     "publisher": "Scribner",
-    "awards": "Nobel Prize in Literature (1954, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1954",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2593,7 +3074,20 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "New English Library (NEL)",
-    "awards": "Hugo Award for Best Novel (1966), Nebula Award for Best Novel (1965)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novel",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Winner",
+        "year": "1965",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2613,7 +3107,7 @@
     "translator": "Aubrey de Sélincourt",
     "genre": "History, Ancient History",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2633,7 +3127,14 @@
     "translator": "Ursule Molinaro",
     "genre": "Philosophical Fiction",
     "publisher": "Penguin Modern Classics",
-    "awards": "Nobel Prize in Literature (1946, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1946",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2653,7 +3154,20 @@
     "translator": "Michael Roloff",
     "genre": "Bildungsroman, Literary Fiction",
     "publisher": "Penguin Modern Classics",
-    "awards": "Nobel Prize in Literature (1946, Author), Bauernfeld Prize (1905)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1946",
+        "notes": "Author"
+      },
+      {
+        "award": "Bauernfeld Prize",
+        "place": "Winner",
+        "year": "1905",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2673,11 +3187,20 @@
     "translator": "Hilda Rosner",
     "genre": "Philosophical Fiction",
     "publisher": "Bantam Classics",
-    "awards": "Nobel Prize in Literature (1946, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1946",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-07-13",
         "dnf": false,
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
         "notes": ""
       }
     ],
@@ -2699,7 +3222,14 @@
     "translator": "Basil Creighton",
     "genre": "Philosophical Fiction, Modernist Fiction",
     "publisher": "Penguin Modern Classics",
-    "awards": "Nobel Prize in Literature (1946, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1946",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2719,7 +3249,14 @@
     "translator": "Hilda Rosner",
     "genre": "Philosophical Fiction, Novella",
     "publisher": "Panther / Granada",
-    "awards": "Nobel Prize in Literature (1946, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1946",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2739,7 +3276,14 @@
     "translator": "",
     "genre": "Indigenous Non-Fiction, Children's Nature",
     "publisher": "HighWater Press",
-    "awards": "Science Writers and Communicators of Canada Book Award (2018)",
+    "awards": [
+      {
+        "award": "Science Writers and Communicators of Canada Book Award",
+        "place": "Winner",
+        "year": "2018",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2759,7 +3303,7 @@
     "translator": "E. V. Rieu",
     "genre": "Epic Poetry, Classics",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2779,12 +3323,14 @@
     "translator": "Anthony Verity",
     "genre": "Epic Poetry, Classics, Mythology",
     "publisher": "Oxford World's Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-12-04",
         "dnf": false,
-        "notes": ""
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
+        "notes": "Read Oxford World Classics edition new translation by Verity (chosen over the Shewring translation). A bit difficult to read but awe inspiring to consider that such a tale was written in 800 BC"
       }
     ],
     "rating": 5,
@@ -2805,7 +3351,14 @@
     "translator": "",
     "genre": "Historical Fiction",
     "publisher": "Riverhead Books",
-    "awards": "Book Sense Book of the Year (2008)",
+    "awards": [
+      {
+        "award": "Book Sense Book of the Year",
+        "place": "Winner",
+        "year": "2008",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2825,7 +3378,7 @@
     "translator": "",
     "genre": "Historical Fiction, Gothic Fiction",
     "publisher": "Orion Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2845,7 +3398,7 @@
     "translator": "",
     "genre": "Dystopian, Science Fiction",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2865,7 +3418,20 @@
     "translator": "",
     "genre": "Science Fiction, Literary Fiction",
     "publisher": "Vintage International / Faber",
-    "awards": "Nobel Prize in Literature (2017, Author), Booker Prize longlist (2021)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "2017",
+        "notes": "Author"
+      },
+      {
+        "award": "Booker Prize",
+        "place": "Longlist",
+        "year": "2021",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2885,12 +3451,27 @@
     "translator": "",
     "genre": "Dystopian, Science Fiction",
     "publisher": "Vintage International",
-    "awards": "Nobel Prize in Literature (2017, Author), Booker Prize shortlist (2005)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "2017",
+        "notes": "Author"
+      },
+      {
+        "award": "Booker Prize",
+        "place": "Shortlist",
+        "year": "2005",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-10-24",
         "dnf": false,
-        "notes": ""
+        "rating": 4,
+        "ratingLabel": "A - Standout",
+        "notes": "Very moving and emotional. Slow burn with big payoff at the end which makes everything else make sense. need to reread."
       }
     ],
     "rating": 4,
@@ -2911,7 +3492,7 @@
     "translator": "",
     "genre": "Short Stories, Literary Fiction",
     "publisher": "Picador",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2931,11 +3512,20 @@
     "translator": "",
     "genre": "Novella, Literary Fiction, Western",
     "publisher": "Picador",
-    "awards": "Pulitzer Prize for Fiction finalist (2012)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Finalist",
+        "year": "2012",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-11-27",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -2957,7 +3547,20 @@
     "translator": "",
     "genre": "War Fiction, Historical Fiction",
     "publisher": "Picador",
-    "awards": "National Book Award for Fiction (2007), Pulitzer Prize for Fiction finalist (2008)",
+    "awards": [
+      {
+        "award": "National Book Award for Fiction",
+        "place": "Winner",
+        "year": "2007",
+        "notes": ""
+      },
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Finalist",
+        "year": "2008",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2977,7 +3580,7 @@
     "translator": "",
     "genre": "Literary Fiction, Classics, Coming-of-Age",
     "publisher": "Viking",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -2997,7 +3600,7 @@
     "translator": "",
     "genre": "Short Stories, Modernist Fiction",
     "publisher": "Signet Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3017,7 +3620,7 @@
     "translator": "",
     "genre": "Short Stories, Literary Fiction, Classics",
     "publisher": "Viking",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3037,7 +3640,7 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Viking",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3057,7 +3660,7 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Random House",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3077,12 +3680,14 @@
     "translator": "Michael Hofmann",
     "genre": "Modernist Fiction, Short Stories",
     "publisher": "Vintage Classics (Penguin)",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-10-30",
         "dnf": false,
-        "notes": "Metamorphosis, In the Penal Settlement"
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
+        "notes": "Metamorphosis (Reads like a fantasy book but gripping and deep commentary on alienation and isolation in society), In the Penal Settlement"
       }
     ],
     "rating": 5,
@@ -3103,7 +3708,7 @@
     "translator": "Willa & Edwin Muir",
     "genre": "Modernist Fiction, Absurdist Fiction",
     "publisher": "Penguin Modern Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3123,7 +3728,7 @@
     "translator": "Willa & Edwin Muir",
     "genre": "Modernist Fiction, Absurdist Fiction",
     "publisher": "Vintage Classics (Penguin)",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3143,7 +3748,14 @@
     "translator": "Edward G. Seidensticker",
     "genre": "Literary Fiction, Classics",
     "publisher": "Vintage International",
-    "awards": "Nobel Prize in Literature (1968, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1968",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3163,7 +3775,20 @@
     "translator": "",
     "genre": "Science Fiction, Literary Fiction",
     "publisher": "Mariner Books",
-    "awards": "Nebula Award for Best Novel (1966), Hugo Award for Best Short Story (1960)",
+    "awards": [
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      },
+      {
+        "award": "Hugo Award for Best Short Story",
+        "place": "Winner",
+        "year": "1960",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3183,7 +3808,20 @@
     "translator": "",
     "genre": "True Crime, Biography, Psychology",
     "publisher": "Bantam Books",
-    "awards": "Edgar Award nominee (1982), Kurd Laßwitz Award (1986)",
+    "awards": [
+      {
+        "award": "Edgar Award",
+        "place": "Nominee",
+        "year": "1982",
+        "notes": ""
+      },
+      {
+        "award": "Kurd Laßwitz Award",
+        "place": "Winner",
+        "year": "1986",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3203,7 +3841,14 @@
     "translator": "",
     "genre": "Horror, Post-Apocalyptic",
     "publisher": "Doubleday / Anchor Books",
-    "awards": "World Fantasy Award nominee (1979)",
+    "awards": [
+      {
+        "award": "World Fantasy Award",
+        "place": "Nominee",
+        "year": "1979",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3223,12 +3868,27 @@
     "translator": "",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "Orange Prize shortlist (1999), Pulitzer Prize finalist (1999)",
+    "awards": [
+      {
+        "award": "Orange Prize",
+        "place": "Shortlist",
+        "year": "1999",
+        "notes": ""
+      },
+      {
+        "award": "Pulitzer Prize",
+        "place": "Finalist",
+        "year": "1999",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-11-10",
         "dnf": false,
-        "notes": ""
+        "rating": 3,
+        "ratingLabel": "B - Solid",
+        "notes": "\"illusions mistaken for truth are the pavement under our feet. they are what we call civilization.\" p532"
       }
     ],
     "rating": 3,
@@ -3249,7 +3909,20 @@
     "translator": "",
     "genre": "Historical Fiction",
     "publisher": "Penguin Books",
-    "awards": "Books in Canada First Novel Award (1982), American Book Award (1983)",
+    "awards": [
+      {
+        "award": "Books in Canada First Novel Award",
+        "place": "Winner",
+        "year": "1982",
+        "notes": ""
+      },
+      {
+        "award": "American Book Award",
+        "place": "Winner",
+        "year": "1983",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3269,7 +3942,14 @@
     "translator": "Michael Henry Heim",
     "genre": "Literary Fiction, Philosophical Fiction, Classics",
     "publisher": "Faber and Faber",
-    "awards": "Jerusalem Prize (1985, Author)",
+    "awards": [
+      {
+        "award": "Jerusalem Prize",
+        "place": "Winner",
+        "year": "1985",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3289,7 +3969,7 @@
     "translator": "Clement Egerton",
     "genre": "Classics, Fiction",
     "publisher": "Charles E. Tuttle Company",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3309,7 +3989,20 @@
     "translator": "Reg Keeland",
     "genre": "Crime Fiction, Thriller, Mystery",
     "publisher": "Penguin Canada",
-    "awards": "Anthony Award for Best First Novel (2009), Glass Key Award (2006)",
+    "awards": [
+      {
+        "award": "Anthony Award for Best First Novel",
+        "place": "Winner",
+        "year": "2009",
+        "notes": ""
+      },
+      {
+        "award": "Glass Key Award",
+        "place": "Winner",
+        "year": "2006",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3329,7 +4022,20 @@
     "translator": "",
     "genre": "Espionage, Thriller",
     "publisher": "Penguin Books",
-    "awards": "Gold Dagger (1963), Edgar Award for Best Novel (1965)",
+    "awards": [
+      {
+        "award": "Gold Dagger",
+        "place": "Winner",
+        "year": "1963",
+        "notes": ""
+      },
+      {
+        "award": "Edgar Award for Best Novel",
+        "place": "Winner",
+        "year": "1965",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3349,7 +4055,14 @@
     "translator": "",
     "genre": "Espionage, Thriller",
     "publisher": "Penguin Books",
-    "awards": "James Tait Black Memorial Prize nominee (1974)",
+    "awards": [
+      {
+        "award": "James Tait Black Memorial Prize",
+        "place": "Nominee",
+        "year": "1974",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3369,7 +4082,14 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Avon Books",
-    "awards": "Locus Award for Best Novel (1972)",
+    "awards": [
+      {
+        "award": "Locus Award for Best Novel",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3389,7 +4109,20 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Ace Books",
-    "awards": "Hugo Award for Best Novel (1970), Nebula Award for Best Novel (1969)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novel",
+        "place": "Winner",
+        "year": "1970",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Winner",
+        "year": "1969",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3409,7 +4142,20 @@
     "translator": "",
     "genre": "Southern Gothic, Literary Fiction, Classics",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "Pulitzer Prize for Fiction (1961), Presidential Medal of Freedom (2007, Author)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1961",
+        "notes": ""
+      },
+      {
+        "award": "Presidential Medal of Freedom",
+        "place": "Winner",
+        "year": "2007",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3429,7 +4175,7 @@
     "translator": "Joanna Kilmartin & Steve Cox",
     "genre": "Science Fiction, Philosophical Fiction",
     "publisher": "Harper Voyager",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3449,7 +4195,7 @@
     "translator": "",
     "genre": "Memoir, Biography",
     "publisher": "Washington Square Press",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3469,7 +4215,7 @@
     "translator": "",
     "genre": "Adventure, Classics",
     "publisher": "Puffin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3489,11 +4235,13 @@
     "translator": "W. K. Marriott",
     "genre": "Political Philosophy, Non-Fiction",
     "publisher": "Dover Publications",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2008-10-20",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -3515,11 +4263,20 @@
     "translator": "",
     "genre": "Biography",
     "publisher": "Ballantine Books",
-    "awards": "Anisfield-Wolf Book Award (1966)",
+    "awards": [
+      {
+        "award": "Anisfield-Wolf Book Award",
+        "place": "Winner",
+        "year": "1966",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2008-08-13",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": ""
       }
     ],
@@ -3541,7 +4298,7 @@
     "translator": "",
     "genre": "Historical Fiction, Espionage, Literary Fiction",
     "publisher": "Harper Perennial",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3561,7 +4318,7 @@
     "translator": "",
     "genre": "Mythology, Reference",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3581,7 +4338,20 @@
     "translator": "",
     "genre": "Fantasy, Epic Fantasy",
     "publisher": "Bantam Spectra",
-    "awards": "Nebula Award nominee (1999), Locus Award for Best Fantasy Novel (1999)",
+    "awards": [
+      {
+        "award": "Nebula Award",
+        "place": "Nominee",
+        "year": "1999",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award for Best Fantasy Novel",
+        "place": "Winner",
+        "year": "1999",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3601,7 +4371,26 @@
     "translator": "",
     "genre": "Fantasy, Epic Fantasy",
     "publisher": "Bantam Spectra",
-    "awards": "Hugo Award nominee (2012), World Fantasy Award nominee (2012), Locus Award for Best Fantasy Novel (2012)",
+    "awards": [
+      {
+        "award": "Hugo Award",
+        "place": "Nominee",
+        "year": "2012",
+        "notes": ""
+      },
+      {
+        "award": "World Fantasy Award",
+        "place": "Nominee",
+        "year": "2012",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award for Best Fantasy Novel",
+        "place": "Winner",
+        "year": "2012",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3621,7 +4410,26 @@
     "translator": "",
     "genre": "Fantasy, Epic Fantasy",
     "publisher": "Bantam Spectra",
-    "awards": "Hugo Award nominee (2006), Locus Award nominee (2006), British Fantasy Award nominee (2006)",
+    "awards": [
+      {
+        "award": "Hugo Award",
+        "place": "Nominee",
+        "year": "2006",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award",
+        "place": "Nominee",
+        "year": "2006",
+        "notes": ""
+      },
+      {
+        "award": "British Fantasy Award",
+        "place": "Nominee",
+        "year": "2006",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3641,7 +4449,26 @@
     "translator": "",
     "genre": "Fantasy, Epic Fantasy",
     "publisher": "Bantam Spectra",
-    "awards": "Nebula Award nominee (1997), World Fantasy Award nominee (1997), Locus Award for Best Fantasy Novel (1997)",
+    "awards": [
+      {
+        "award": "Nebula Award",
+        "place": "Nominee",
+        "year": "1997",
+        "notes": ""
+      },
+      {
+        "award": "World Fantasy Award",
+        "place": "Nominee",
+        "year": "1997",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award for Best Fantasy Novel",
+        "place": "Winner",
+        "year": "1997",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3661,7 +4488,26 @@
     "translator": "",
     "genre": "Fantasy, Epic Fantasy",
     "publisher": "Bantam Spectra",
-    "awards": "Hugo Award nominee (2001), Nebula Award nominee (2001), Locus Award for Best Fantasy Novel (2001)",
+    "awards": [
+      {
+        "award": "Hugo Award",
+        "place": "Nominee",
+        "year": "2001",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award",
+        "place": "Nominee",
+        "year": "2001",
+        "notes": ""
+      },
+      {
+        "award": "Locus Award for Best Fantasy Novel",
+        "place": "Winner",
+        "year": "2001",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3681,11 +4527,13 @@
     "translator": "",
     "genre": "Western, Literary Fiction",
     "publisher": "Vintage International",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2009-01-12",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -3707,7 +4555,7 @@
     "translator": "",
     "genre": "Thriller, Western, Literary Fiction",
     "publisher": "Vintage International",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3727,7 +4575,7 @@
     "translator": "",
     "genre": "Literary Fiction, Philosophical Fiction",
     "publisher": "Vintage International",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3747,11 +4595,32 @@
     "translator": "",
     "genre": "Western, Literary Fiction",
     "publisher": "Everyman's Library",
-    "awards": "Pulitzer Prize for Fiction (2007, Author), National Book Award for Fiction (1992), National Book Critics Circle Award for Fiction (1992)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "2007",
+        "notes": "Author"
+      },
+      {
+        "award": "National Book Award for Fiction",
+        "place": "Winner",
+        "year": "1992",
+        "notes": ""
+      },
+      {
+        "award": "National Book Critics Circle Award for Fiction",
+        "place": "Winner",
+        "year": "1992",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-06-25",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -3773,7 +4642,14 @@
     "translator": "",
     "genre": "Western, Literary Fiction",
     "publisher": "Everyman's Library",
-    "awards": "Pulitzer Prize for Fiction (2007, Author)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "2007",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3793,7 +4669,14 @@
     "translator": "",
     "genre": "Western, Literary Fiction",
     "publisher": "Everyman's Library",
-    "awards": "Pulitzer Prize for Fiction (2007, Author)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "2007",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3813,7 +4696,7 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Vintage International",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3833,11 +4716,26 @@
     "translator": "",
     "genre": "Post-Apocalyptic, Literary Fiction",
     "publisher": "Vintage International",
-    "awards": "Pulitzer Prize for Fiction (2007), James Tait Black Memorial Prize (2006)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "2007",
+        "notes": ""
+      },
+      {
+        "award": "James Tait Black Memorial Prize",
+        "place": "Winner",
+        "year": "2006",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2009-11-02",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -3859,7 +4757,20 @@
     "translator": "",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Vintage Canada",
-    "awards": "WH Smith Literary Award (2002), Booker Prize shortlist (2001)",
+    "awards": [
+      {
+        "award": "WH Smith Literary Award",
+        "place": "Winner",
+        "year": "2002",
+        "notes": ""
+      },
+      {
+        "award": "Booker Prize",
+        "place": "Shortlist",
+        "year": "2001",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3879,7 +4790,20 @@
     "translator": "",
     "genre": "Western, Historical Fiction, Literary Fiction",
     "publisher": "Simon & Schuster / Pocket Books",
-    "awards": "Pulitzer Prize for Fiction (1986), Spur Award (1985)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1986",
+        "notes": ""
+      },
+      {
+        "award": "Spur Award",
+        "place": "Winner",
+        "year": "1985",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3899,7 +4823,7 @@
     "translator": "",
     "genre": "Classics, Short Stories",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3919,7 +4843,7 @@
     "translator": "",
     "genre": "Adventure, Classics",
     "publisher": "Bantam Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3939,7 +4863,20 @@
     "translator": "",
     "genre": "Mythological Fiction, Fantasy",
     "publisher": "Back Bay Books",
-    "awards": "Women's Prize for Fiction shortlist (2019), Goodreads Choice Award for Fantasy (2018)",
+    "awards": [
+      {
+        "award": "Women's Prize for Fiction",
+        "place": "Shortlist",
+        "year": "2019",
+        "notes": ""
+      },
+      {
+        "award": "Goodreads Choice Award for Fantasy",
+        "place": "Winner",
+        "year": "2018",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3959,7 +4896,14 @@
     "translator": "",
     "genre": "Post-Apocalyptic, Science Fiction",
     "publisher": "Bantam / Spectra",
-    "awards": "Hugo Award for Best Novel (1961)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novel",
+        "place": "Winner",
+        "year": "1961",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3979,7 +4923,7 @@
     "translator": "Michael Gallagher",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Vintage International",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -3999,11 +4943,13 @@
     "translator": "John Nathan",
     "genre": "Literary Fiction, Psychological Fiction",
     "publisher": "Vintage International",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-11-14",
         "dnf": false,
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
         "notes": ""
       }
     ],
@@ -4025,7 +4971,14 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "Pulitzer Prize for Fiction (1969)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1969",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4045,7 +4998,14 @@
     "translator": "",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Knopf Canada",
-    "awards": "Nobel Prize in Literature (1993, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1993",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4065,7 +5025,20 @@
     "translator": "",
     "genre": "Literary Fiction, Magical Realism",
     "publisher": "Vintage International",
-    "awards": "Nobel Prize in Literature (1993, Author), National Book Critics Circle Award for Fiction (1977)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1993",
+        "notes": "Author"
+      },
+      {
+        "award": "National Book Critics Circle Award for Fiction",
+        "place": "Winner",
+        "year": "1977",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4085,7 +5058,20 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Plume",
-    "awards": "Nobel Prize in Literature (1993, Author), National Book Award finalist (1975)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1993",
+        "notes": "Author"
+      },
+      {
+        "award": "National Book Award",
+        "place": "Finalist",
+        "year": "1975",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4105,7 +5091,14 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Plume",
-    "awards": "Nobel Prize in Literature (1993, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1993",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4125,7 +5118,14 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Knopf",
-    "awards": "Nobel Prize in Literature (1993, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1993",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4145,7 +5145,7 @@
     "translator": "",
     "genre": "Non-Fiction, Nature & Conservation",
     "publisher": "McClelland & Stewart / Seal Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4165,12 +5165,27 @@
     "translator": "Philip Gabriel",
     "genre": "Magical Realism, Literary Fiction",
     "publisher": "Vintage International",
-    "awards": "World Fantasy Award (2006), Franz Kafka Prize (2006)",
+    "awards": [
+      {
+        "award": "World Fantasy Award",
+        "place": "Winner",
+        "year": "2006",
+        "notes": ""
+      },
+      {
+        "award": "Franz Kafka Prize",
+        "place": "Winner",
+        "year": "2006",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-12-12",
         "dnf": true,
-        "notes": ""
+        "rating": 1,
+        "ratingLabel": "D - Weak",
+        "notes": "DNF 2/3 through. Overrated genre fiction. Reads like YA with pointless explicit sex. didn't even want to finish it. Murukami never again."
       }
     ],
     "rating": 1,
@@ -4191,7 +5206,20 @@
     "translator": "",
     "genre": "Literary Fiction, Tragicomedy",
     "publisher": "Farrar, Straus and Giroux",
-    "awards": "Nero Book of the Year (2023), Booker Prize shortlist (2023)",
+    "awards": [
+      {
+        "award": "Nero Book of the Year",
+        "place": "Winner",
+        "year": "2023",
+        "notes": ""
+      },
+      {
+        "award": "Booker Prize",
+        "place": "Shortlist",
+        "year": "2023",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4211,11 +5239,13 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Penguin Essentials",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-12-08",
         "dnf": false,
+        "rating": 5,
+        "ratingLabel": "S - Masterpiece",
         "notes": ""
       }
     ],
@@ -4237,11 +5267,26 @@
     "translator": "",
     "genre": "Dystopian, Satire",
     "publisher": "Harcourt Brace",
-    "awards": "Retro Hugo Award for Best Novella (1946), Prometheus Hall of Fame Award (1984)",
+    "awards": [
+      {
+        "award": "Retro Hugo Award for Best Novella",
+        "place": "Winner",
+        "year": "1946",
+        "notes": ""
+      },
+      {
+        "award": "Prometheus Hall of Fame Award",
+        "place": "Winner",
+        "year": "1984",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2009-02-02",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": "Animal Farm"
       }
     ],
@@ -4263,7 +5308,20 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Harper Perennial",
-    "awards": "Orange Prize for Fiction (2002), PEN/Faulkner Award for Fiction (2002)",
+    "awards": [
+      {
+        "award": "Orange Prize for Fiction",
+        "place": "Winner",
+        "year": "2002",
+        "notes": ""
+      },
+      {
+        "award": "PEN/Faulkner Award for Fiction",
+        "place": "Winner",
+        "year": "2002",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4283,7 +5341,7 @@
     "translator": "",
     "genre": "Gothic Horror, Poetry, Short Stories",
     "publisher": "Penguin Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4303,7 +5361,20 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Scribner",
-    "awards": "Pulitzer Prize for Fiction (1994), National Book Award (1993)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1994",
+        "notes": ""
+      },
+      {
+        "award": "National Book Award",
+        "place": "Winner",
+        "year": "1993",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4323,7 +5394,7 @@
     "translator": "Richard Pevear & Larissa Volokhonsky",
     "genre": "Classics, Short Stories",
     "publisher": "Vintage Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4343,7 +5414,14 @@
     "translator": "",
     "genre": "Postmodern Fiction, Literary Fiction",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "Richard and Hilda Rosenthal Foundation Award (1967)",
+    "awards": [
+      {
+        "award": "Richard and Hilda Rosenthal Foundation Award",
+        "place": "Winner",
+        "year": "1967",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4363,7 +5441,7 @@
     "translator": "",
     "genre": "Philosophical Fiction, Dystopian",
     "publisher": "Signet / Plume",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4383,11 +5461,13 @@
     "translator": "",
     "genre": "Survival, Non-Fiction",
     "publisher": "Avon Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2013-12-31",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": ""
       }
     ],
@@ -4409,7 +5489,20 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Picador",
-    "awards": "Pulitzer Prize for Fiction (2005), National Book Critics Circle Award (2004)",
+    "awards": [
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "2005",
+        "notes": ""
+      },
+      {
+        "award": "National Book Critics Circle Award",
+        "place": "Winner",
+        "year": "2004",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4429,7 +5522,20 @@
     "translator": "",
     "genre": "Literary Fiction",
     "publisher": "Picador",
-    "awards": "Hemingway Foundation/PEN Award (1982), Pulitzer Prize finalist (1982)",
+    "awards": [
+      {
+        "award": "Hemingway Foundation/PEN Award",
+        "place": "Winner",
+        "year": "1982",
+        "notes": ""
+      },
+      {
+        "award": "Pulitzer Prize",
+        "place": "Finalist",
+        "year": "1982",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4449,7 +5555,14 @@
     "translator": "",
     "genre": "Short Stories, Literary Fiction",
     "publisher": "Mariner Books",
-    "awards": "National Book Award for Fiction (1960)",
+    "awards": [
+      {
+        "award": "National Book Award for Fiction",
+        "place": "Winner",
+        "year": "1960",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4469,7 +5582,7 @@
     "translator": "",
     "genre": "Literary Fiction, Satire",
     "publisher": "Mariner Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4489,7 +5602,14 @@
     "translator": "",
     "genre": "Popular Science, Non-Fiction",
     "publisher": "Ballantine Books",
-    "awards": "Hugo Award for Best Non-Fiction Book (1981)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Non-Fiction Book",
+        "place": "Winner",
+        "year": "1981",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4509,7 +5629,7 @@
     "translator": "",
     "genre": "Short Stories, Literary Fiction",
     "publisher": "Little, Brown / Bantam",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4529,7 +5649,20 @@
     "translator": "Margaret Jull Costa",
     "genre": "Literary Fiction, Magical Realism, Philosophical Fiction",
     "publisher": "HarperVia / Mariner Books",
-    "awards": "Nobel Prize in Literature (1998, Author), Camões Prize (1995, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1998",
+        "notes": "Author"
+      },
+      {
+        "award": "Camões Prize",
+        "place": "Winner",
+        "year": "1995",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4549,7 +5682,14 @@
     "translator": "Giovanni Pontiero",
     "genre": "Dystopian, Speculative Fiction",
     "publisher": "Harcourt / Harvest",
-    "awards": "Nobel Prize in Literature (1998, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1998",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4569,7 +5709,20 @@
     "translator": "Margaret Jull Costa",
     "genre": "Literary Fiction, Philosophical Fiction, Allegory",
     "publisher": "Mariner Books / Harvest",
-    "awards": "Nobel Prize in Literature (1998, Author), Camões Prize (1995, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1998",
+        "notes": "Author"
+      },
+      {
+        "award": "Camões Prize",
+        "place": "Winner",
+        "year": "1995",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4589,7 +5742,20 @@
     "translator": "Margaret Jull Costa",
     "genre": "Literary Fiction, Magical Realism, Philosophical Fiction",
     "publisher": "Harcourt",
-    "awards": "Nobel Prize in Literature (1998, Author), Camões Prize (1995, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1998",
+        "notes": "Author"
+      },
+      {
+        "award": "Camões Prize",
+        "place": "Winner",
+        "year": "1995",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4609,12 +5775,21 @@
     "translator": "Giovanni Pontiero",
     "genre": "Historical Fiction, Philosophical Fiction",
     "publisher": "Harcourt / Harvest",
-    "awards": "Nobel Prize in Literature (1998, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1998",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-11-26",
         "dnf": false,
-        "notes": ""
+        "rating": 4,
+        "ratingLabel": "A - Standout",
+        "notes": "p141 \"...since mankind seeks an explanation for everything, whether it be true or false, tales and legends will be invented, containing facts to begin with, then moving gradually away from the facts, until they become pure fantasy.\" p157 \"... if one waits long enough, the truth becomes a lie and a lie becomes the truth.\""
       }
     ],
     "rating": 4,
@@ -4635,7 +5810,7 @@
     "translator": "",
     "genre": "Poetry",
     "publisher": "Pocket Books / MTV Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4655,7 +5830,7 @@
     "translator": "",
     "genre": "Gothic Horror, Science Fiction",
     "publisher": "Bantam Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4675,7 +5850,14 @@
     "translator": "",
     "genre": "History, Non-Fiction",
     "publisher": "Crest Books / Fawcett",
-    "awards": "National Book Award for Nonfiction (1961)",
+    "awards": [
+      {
+        "award": "National Book Award for Nonfiction",
+        "place": "Winner",
+        "year": "1961",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4695,7 +5877,14 @@
     "translator": "Thomas P. Whitney & Harry Willetts",
     "genre": "History, Political Non-Fiction",
     "publisher": "Harper Perennial Modern Classics",
-    "awards": "Nobel Prize in Literature (1970, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1970",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4715,7 +5904,7 @@
     "translator": "",
     "genre": "Adventure, Travel, Memoir",
     "publisher": "McClelland & Stewart",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4735,7 +5924,26 @@
     "translator": "",
     "genre": "Historical Fiction, Classics",
     "publisher": "Penguin Modern Classics",
-    "awards": "Nobel Prize in Literature (1962, Author), Pulitzer Prize for Fiction (1940), National Book Award (1939)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1962",
+        "notes": "Author"
+      },
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1940",
+        "notes": ""
+      },
+      {
+        "award": "National Book Award",
+        "place": "Winner",
+        "year": "1939",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4755,7 +5963,26 @@
     "translator": "",
     "genre": "Historical Fiction, Classics",
     "publisher": "The Viking Press",
-    "awards": "Nobel Prize in Literature (1962, Author), Pulitzer Prize for Fiction (1940), National Book Award (1939)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1962",
+        "notes": "Author"
+      },
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Winner",
+        "year": "1940",
+        "notes": ""
+      },
+      {
+        "award": "National Book Award",
+        "place": "Winner",
+        "year": "1939",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4775,11 +6002,20 @@
     "translator": "",
     "genre": "Classics, Fiction",
     "publisher": "The Viking Press",
-    "awards": "Nobel Prize in Literature (1962, Author)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "1962",
+        "notes": "Author"
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-08-27",
         "dnf": false,
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": "Tortilla Flat"
       }
     ],
@@ -4801,7 +6037,7 @@
     "translator": "",
     "genre": "Gothic Horror",
     "publisher": "Signet Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4821,7 +6057,7 @@
     "translator": "Lionel Giles",
     "genre": "Military Strategy, Philosophy",
     "publisher": "Dover Publications",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4841,7 +6077,7 @@
     "translator": "",
     "genre": "Coming-of-Age, Sports Fiction",
     "publisher": "Vintage",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4861,7 +6097,26 @@
     "translator": "Jennifer Croft",
     "genre": "Literary Fiction, Philosophical Fiction",
     "publisher": "Riverhead Books",
-    "awards": "Nobel Prize in Literature (2018, Author), International Booker Prize (2018), Nike Literary Award (2008)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "2018",
+        "notes": "Author"
+      },
+      {
+        "award": "International Booker Prize",
+        "place": "Winner",
+        "year": "2018",
+        "notes": ""
+      },
+      {
+        "award": "Nike Literary Award",
+        "place": "Winner",
+        "year": "2008",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4881,7 +6136,26 @@
     "translator": "Jennifer Croft",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Riverhead Books",
-    "awards": "Nobel Prize in Literature (2018, Author), Nike Literary Award (2015), International Booker Prize shortlist (2022)",
+    "awards": [
+      {
+        "award": "Nobel Prize in Literature",
+        "place": "Winner",
+        "year": "2018",
+        "notes": "Author"
+      },
+      {
+        "award": "Nike Literary Award",
+        "place": "Winner",
+        "year": "2015",
+        "notes": ""
+      },
+      {
+        "award": "International Booker Prize",
+        "place": "Shortlist",
+        "year": "2022",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4901,7 +6175,14 @@
     "translator": "",
     "genre": "High Fantasy",
     "publisher": "HarperCollins",
-    "awards": "International Fantasy Award (1957)",
+    "awards": [
+      {
+        "award": "International Fantasy Award",
+        "place": "Winner",
+        "year": "1957",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4921,7 +6202,20 @@
     "translator": "",
     "genre": "High Fantasy",
     "publisher": "HarperCollins",
-    "awards": "New York Herald Tribune Children's Spring Book Festival Award (1938), Carnegie Medal nominee (1937)",
+    "awards": [
+      {
+        "award": "New York Herald Tribune Children's Spring Book Festival Award",
+        "place": "Winner",
+        "year": "1938",
+        "notes": ""
+      },
+      {
+        "award": "Carnegie Medal",
+        "place": "Nominee",
+        "year": "1937",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4941,7 +6235,20 @@
     "translator": "",
     "genre": "High Fantasy",
     "publisher": "Unwin Paperbacks",
-    "awards": "New York Herald Tribune Children's Spring Book Festival Award (1938), Carnegie Medal nominee (1937)",
+    "awards": [
+      {
+        "award": "New York Herald Tribune Children's Spring Book Festival Award",
+        "place": "Winner",
+        "year": "1938",
+        "notes": ""
+      },
+      {
+        "award": "Carnegie Medal",
+        "place": "Nominee",
+        "year": "1937",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4961,7 +6268,14 @@
     "translator": "",
     "genre": "High Fantasy",
     "publisher": "HarperCollins",
-    "awards": "International Fantasy Award (1957)",
+    "awards": [
+      {
+        "award": "International Fantasy Award",
+        "place": "Winner",
+        "year": "1957",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -4981,7 +6295,14 @@
     "translator": "",
     "genre": "High Fantasy",
     "publisher": "HarperCollins",
-    "awards": "International Fantasy Award (1957)",
+    "awards": [
+      {
+        "award": "International Fantasy Award",
+        "place": "Winner",
+        "year": "1957",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5001,7 +6322,7 @@
     "translator": "Richard Pevear & Larissa Volokhonsky",
     "genre": "Literary Realism, Classics",
     "publisher": "Everyman's Library",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5021,7 +6342,7 @@
     "translator": "Aylmer & Louise Maude",
     "genre": "Literary Realism, Classics",
     "publisher": "Wordsworth Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5041,7 +6362,7 @@
     "translator": "Aylmer & Louise Maude",
     "genre": "Historical Fiction, Classics",
     "publisher": "Oxford World's Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5061,7 +6382,14 @@
     "translator": "",
     "genre": "Science Fiction, Satire",
     "publisher": "Dial Press",
-    "awards": "Hugo Award nominee (1964)",
+    "awards": [
+      {
+        "award": "Hugo Award",
+        "place": "Nominee",
+        "year": "1964",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5081,11 +6409,13 @@
     "translator": "",
     "genre": "Science Fiction, Satire",
     "publisher": "Berkley Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2010-04-22",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -5107,7 +6437,7 @@
     "translator": "",
     "genre": "Dystopian, Science Fiction",
     "publisher": "Dial Press",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5127,11 +6457,26 @@
     "translator": "",
     "genre": "Science Fiction, Satire",
     "publisher": "Dell Fiction",
-    "awards": "Hugo Award nominee (1970), Nebula Award nominee (1969)",
+    "awards": [
+      {
+        "award": "Hugo Award",
+        "place": "Nominee",
+        "year": "1970",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award",
+        "place": "Nominee",
+        "year": "1969",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2008-06-19",
         "dnf": false,
+        "rating": null,
+        "ratingLabel": "",
         "notes": ""
       }
     ],
@@ -5153,7 +6498,7 @@
     "translator": "",
     "genre": "Science Fiction, Short Stories",
     "publisher": "Vintage Classics (Penguin)",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5173,7 +6518,14 @@
     "translator": "",
     "genre": "Postmodern Fiction, Satire",
     "publisher": "Back Bay Books",
-    "awards": "TIME All-Time 100 Novels (2005)",
+    "awards": [
+      {
+        "award": "TIME All-Time 100 Novels",
+        "place": "Winner",
+        "year": "2005",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5193,11 +6545,13 @@
     "translator": "",
     "genre": "Exploration, Non-Fiction",
     "publisher": "Breakwater Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [
       {
         "date": "2026-10-01",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -5219,7 +6573,7 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5239,12 +6593,27 @@
     "translator": "",
     "genre": "Science Fiction",
     "publisher": "Tor.com",
-    "awards": "Hugo Award for Best Novella (2018, 2019), Nebula Award for Best Novella (2018)",
+    "awards": [
+      {
+        "award": "Hugo Award for Best Novella",
+        "place": "Winner",
+        "year": "2018, 2019",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award for Best Novella",
+        "place": "Winner",
+        "year": "2018",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-11-12",
         "dnf": false,
-        "notes": ""
+        "rating": 4,
+        "ratingLabel": "A - Standout",
+        "notes": "East fun read but quite though provoking and relevant in this time of rapid AI advancement"
       }
     ],
     "rating": 4,
@@ -5265,7 +6634,7 @@
     "translator": "",
     "genre": "Biography, Music",
     "publisher": "Owl Books / Henry Holt",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5285,7 +6654,7 @@
     "translator": "",
     "genre": "Gothic Fiction, Philosophical Fiction",
     "publisher": "Signet Classics",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5305,7 +6674,7 @@
     "translator": "",
     "genre": "Western, Literary Fiction",
     "publisher": "Vintage Classics (Penguin)",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5325,7 +6694,7 @@
     "translator": "",
     "genre": "Science Fiction, Cyberpunk",
     "publisher": "DAW Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5345,7 +6714,32 @@
     "translator": "",
     "genre": "Science Fiction, Fantasy",
     "publisher": "SF Masterworks / Gollancz",
-    "awards": "World Fantasy Award (1981, series), Nebula Award for Best Novel (1981, The Claw of the Conciliator), Locus Award for Best Fantasy Novel (1983, The Sword of the Lictor), John W. Campbell Memorial Award (1984, The Citadel of the Autarch)",
+    "awards": [
+      {
+        "award": "World Fantasy Award",
+        "place": "Winner",
+        "year": "1981",
+        "notes": "series"
+      },
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Winner",
+        "year": "1981",
+        "notes": "The Claw of the Conciliator"
+      },
+      {
+        "award": "Locus Award for Best Fantasy Novel",
+        "place": "Winner",
+        "year": "1983",
+        "notes": "The Sword of the Lictor"
+      },
+      {
+        "award": "John W. Campbell Memorial Award",
+        "place": "Winner",
+        "year": "1984",
+        "notes": "The Citadel of the Autarch"
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5365,7 +6759,7 @@
     "translator": "",
     "genre": "Modernist Fiction",
     "publisher": "Vintage Classics (Penguin)",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5385,7 +6779,7 @@
     "translator": "",
     "genre": "Literary Fiction, Classics",
     "publisher": "Harper Perennial",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5405,7 +6799,7 @@
     "translator": "",
     "genre": "Science Fiction, Post-Apocalyptic",
     "publisher": "Penguin Books",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5425,7 +6819,14 @@
     "translator": "Eric Ozawa",
     "genre": "Literary Fiction, Slice of Life",
     "publisher": "Harper Perennial",
-    "awards": "Chiyoda Literature Prize (2009)",
+    "awards": [
+      {
+        "award": "Chiyoda Literature Prize",
+        "place": "Winner",
+        "year": "2009",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5445,7 +6846,20 @@
     "translator": "",
     "genre": "Graphic Novel, Indigenous Fiction",
     "publisher": "Douglas & McIntyre",
-    "awards": "Doug Wright Award nominee (2010), Joe Shuster Award nominee (2010)",
+    "awards": [
+      {
+        "award": "Doug Wright Award",
+        "place": "Nominee",
+        "year": "2010",
+        "notes": ""
+      },
+      {
+        "award": "Joe Shuster Award",
+        "place": "Nominee",
+        "year": "2010",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5465,7 +6879,7 @@
     "translator": "",
     "genre": "Indigenous Art & Culture",
     "publisher": "Haida / Indigenous Press",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5485,7 +6899,14 @@
     "translator": "Mark Ealey",
     "genre": "Historical Fiction, Literary Fiction",
     "publisher": "Harvest Books",
-    "awards": "Yomiuri Prize for Literature (1983)",
+    "awards": [
+      {
+        "award": "Yomiuri Prize for Literature",
+        "place": "Winner",
+        "year": "1983",
+        "notes": ""
+      }
+    ],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""
@@ -5505,7 +6926,7 @@
     "translator": "",
     "genre": "True Crime, Memoir",
     "publisher": "Pan Macmillan",
-    "awards": "",
+    "awards": [],
     "dateRead": [],
     "rating": null,
     "ratingLabel": ""

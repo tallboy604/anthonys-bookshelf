@@ -1,0 +1,586 @@
+{
+  "Abdulrazak Gurnah": {
+    "countryCode": "TZ",
+    "country": "Tanzania"
+  },
+  "Adrienne Drobnies": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Agatha Christie": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Akira Yoshimura": {
+    "countryCode": "JP",
+    "country": "Japan"
+  },
+  "Albert Camus": {
+    "countryCode": "DZ",
+    "country": "Algeria"
+  },
+  "Aldous Huxley": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Aleksandr Solzhenitsyn": {
+    "countryCode": "RU",
+    "country": "Russia"
+  },
+  "Alex Garland": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Alexander Pushkin": {
+    "countryCode": "RU",
+    "country": "Russia"
+  },
+  "Ann Patchett": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Annie Proulx": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Anonymous": {
+    "countryCode": "",
+    "country": ""
+  },
+  "Anthony Boucher": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Anthony Bourdain": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Anthony Bourdain, Joel Rose & Langdon Foss": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Anthony Bourdain, Joel Rose, Alé Garza & José Villarrubia": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Anthony Bourdain, Joel Rose, et al.": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Anthony Doerr": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Arthur C. Clarke": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Arthur Conan Doyle": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Ayn Rand": {
+    "countryCode": "RU",
+    "country": "Russia"
+  },
+  "Barbara Kingsolver": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Bram Stoker": {
+    "countryCode": "IE",
+    "country": "Ireland"
+  },
+  "C. C. Humphreys": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Carl Sagan": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Charles Dickens": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Charlotte Brontë": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Chris Hadfield": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Cormac McCarthy": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Daniel Keyes": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "David Foster Wallace": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Denis Johnson": {
+    "countryCode": "DE",
+    "country": "Germany"
+  },
+  "Diane Wei Liang": {
+    "countryCode": "CN",
+    "country": "China"
+  },
+  "Dillon Wallace": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Don DeLillo": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Don Starkell": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Douglas Coupland": {
+    "countryCode": "DE",
+    "country": "Germany"
+  },
+  "Edgar Allan Poe": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Emily Brontë": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Ernest Hemingway": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Evelyn Waugh": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "F. Scott Fitzgerald": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Farley Mowat": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Frank Herbert": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Franz Kafka": {
+    "countryCode": "CZ",
+    "country": "Czechia"
+  },
+  "Fyodor Dostoevsky": {
+    "countryCode": "RU",
+    "country": "Russia"
+  },
+  "Gabriel García Márquez": {
+    "countryCode": "CO",
+    "country": "Colombia"
+  },
+  "Gene Wolfe": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "George Eliot": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "George Orwell": {
+    "countryCode": "IN",
+    "country": "India"
+  },
+  "George R. R. Martin": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Harper Lee": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Haruki Murakami": {
+    "countryCode": "JP",
+    "country": "Japan"
+  },
+  "Herman Melville": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Hermann Hesse": {
+    "countryCode": "DE",
+    "country": "Germany"
+  },
+  "Herodotus": {
+    "countryCode": "TR",
+    "country": "Turkey"
+  },
+  "Hetxw'ms Gyetxw (Brett D. Huson)": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Homer": {
+    "countryCode": "GR",
+    "country": "Greece"
+  },
+  "Ian Fleming": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Ian McEwan": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Isaac Asimov": {
+    "countryCode": "RU",
+    "country": "Russia"
+  },
+  "Ishmael Beah": {
+    "countryCode": "SL",
+    "country": "Sierra Leone"
+  },
+  "Italo Calvino": {
+    "countryCode": "CU",
+    "country": "Cuba"
+  },
+  "J. D. Salinger": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "J. R. R. Tolkien": {
+    "countryCode": "ZA",
+    "country": "South Africa"
+  },
+  "Jack London": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "James Clavell": {
+    "countryCode": "AU",
+    "country": "Australia"
+  },
+  "James Joyce": {
+    "countryCode": "IE",
+    "country": "Ireland"
+  },
+  "Jane Austen": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Jenny March": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "John Fowles": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "John Freeman (ed.)": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "John le Carré": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "John Steinbeck": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "John Williams": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "John Wyndham": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Jorge Luis Borges": {
+    "countryCode": "AR",
+    "country": "Argentina"
+  },
+  "José Saramago": {
+    "countryCode": "PT",
+    "country": "Portugal"
+  },
+  "Joseph Conrad": {
+    "countryCode": "UA",
+    "country": "Ukraine"
+  },
+  "Joy Kogawa": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Kazuo Ishiguro": {
+    "countryCode": "JP",
+    "country": "Japan"
+  },
+  "Ken Follett": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Khaled Hosseini": {
+    "countryCode": "AF",
+    "country": "Afghanistan"
+  },
+  "Kurt Vonnegut": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Lanling Xiaoxiao Sheng": {
+    "countryCode": "CN",
+    "country": "China"
+  },
+  "Larry McMurtry": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Leo Tolstoy": {
+    "countryCode": "RU",
+    "country": "Russia"
+  },
+  "Lorenzo Carcaterra": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Madeline Miller": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Malcolm X & Alex Haley": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Marcus Aurelius": {
+    "countryCode": "IT",
+    "country": "Italy"
+  },
+  "Margaret Atwood": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Marilynne Robinson": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Martha Wells": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Mary Shelley": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Max Hastings": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Michael Crichton": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Michael Cunningham": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Michael Nicoll Yahgulanaas": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Mikhail Bulgakov": {
+    "countryCode": "UA",
+    "country": "Ukraine"
+  },
+  "Milan Kundera": {
+    "countryCode": "CZ",
+    "country": "Czechia"
+  },
+  "N. Scott Momaday": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Niccolò Machiavelli": {
+    "countryCode": "IT",
+    "country": "Italy"
+  },
+  "Nien Cheng": {
+    "countryCode": "CN",
+    "country": "China"
+  },
+  "Octavia E. Butler": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Olga Tokarczuk": {
+    "countryCode": "PL",
+    "country": "Poland"
+  },
+  "Oscar Wilde": {
+    "countryCode": "IE",
+    "country": "Ireland"
+  },
+  "Patrick deWitt": {
+    "countryCode": "CA",
+    "country": "Canada"
+  },
+  "Paul Murray": {
+    "countryCode": "IE",
+    "country": "Ireland"
+  },
+  "Pearl S. Buck": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Peter Mann": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Philip K. Dick": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Philip Roth": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Piers Paul Read": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Ray Bradbury": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Richard Adams": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Richard E. Byrd": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Richard Wright": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Robert A. Heinlein": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Roberto Bolaño": {
+    "countryCode": "CL",
+    "country": "Chile"
+  },
+  "Rusty Young & Thomas McFadden": {
+    "countryCode": "AU",
+    "country": "Australia"
+  },
+  "Satoshi Yagisawa": {
+    "countryCode": "JP",
+    "country": "Japan"
+  },
+  "Shūsaku Endō": {
+    "countryCode": "JP",
+    "country": "Japan"
+  },
+  "Stanisław Lem": {
+    "countryCode": "UA",
+    "country": "Ukraine"
+  },
+  "Stephen Hawking": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Stephen King": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Stieg Larsson": {
+    "countryCode": "SE",
+    "country": "Sweden"
+  },
+  "Sun Tzu": {
+    "countryCode": "CN",
+    "country": "China"
+  },
+  "Tad Williams": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Thomas Pynchon": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Timothy White": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Toni Morrison": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Truman Capote": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Tupac Shakur": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Ursula K. Le Guin": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Viktor E. Frankl": {
+    "countryCode": "AT",
+    "country": "Austria"
+  },
+  "Virginia Woolf": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "Vladimir Nabokov": {
+    "countryCode": "RU",
+    "country": "Russia"
+  },
+  "Walter M. Miller, Jr.": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Walter Tevis": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "William Faulkner": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "William Finnegan": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "William Golding": {
+    "countryCode": "GB",
+    "country": "United Kingdom"
+  },
+  "William L. Shirer": {
+    "countryCode": "US",
+    "country": "United States"
+  },
+  "Yasunari Kawabata": {
+    "countryCode": "JP",
+    "country": "Japan"
+  },
+  "Yukio Mishima": {
+    "countryCode": "JP",
+    "country": "Japan"
+  }
+}

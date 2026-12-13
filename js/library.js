@@ -3,6 +3,46 @@
  * description sanitization, and responsive walnut shelf packing.
  */
 
+import { getCountryFlagSvg } from './flags.js';
+
+const regionDisplayNames =
+  typeof Intl !== 'undefined' && typeof Intl.DisplayNames === 'function'
+    ? new Intl.DisplayNames(['en'], { type: 'region' })
+    : null;
+
+function resolveAuthorCountry(author, authorsMap = {}) {
+  const rawEntry = authorsMap && typeof authorsMap === 'object' ? authorsMap[author] : null;
+  const codeRaw =
+    typeof rawEntry === 'string'
+      ? rawEntry
+      : rawEntry && typeof rawEntry === 'object'
+        ? rawEntry.countryCode || rawEntry.country_code || ''
+        : '';
+  const countryCode = String(codeRaw || '').trim().toUpperCase();
+  if (!countryCode) {
+    return { countryCode: '', countryName: '', flagSvg: '' };
+  }
+
+  let countryName =
+    rawEntry && typeof rawEntry === 'object' && rawEntry.country
+      ? String(rawEntry.country).trim()
+      : '';
+  if (!countryName && regionDisplayNames) {
+    try {
+      countryName = regionDisplayNames.of(countryCode) || countryCode;
+    } catch {
+      countryName = countryCode;
+    }
+  }
+  if (!countryName) countryName = countryCode;
+
+  return {
+    countryCode,
+    countryName,
+    flagSvg: getCountryFlagSvg(countryCode)
+  };
+}
+
 const CURATED_COVER_PALETTE = [
   { spineColor: '#8E3B2E', textColor: '#F6EDE0' },
   { spineColor: '#2C3E4C', textColor: '#F3EFE6' },
@@ -186,71 +226,173 @@ function splitAwardClauses(awardsStr) {
   return clauses;
 }
 
-function matchMajorAward(clause) {
-  const lower = String(clause || '').toLowerCase();
-  if (/\b(finalist|shortlist|longlist|nominee)\b/.test(lower)) return null;
+export function parseAwardEntry(rawItem) {
+  if (rawItem && typeof rawItem === 'object') {
+    const award = rawItem.award ? String(rawItem.award).trim() : '';
+    const place = rawItem.place ? String(rawItem.place).trim() : 'Winner';
+    const year = rawItem.year !== undefined && rawItem.year !== null ? String(rawItem.year).trim() : '';
+    const notes = rawItem.notes ? String(rawItem.notes).trim() : '';
+    return award ? { award, place, year, notes } : null;
+  }
+
+  let text = String(rawItem || '').trim();
+  if (!text) return null;
+
+  let year = '';
+  let notes = '';
+  const parenMatch = text.match(/\s*\(([^)]+)\)\s*$/);
+  if (parenMatch) {
+    text = text.slice(0, parenMatch.index).trim();
+    const parts = parenMatch[1].split(',').map((s) => s.trim()).filter(Boolean);
+    const yearParts = [];
+    const noteParts = [];
+    for (const p of parts) {
+      if (/^\d{4}$/.test(p)) yearParts.push(p);
+      else noteParts.push(p);
+    }
+    year = yearParts.join(', ');
+    notes = noteParts.join(', ');
+  }
+
+  let place = 'Winner';
+  const placeMatch = text.match(/\s+(finalist|shortlist|longlist|nominee)$/i);
+  if (placeMatch) {
+    const rawPlace = placeMatch[1].toLowerCase();
+    place = rawPlace.charAt(0).toUpperCase() + rawPlace.slice(1);
+    text = text.slice(0, placeMatch.index).trim();
+  }
+
+  return text ? { award: text, place, year, notes } : null;
+}
+
+export function formatAwardEntryText(entry) {
+  if (!entry || !entry.award) return '';
+  const details = [];
+  if (entry.place && entry.place.toLowerCase() !== 'winner') {
+    details.push(entry.place);
+  }
+  if (entry.year) details.push(entry.year);
+  if (entry.notes) details.push(entry.notes);
+  return details.length > 0 ? `${entry.award} (${details.join(', ')})` : entry.award;
+}
+
+export function normalizeAwardsList(rawAwards) {
+  if (Array.isArray(rawAwards)) {
+    return rawAwards.map(parseAwardEntry).filter(Boolean);
+  }
+  return splitAwardClauses(rawAwards).map(parseAwardEntry).filter(Boolean);
+}
+
+function matchMajorAward(entryOrText) {
+  const entry = parseAwardEntry(entryOrText);
+  if (!entry) return null;
+
+  const lower = entry.award.toLowerCase();
+  const isDimmed = entry.place.toLowerCase() !== 'winner';
+  const suffix = isDimmed ? ` (${entry.place})` : '';
 
   if (lower.includes('nobel prize')) {
     return {
       key: 'nobel',
       shortLabel: 'N',
-      name: 'Nobel Prize in Literature',
-      badgeClass: 'award-nobel'
+      name: `Nobel Prize in Literature${suffix}`,
+      badgeClass: 'award-nobel',
+      isDimmed
     };
   }
   if (lower.includes('pulitzer prize')) {
     return {
       key: 'pulitzer',
       shortLabel: 'P',
-      name: 'Pulitzer Prize',
-      badgeClass: 'award-pulitzer'
+      name: `Pulitzer Prize${suffix}`,
+      badgeClass: 'award-pulitzer',
+      isDimmed
     };
   }
   if (lower.includes('booker prize')) {
+    const baseName = lower.includes('international booker') ? 'International Booker Prize' : 'Booker Prize';
     return {
       key: 'booker',
       shortLabel: 'B',
-      name: lower.includes('international booker') ? 'International Booker Prize' : 'Booker Prize',
-      badgeClass: 'award-booker'
+      name: `${baseName}${suffix}`,
+      badgeClass: 'award-booker',
+      isDimmed
     };
   }
   if (lower.includes('national book award')) {
     return {
       key: 'nba',
       shortLabel: 'NBA',
-      name: 'National Book Award',
-      badgeClass: 'award-nba'
+      name: `National Book Award${suffix}`,
+      badgeClass: 'award-nba',
+      isDimmed
     };
   }
-  return null;
+  if (lower.includes('hugo award')) {
+    const baseName = lower.includes('retro hugo') ? 'Retro Hugo Award' : 'Hugo Award';
+    return {
+      key: 'hugo',
+      shortLabel: 'H',
+      name: `${baseName}${suffix}`,
+      badgeClass: 'award-hugo',
+      isDimmed
+    };
+  }
+  if (lower.includes('nebula award')) {
+    return {
+      key: 'nebula',
+      shortLabel: 'Nb',
+      name: `Nebula Award${suffix}`,
+      badgeClass: 'award-nebula',
+      isDimmed
+    };
+  }
+  return {
+    key: 'other',
+    shortLabel: '★',
+    name: formatAwardEntryText(entry),
+    badgeClass: 'award-other',
+    isDimmed
+  };
 }
 
 /**
- * Extracts major literary award badges (winners only, ignoring finalists/shortlists/nominees)
- * for Nobel, Pulitzer, Booker, and National Book Award.
- * @param {string | undefined | null} awardsStr
- * @returns {Array<{ key: string, shortLabel: string, name: string, badgeClass: string }>}
+ * Extracts literary award badges (winners full, nominees/finalists/shortlists dimmed)
+ * for Nobel, Pulitzer, Booker, National Book Award, Hugo, Nebula, and other awards.
+ * @param {Array<Record<string, any>> | string[] | string | undefined | null} rawAwards
+ * @returns {Array<{ key: string, shortLabel: string, name: string, badgeClass: string, isDimmed: boolean }>}
  */
-export function getMajorAwards(awardsStr) {
+export function getMajorAwards(rawAwards) {
   const found = new Map();
-  for (const clause of splitAwardClauses(awardsStr)) {
-    const badge = matchMajorAward(clause);
-    if (badge && !found.has(badge.key)) {
-      found.set(badge.key, badge);
+  for (const entry of normalizeAwardsList(rawAwards)) {
+    const badge = matchMajorAward(entry);
+    if (!badge) continue;
+
+    if (!found.has(badge.key)) {
+      found.set(badge.key, { ...badge });
+    } else {
+      const existing = found.get(badge.key);
+      if (existing.isDimmed && !badge.isDimmed) {
+        existing.isDimmed = false;
+        existing.name = badge.name;
+      } else if (badge.key === 'other' && existing.isDimmed === badge.isDimmed) {
+        existing.name = `${existing.name}, ${badge.name}`;
+      }
     }
   }
   return [...found.values()];
 }
 
 /**
- * Splits an awards string into individual entries with optional matching major award badge.
- * @param {string | undefined | null} awardsStr
- * @returns {Array<{ text: string, badge: { key: string, shortLabel: string, name: string, badgeClass: string } | null }>}
+ * Normalizes awards into individual entries with matching award badge (dimmed for non-winners).
+ * @param {Array<Record<string, any>> | string[] | string | undefined | null} rawAwards
+ * @returns {Array<{ text: string, award: string, place: string, year: string, notes: string, badge: { key: string, shortLabel: string, name: string, badgeClass: string, isDimmed: boolean } | null }>}
  */
-export function getAwardEntries(awardsStr) {
-  return splitAwardClauses(awardsStr).map((text) => ({
-    text,
-    badge: matchMajorAward(text)
+export function getAwardEntries(rawAwards) {
+  return normalizeAwardsList(rawAwards).map((entry) => ({
+    ...entry,
+    text: formatAwardEntryText(entry),
+    badge: matchMajorAward(entry)
   }));
 }
 
@@ -357,8 +499,9 @@ export function buildCoverCandidates(cleanIsbn, coverId, size) {
  * Normalizes a raw JSON book entry with Open Library cover URLs and archival fallbacks.
  * @param {Record<string, any>} raw
  * @param {number} index
+ * @param {Record<string, any>} [authorsMap={}]
  */
-export function normalizeBook(raw, index) {
+export function normalizeBook(raw, index, authorsMap = {}) {
   const title = String(raw.title || 'Untitled Volume').trim();
   const author = String(raw.author || 'Unknown Author').trim();
   const id = String(raw.id || `${title}-${author}-${index}`)
@@ -380,10 +523,11 @@ export function normalizeBook(raw, index) {
   const originalYear = extractYear(raw.originalPublishedDate);
   const effectiveYear = originalYear !== null ? originalYear : publishedYear;
 
-  const parsedRating =
+  const parsedBookRating =
     raw.rating === null || raw.rating === undefined || raw.rating === ''
       ? null
       : Math.max(1, Math.min(5, Math.round(Number(raw.rating))));
+  const bookRatingLabel = raw.ratingLabel ? String(raw.ratingLabel).trim() : '';
 
   const genreRaw = raw.genre ? String(raw.genre).trim() : 'General';
   const genres = genreRaw
@@ -395,8 +539,6 @@ export function normalizeBook(raw, index) {
   const coverLargeUrls = buildCoverCandidates(cleanIsbn, coverId, 'L');
   const pages = Number(raw.pages) || 0;
   const words = raw.words ? String(raw.words).trim() : '';
-  const ratingLabel = raw.ratingLabel ? String(raw.ratingLabel).trim() : '';
-  const ratingTier = getRatingTier(parsedRating, ratingLabel);
 
   const workKey = raw.workKey ? String(raw.workKey).trim() : '';
   const openLibraryUrl = workKey
@@ -409,30 +551,50 @@ export function normalizeBook(raw, index) {
     cleanIsbn || `${title} ${author}`
   )}`;
 
-  const dateReadEntries = normalizeReadEntries(raw.dateRead, raw.read, raw.dnf, raw.notes);
-  const latestReadEntry = getLatestReadEntry(dateReadEntries);
+  const dateReadEntries = normalizeReadEntries(
+    raw.dateRead,
+    raw.read,
+    raw.dnf,
+    raw.notes,
+    parsedBookRating,
+    bookRatingLabel
+  );
+  const readHistory = sortReadHistoryEntries(dateReadEntries);
+  const latestReadEntry = readHistory[0] || null;
+  const latestRatedEntry =
+    readHistory.find((entry) => entry.rating !== null || entry.ratingLabel !== '') || null;
+
+  const parsedRating = latestRatedEntry ? latestRatedEntry.rating : parsedBookRating;
+  const ratingLabel = latestRatedEntry ? latestRatedEntry.ratingLabel : bookRatingLabel;
+  const ratingTier = getRatingTier(parsedRating, ratingLabel);
+
   const read = dateReadEntries.length > 0;
   const dnf = Boolean(latestReadEntry?.dnf);
   const notes =
     latestReadEntry?.notes ||
-    dateReadEntries
+    readHistory
       .map((entry) => entry.notes)
       .filter(Boolean)
       .join('\n\n');
-  const dateReadDisplay = dateReadEntries
+  const dateReadDisplay = readHistory
     .map((entry) => {
       const formatted = formatDateReadText(entry.date);
       if (!formatted) return '';
-      return dateReadEntries.length > 1 && entry.dnf ? `${formatted} (DNF)` : formatted;
+      return readHistory.length > 1 && entry.dnf ? `${formatted} (DNF)` : formatted;
     })
     .filter(Boolean)
     .join(', ');
+
+  const authorCountry = resolveAuthorCountry(author, authorsMap);
 
   return {
     id,
     title,
     author,
     authorLastName,
+    authorCountryCode: authorCountry.countryCode,
+    authorCountryName: authorCountry.countryName,
+    authorFlagSvg: authorCountry.flagSvg,
     isbn: cleanIsbn,
     coverId,
     workKey,
@@ -450,10 +612,11 @@ export function normalizeBook(raw, index) {
     genres: genres.length > 0 ? genres : ['General'],
     format: String(raw.format || 'paperback').toLowerCase(),
     publisher: raw.publisher ? String(raw.publisher).trim() : '',
-    awards: raw.awards ? String(raw.awards).trim() : '',
+    awards: normalizeAwardsList(raw.awards),
     majorAwards: getMajorAwards(raw.awards),
     awardEntries: getAwardEntries(raw.awards),
     dateRead: dateReadEntries,
+    readHistory,
     dateReadDisplay,
     dnf,
     finishedInfo: formatRelativeDateFinished(latestReadEntry?.date || '', new Date(), dnf),
@@ -473,26 +636,71 @@ export function normalizeBook(raw, index) {
   };
 }
 
+function parseReadEntryRating(rawRating, rawRatingLabel) {
+  const parsedRating =
+    rawRating === null || rawRating === undefined || rawRating === ''
+      ? null
+      : Math.max(1, Math.min(5, Math.round(Number(rawRating))));
+  const cleanLabel = rawRatingLabel ? String(rawRatingLabel).trim() : '';
+  return {
+    rating: Number.isNaN(parsedRating) ? null : parsedRating,
+    ratingLabel: cleanLabel,
+    ratingTier: getRatingTier(Number.isNaN(parsedRating) ? null : parsedRating, cleanLabel)
+  };
+}
+
 /**
- * Normalizes raw dateRead (array of { date, dnf, notes } objects or legacy string)
+ * Normalizes raw dateRead (array of { date, dnf, rating, ratingLabel, notes } objects or legacy string)
  * into a clean array of read-session objects.
  * @param {unknown} rawDateRead
  * @param {unknown} [legacyRead]
  * @param {unknown} [legacyDnf]
  * @param {unknown} [legacyNotes]
- * @returns {Array<{ date: string, dnf: boolean, notes: string }>}
+ * @param {number | null} [fallbackRating]
+ * @param {string} [fallbackRatingLabel]
+ * @returns {Array<{
+ *   date: string,
+ *   dateDisplay: string,
+ *   dnf: boolean,
+ *   rating: number | null,
+ *   ratingLabel: string,
+ *   ratingTier: ReturnType<typeof getRatingTier>,
+ *   notes: string,
+ *   timestamp: number
+ * }>}
  */
-export function normalizeReadEntries(rawDateRead, legacyRead = false, legacyDnf = false, legacyNotes = '') {
+export function normalizeReadEntries(
+  rawDateRead,
+  legacyRead = false,
+  legacyDnf = false,
+  legacyNotes = '',
+  fallbackRating = null,
+  fallbackRatingLabel = ''
+) {
   const fallbackNotes = legacyNotes ? String(legacyNotes).trim() : '';
+  const fallbackRatingInfo = parseReadEntryRating(fallbackRating, fallbackRatingLabel);
 
   if (Array.isArray(rawDateRead)) {
     return rawDateRead
       .filter((entry) => entry && typeof entry === 'object')
-      .map((entry) => ({
-        date: entry.date ? String(entry.date).trim() : '',
-        dnf: Boolean(entry.dnf),
-        notes: entry.notes ? String(entry.notes).trim() : ''
-      }));
+      .map((entry) => {
+        const date = entry.date ? String(entry.date).trim() : '';
+        const parsedDate = parseFinishedDate(date);
+        const hasOwnRating =
+          entry.rating !== undefined || entry.ratingLabel !== undefined;
+        const ratingInfo = hasOwnRating
+          ? parseReadEntryRating(entry.rating, entry.ratingLabel)
+          : fallbackRatingInfo;
+
+        return {
+          date,
+          dateDisplay: date ? formatDateReadText(date) : 'Date not recorded',
+          dnf: Boolean(entry.dnf),
+          ...ratingInfo,
+          notes: entry.notes ? String(entry.notes).trim() : '',
+          timestamp: parsedDate ? parsedDate.timestamp : -1
+        };
+      });
   }
 
   const rawText = rawDateRead ? String(rawDateRead).trim() : '';
@@ -501,17 +709,27 @@ export function normalizeReadEntries(rawDateRead, legacyRead = false, legacyDnf 
     const noteMatch = rawText.match(/\(([^)]+)\)/);
     const parsedNotes = noteMatch ? noteMatch[1].trim() : fallbackNotes;
     if (matches.length > 0) {
-      return matches.map((m, idx) => ({
-        date: m[1],
-        dnf: Boolean(legacyDnf),
-        notes: idx === matches.length - 1 ? parsedNotes : ''
-      }));
+      return matches.map((m, idx) => {
+        const parsedDate = parseFinishedDate(m[1]);
+        return {
+          date: m[1],
+          dateDisplay: formatDateReadText(m[1]),
+          dnf: Boolean(legacyDnf),
+          ...fallbackRatingInfo,
+          notes: idx === matches.length - 1 ? parsedNotes : '',
+          timestamp: parsedDate ? parsedDate.timestamp : -1
+        };
+      });
     }
+    const parsedDate = parseFinishedDate(rawText);
     return [
       {
         date: rawText,
+        dateDisplay: formatDateReadText(rawText) || 'Date not recorded',
         dnf: Boolean(legacyDnf),
-        notes: parsedNotes
+        ...fallbackRatingInfo,
+        notes: parsedNotes,
+        timestamp: parsedDate ? parsedDate.timestamp : -1
       }
     ];
   }
@@ -520,8 +738,11 @@ export function normalizeReadEntries(rawDateRead, legacyRead = false, legacyDnf 
     return [
       {
         date: '',
+        dateDisplay: 'Date not recorded',
         dnf: Boolean(legacyDnf),
-        notes: fallbackNotes
+        ...fallbackRatingInfo,
+        notes: fallbackNotes,
+        timestamp: -1
       }
     ];
   }
@@ -529,19 +750,17 @@ export function normalizeReadEntries(rawDateRead, legacyRead = false, legacyDnf 
   return [];
 }
 
-function getLatestReadEntry(entries) {
-  if (!Array.isArray(entries) || entries.length === 0) return null;
-
-  let bestEntry = entries[entries.length - 1];
-  let bestTs = -1;
-  for (const entry of entries) {
-    const parsed = parseFinishedDate(entry.date);
-    if (parsed && parsed.timestamp >= bestTs) {
-      bestTs = parsed.timestamp;
-      bestEntry = entry;
-    }
-  }
-  return bestEntry;
+function sortReadHistoryEntries(entries) {
+  if (!Array.isArray(entries) || entries.length === 0) return [];
+  return entries
+    .map((entry, idx) => ({ entry, idx }))
+    .sort((a, b) => {
+      const tsA = a.entry.timestamp ?? -1;
+      const tsB = b.entry.timestamp ?? -1;
+      if (tsB !== tsA) return tsB - tsA;
+      return b.idx - a.idx;
+    })
+    .map(({ entry }) => entry);
 }
 
 /**
@@ -738,6 +957,7 @@ export function sortBooksByAuthorAndTitle(books) {
  *   author: string,
  *   genre: string,
  *   era: string,
+ *   country: string,
  *   readStatus: string,
  *   minRating: string,
  *   hasAwards: boolean
@@ -750,10 +970,12 @@ export function matchesFilters(book, filters) {
     const haystack = [
       book.title,
       book.author,
+      book.authorCountryName,
+      book.authorCountryCode,
       book.translator,
       book.genre,
       book.publisher,
-      book.awards,
+      book.awards.map(formatAwardEntryText).join(' '),
       book.isbn,
       book.publishedDate,
       book.originalPublishedDate
@@ -780,6 +1002,10 @@ export function matchesFilters(book, filters) {
     if (filters.era === '2010-plus' && year < 2010) return false;
   }
 
+  if (filters.country && filters.country !== 'all' && book.authorCountryCode !== filters.country) {
+    return false;
+  }
+
   if (filters.readStatus === 'read' && !book.read) return false;
   if (filters.readStatus === 'unread' && book.read) return false;
 
@@ -788,7 +1014,7 @@ export function matchesFilters(book, filters) {
     if (!book.rating || book.rating < min) return false;
   }
 
-  if (filters.hasAwards && !book.awards) {
+  if (filters.hasAwards && book.awards.length === 0) {
     return false;
   }
 

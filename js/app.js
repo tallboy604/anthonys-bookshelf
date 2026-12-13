@@ -13,6 +13,7 @@ const DEFAULT_FILTERS = {
   author: 'all',
   genre: 'all',
   era: 'all',
+  country: 'all',
   readStatus: 'all',
   minRating: 'all',
   hasAwards: false
@@ -33,11 +34,20 @@ const SHEET_SCHEMA_SAMPLE = `[
     "translator": "",
     "genre": "Fantasy, Classics",
     "publisher": "Oneworld Classics",
-    "awards": "Carnegie Medal (1972)",
+    "awards": [
+      {
+        "award": "Carnegie Medal",
+        "place": "Winner",
+        "year": "1972",
+        "notes": ""
+      }
+    ],
     "dateRead": [
       {
         "date": "2026-09-27",
         "dnf": false,
+        "rating": 4,
+        "ratingLabel": "A - Standout",
         "notes": ""
       }
     ],
@@ -320,15 +330,25 @@ function createBookshelfApp() {
       this.loading = true;
       this.loadError = '';
       try {
-        const response = await fetch('./books.json', { cache: 'no-cache' });
-        if (!response.ok) {
-          throw new Error(`HTTP ${response.status} while loading books.json`);
+        const [booksResponse, authorsResponse] = await Promise.all([
+          fetch('./books.json', { cache: 'no-cache' }),
+          fetch('./authors.json', { cache: 'no-cache' }).catch(() => null)
+        ]);
+        if (!booksResponse.ok) {
+          throw new Error(`HTTP ${booksResponse.status} while loading books.json`);
         }
-        const data = await response.json();
+        const data = await booksResponse.json();
         if (!Array.isArray(data)) {
           throw new Error('books.json must contain a JSON array of book objects.');
         }
-        const normalized = data.map((item, idx) => normalizeBook(item, idx));
+        let authorsMap = {};
+        if (authorsResponse && authorsResponse.ok) {
+          const parsedAuthors = await authorsResponse.json();
+          if (parsedAuthors && typeof parsedAuthors === 'object' && !Array.isArray(parsedAuthors)) {
+            authorsMap = parsedAuthors;
+          }
+        }
+        const normalized = data.map((item, idx) => normalizeBook(item, idx, authorsMap));
         const sorted = sortBooksByAuthorAndTitle(normalized);
         this.books = sorted;
         this.enqueueAllCovers(sorted);
@@ -373,11 +393,24 @@ function createBookshelfApp() {
       return [...set].sort((a, b) => a.localeCompare(b));
     },
 
+    get uniqueCountries() {
+      const map = new Map();
+      for (const book of this.books) {
+        if (book.authorCountryCode && !map.has(book.authorCountryCode)) {
+          map.set(book.authorCountryCode, book.authorCountryName || book.authorCountryCode);
+        }
+      }
+      return [...map.entries()]
+        .map(([code, name]) => ({ code, name }))
+        .sort((a, b) => a.name.localeCompare(b.name));
+    },
+
     get activeFilterCount() {
       let count = 0;
       if (this.filters.author !== 'all') count += 1;
       if (this.filters.genre !== 'all') count += 1;
       if (this.filters.era !== 'all') count += 1;
+      if (this.filters.country !== 'all') count += 1;
       if (this.activeView === 'shelf' && this.filters.readStatus !== 'all') count += 1;
       if (this.filters.minRating !== 'all') count += 1;
       if (this.filters.hasAwards) count += 1;
@@ -640,14 +673,6 @@ function createBookshelfApp() {
       } catch {
         this.copiedSample = false;
       }
-    },
-
-    formatPublishedSummary(book) {
-      if (!book) return '';
-      if (book.publishedDate && book.originalPublishedDate && book.publishedDate !== book.originalPublishedDate) {
-        return `${book.publishedDate} (First pub. ${book.originalPublishedDate})`;
-      }
-      return book.publishedDate || book.originalPublishedDate || 'Not listed';
     },
 
     coverSlotClasses(item) {

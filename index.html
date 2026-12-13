@@ -134,6 +134,19 @@
               <span class="award-badge is-micro award-nba" aria-hidden="true">NBA</span>
               <span>Nat'l Book</span>
             </span>
+            <span class="legend-award-pair">
+              <span class="award-badge is-micro award-hugo" aria-hidden="true">H</span>
+              <span>Hugo</span>
+            </span>
+            <span class="legend-award-pair">
+              <span class="award-badge is-micro award-nebula" aria-hidden="true">Nb</span>
+              <span>Nebula</span>
+            </span>
+            <span class="legend-award-pair">
+              <span class="award-badge is-micro award-other" aria-hidden="true">★</span>
+              <span>Other</span>
+            </span>
+            <span class="legend-award-note">(dimmed = nominee)</span>
           </span>
         </div>
       </section>
@@ -201,6 +214,16 @@
               <option value="1950-1989">1950 – 1989</option>
               <option value="1990-2009">1990 – 2009</option>
               <option value="2010-plus">2010 – Present</option>
+            </select>
+          </label>
+
+          <label class="filter-field">
+            <span class="filter-label">Author Country</span>
+            <select class="filter-select" x-model="filters.country" aria-label="Filter by author birth country">
+              <option value="all">All Countries</option>
+              <template x-for="country in uniqueCountries" :key="country.code">
+                <option :value="country.code" x-text="`${country.name} (${country.code})`"></option>
+              </template>
             </select>
           </label>
 
@@ -363,7 +386,7 @@
                             <template x-for="award in item.book.majorAwards" :key="award.key">
                               <span
                                 class="award-badge"
-                                :class="award.badgeClass"
+                                :class="[award.badgeClass, { 'is-dimmed': award.isDimmed }]"
                                 :title="award.name"
                                 :aria-label="award.name"
                                 x-text="award.shortLabel"
@@ -392,6 +415,15 @@
                               </template>
                             </span>
                           </span>
+
+                          <!-- Author birth-country national flag at bottom-left -->
+                          <span
+                            class="cover-country-flag"
+                            x-show="item.book.authorFlagSvg"
+                            x-html="item.book.authorFlagSvg"
+                            :title="`Author born in ${item.book.authorCountryName} (${item.book.authorCountryCode})`"
+                            :aria-label="`Author born in ${item.book.authorCountryName}`"
+                          ></span>
                         </button>
 
                         <!-- Subtle author-group connector along shelf surface -->
@@ -478,12 +510,18 @@
                   <template x-for="award in book.majorAwards" :key="award.key">
                     <span
                       class="award-badge is-log"
-                      :class="award.badgeClass"
+                      :class="[award.badgeClass, { 'is-dimmed': award.isDimmed }]"
                       :title="award.name"
                       x-text="award.shortLabel"
                     ></span>
                   </template>
                 </span>
+                <span
+                  class="cover-country-flag is-log"
+                  x-show="book.authorFlagSvg"
+                  x-html="book.authorFlagSvg"
+                  :title="`Author born in ${book.authorCountryName} (${book.authorCountryCode})`"
+                ></span>
               </div>
 
               <div class="log-tile-body">
@@ -558,14 +596,16 @@
         x-transition:enter-start="modal-enter-start"
         x-transition:enter-end="modal-enter-end"
       >
-        <button
-          type="button"
-          class="modal-close-btn"
-          @click="closeBook()"
-          aria-label="Return book to shelf"
-        >
-          <span aria-hidden="true">✕</span>
-        </button>
+        <div class="modal-close-anchor">
+          <button
+            type="button"
+            class="modal-close-btn"
+            @click="closeBook()"
+            aria-label="Return book to shelf"
+          >
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
 
         <template x-if="selectedBook">
           <div class="modal-layout">
@@ -691,9 +731,27 @@
                   <dd class="tabular-nums" x-text="selectedBook.lengthDisplay"></dd>
                 </div>
 
-                <div class="accession-row">
+                <div class="accession-row" x-show="selectedBook.authorCountryName">
+                  <dt>Author Country</dt>
+                  <dd class="modal-author-country">
+                    <span
+                      class="modal-country-flag"
+                      x-show="selectedBook.authorFlagSvg"
+                      x-html="selectedBook.authorFlagSvg"
+                      aria-hidden="true"
+                    ></span>
+                    <span x-text="selectedBook.authorCountryName"></span>
+                  </dd>
+                </div>
+
+                <div class="accession-row" x-show="selectedBook.publishedDate || !selectedBook.originalPublishedDate">
                   <dt>Published</dt>
-                  <dd class="tabular-nums" x-text="formatPublishedSummary(selectedBook)"></dd>
+                  <dd class="tabular-nums" x-text="selectedBook.publishedDate || 'Not listed'"></dd>
+                </div>
+
+                <div class="accession-row" x-show="selectedBook.originalPublishedDate">
+                  <dt>First Published</dt>
+                  <dd class="tabular-nums" x-text="selectedBook.originalPublishedDate"></dd>
                 </div>
 
                 <div class="accession-row" x-show="selectedBook.translator">
@@ -706,7 +764,7 @@
                   <dd x-text="selectedBook.publisher"></dd>
                 </div>
 
-                <div class="accession-row" x-show="selectedBook.awards">
+                <div class="accession-row" x-show="selectedBook.awards.length > 0">
                   <dt>Awards</dt>
                   <dd class="modal-awards-list">
                     <template x-for="(entry, idx) in selectedBook.awardEntries" :key="`${idx}-${entry.text}`">
@@ -714,7 +772,7 @@
                         <template x-if="entry.badge">
                           <span
                             class="award-badge is-micro"
-                            :class="entry.badge.badgeClass"
+                            :class="[entry.badge.badgeClass, { 'is-dimmed': entry.badge.isDimmed }]"
                             aria-hidden="true"
                             x-text="entry.badge.shortLabel"
                           ></span>
@@ -731,9 +789,44 @@
                 </div>
               </dl>
 
-              <blockquote class="modal-notes" x-show="selectedBook.notes">
-                <p x-text="selectedBook.notes"></p>
-              </blockquote>
+              <!-- Read Dates, Ratings & Notes -->
+              <section
+                class="modal-read-history"
+                x-show="selectedBook.readHistory && selectedBook.readHistory.length > 0"
+                aria-label="Read dates"
+              >
+                <h3 class="modal-section-heading">Read Dates</h3>
+                <ul class="read-history-list">
+                  <template
+                    x-for="(entry, idx) in selectedBook.readHistory"
+                    :key="`${idx}-${entry.date}-${entry.ratingLabel}`"
+                  >
+                    <li class="read-history-entry">
+                      <div class="read-history-entry-header">
+                        <div class="read-history-date-group">
+                          <span class="read-history-date" x-text="entry.dateDisplay"></span>
+                          <span class="read-history-dnf-badge" x-show="entry.dnf">DNF</span>
+                        </div>
+                        <template x-if="entry.ratingTier">
+                          <span
+                            class="rating-tier-pill"
+                            :class="entry.ratingTier.tierClass"
+                            x-text="entry.ratingTier.label"
+                          ></span>
+                        </template>
+                        <template x-if="!entry.ratingTier">
+                          <span class="read-history-unrated">Unrated</span>
+                        </template>
+                      </div>
+                      <p
+                        class="read-history-notes"
+                        :class="{ 'is-empty': !entry.notes }"
+                        x-text="entry.notes || 'No notes'"
+                      ></p>
+                    </li>
+                  </template>
+                </ul>
+              </section>
 
               <div class="modal-external-links">
                 <a
@@ -786,14 +879,16 @@
       aria-labelledby="guide-modal-title"
     >
       <div class="guide-modal" x-show="showGuideModal">
-        <button
-          type="button"
-          class="modal-close-btn"
-          @click="showGuideModal = false"
-          aria-label="Close guide"
-        >
-          <span aria-hidden="true">✕</span>
-        </button>
+        <div class="modal-close-anchor">
+          <button
+            type="button"
+            class="modal-close-btn"
+            @click="showGuideModal = false"
+            aria-label="Close guide"
+          >
+            <span aria-hidden="true">✕</span>
+          </button>
+        </div>
 
         <h2 id="guide-modal-title" class="guide-title">Connecting Your Google Sheet</h2>
         <p class="guide-lead">
@@ -808,7 +903,7 @@
             <code>author</code>, <code>isbn</code>, <code>pages</code>,
             <code>publishedDate</code>, <code>originalPublishedDate</code>,
             <code>translator</code>, <code>genre</code>, <code>dateRead</code> (array of
-            <code>{ date, dnf, notes }</code> entries), and <code>rating</code> (1–5). Covers and
+            <code>{ date, dnf, rating, ratingLabel, notes }</code> entries), and <code>rating</code> (1–5). Covers and
             short descriptions are fetched automatically from Open Library by <code>isbn</code>.
           </li>
           <li>

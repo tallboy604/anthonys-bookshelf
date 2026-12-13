@@ -1,0 +1,6 @@
+{
+  "name": "The Walnut Shelf",
+  "description": "A zero-build virtual bookshelf displaying your personal book collection on warm walnut shelves with realistic spines, subtle read/rating indicators, and Open Library covers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

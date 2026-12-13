@@ -1,0 +1,646 @@
+/**
+ * Pure utility functions for sorting, grouping, filtering, Open Library URLs,
+ * description sanitization, and responsive walnut shelf packing.
+ */
+
+const CURATED_COVER_PALETTE = [
+  { spineColor: '#8E3B2E', textColor: '#F6EDE0' },
+  { spineColor: '#2C3E4C', textColor: '#F3EFE6' },
+  { spineColor: '#3C5E4F', textColor: '#F7EBCE' },
+  { spineColor: '#4D3227', textColor: '#F4DFBE' },
+  { spineColor: '#1F4959', textColor: '#EBD7B7' },
+  { spineColor: '#C4623D', textColor: '#FFF8EE' },
+  { spineColor: '#28352E', textColor: '#E9D9B9' },
+  { spineColor: '#6B2E26', textColor: '#F4E8D4' },
+  { spineColor: '#C9963B', textColor: '#261910' },
+  { spineColor: '#E3D9C6', textColor: '#231F1D' },
+  { spineColor: '#1E1F23', textColor: '#D4A857' },
+  { spineColor: '#455360', textColor: '#F1ECE3' }
+];
+
+/**
+ * Deterministic string hash for fallback cover colors.
+ * @param {string} input
+ * @returns {number}
+ */
+export function hashString(input) {
+  let hash = 2166136261;
+  for (let i = 0; i < input.length; i += 1) {
+    hash ^= input.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return hash >>> 0;
+}
+
+/**
+ * Extracts sortable last name, preferring explicit authorLastName when provided.
+ * @param {{ author?: string, authorLastName?: string }} book
+ * @returns {string}
+ */
+export function getAuthorLastName(book) {
+  if (book.authorLastName && book.authorLastName.trim()) {
+    return book.authorLastName.trim();
+  }
+  const parts = String(book.author || 'Unknown').trim().split(/\s+/);
+  return parts[parts.length - 1] || 'Unknown';
+}
+
+/**
+ * Strips leading English articles ("The ", "A ", "An ") for natural title sorting.
+ * @param {string} title
+ * @returns {string}
+ */
+export function getTitleSortKey(title) {
+  return String(title || '')
+    .trim()
+    .replace(/^(the|a|an)\s+/i, '')
+    .toLowerCase();
+}
+
+/**
+ * Extracts a numeric year from a date string, handling BC/BCE and ancient AD dates.
+ * @param {string | number | undefined | null} dateValue
+ * @returns {number | null}
+ */
+export function extractYear(dateValue) {
+  if (dateValue === undefined || dateValue === null) return null;
+  const text = String(dateValue).trim();
+  if (!text) return null;
+
+  const bcMatch = text.match(/\b(\d{1,4})\s*(?:BC|BCE)\b/i);
+  if (bcMatch) {
+    return -Number(bcMatch[1]);
+  }
+
+  const fourDigit = text.match(/\b(\d{4})\b/);
+  if (fourDigit) {
+    return Number(fourDigit[1]);
+  }
+
+  const adMatch = text.match(/\b(\d{1,3})\s*(?:AD|CE)\b/i);
+  if (adMatch) {
+    return Number(adMatch[1]);
+  }
+
+  const centuryMatch = text.match(/\b(\d{1,2})(?:st|nd|rd|th)\s+century\s*(BC|BCE)?/i);
+  if (centuryMatch) {
+    const century = Number(centuryMatch[1]);
+    const approx = (century - 1) * 100 + 50;
+    return centuryMatch[2] ? -approx : approx;
+  }
+
+  return null;
+}
+
+/**
+ * Derives a human-readable book length label from page count unless explicitly set.
+ * @param {{ pages?: number, length?: string }} book
+ * @returns {string}
+ */
+export function getLengthLabel(book) {
+  if (book.length && String(book.length).trim()) {
+    return String(book.length).trim();
+  }
+  const pages = Number(book.pages) || 0;
+  if (pages <= 0) return 'Standard';
+  if (pages < 200) return 'Short';
+  if (pages < 360) return 'Medium';
+  if (pages < 550) return 'Long';
+  return 'Epic';
+}
+
+/**
+ * Formats book length as "124 pages (123000 words)".
+ * @param {number} pages
+ * @param {string} words
+ * @returns {string}
+ */
+export function formatLengthSummary(pages, words) {
+  const cleanPages = Number(pages) > 0 ? Math.round(Number(pages)) : 0;
+  const cleanWords = String(words || '').replace(/[,\s~]+/g, '').trim();
+
+  if (cleanPages > 0 && cleanWords) {
+    return `${cleanPages} pages (${cleanWords} words)`;
+  }
+  if (cleanPages > 0) {
+    return `${cleanPages} pages`;
+  }
+  if (cleanWords) {
+    return `${cleanWords} words`;
+  }
+  return 'Not listed';
+}
+
+/**
+ * Resolves tier metadata (S/A/B/C/D) and CSS modifier class for color-coded rating pills.
+ * @param {number | null} rating
+ * @param {string} ratingLabel
+ * @returns {{ letter: string, label: string, tierClass: string } | null}
+ */
+export function getRatingTier(rating, ratingLabel) {
+  const labelText = String(ratingLabel || '').trim();
+  const prefixMatch = labelText.match(/^([SABCD])\b/i);
+  let letter = prefixMatch ? prefixMatch[1].toUpperCase() : '';
+
+  if (!letter && rating !== null && rating !== undefined) {
+    const map = { 5: 'S', 4: 'A', 3: 'B', 2: 'C', 1: 'D' };
+    letter = map[rating] || '';
+  }
+
+  if (!letter) return null;
+
+  const defaultLabels = {
+    S: 'S - Masterpiece',
+    A: 'A - Standout',
+    B: 'B - Solid',
+    C: 'C - Fair',
+    D: 'D - Weak'
+  };
+
+  return {
+    letter,
+    label: labelText || defaultLabels[letter] || `${letter} Tier`,
+    tierClass: `tier-${letter.toLowerCase()}`
+  };
+}
+
+/**
+ * Determines relative luminance (0..1) for hex colors to guarantee high contrast.
+ * @param {string} hex
+ * @returns {number}
+ */
+export function getLuminance(hex) {
+  const clean = String(hex || '#2C3E4C').replace('#', '');
+  if (clean.length !== 6) return 0.2;
+  const r = parseInt(clean.slice(0, 2), 16) / 255;
+  const g = parseInt(clean.slice(2, 4), 16) / 255;
+  const b = parseInt(clean.slice(4, 6), 16) / 255;
+  const toLinear = (c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
+  return 0.2126 * toLinear(r) + 0.7152 * toLinear(g) + 0.0722 * toLinear(b);
+}
+
+/**
+ * Cleans Open Library markdown/reference artifacts into readable prose and creates
+ * a short synopsis plus full-text toggle support.
+ * @param {string | { value?: string } | null | undefined} rawDescription
+ * @param {number} [maxChars=320]
+ * @returns {{ shortText: string, fullText: string, isTruncated: boolean }}
+ */
+export function cleanDescription(rawDescription, maxChars = 320) {
+  const raw =
+    typeof rawDescription === 'object' && rawDescription !== null
+      ? rawDescription.value || ''
+      : String(rawDescription || '');
+
+  if (!raw.trim()) {
+    return { shortText: '', fullText: '', isTruncated: false };
+  }
+
+  const fullText = raw
+    .replace(/^\s*\[[^\]]+\]:\s*https?:\/\/\S+.*$/gm, '')
+    .replace(/\(\[[^\]]+\]\[\d+\]\)/g, '')
+    .replace(/\[([^\]]+)\]\((?:https?:\/\/|\/)[^)]+\)/g, '$1')
+    .replace(/\[([^\]]+)\]\[[^\]]*\]/g, '$1')
+    .replace(/^\s{0,3}(?:>+|#+)\s?/gm, '')
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/__([^_]+)__/g, '$1')
+    .replace(/\*([^*]+)\*/g, '$1')
+    .replace(/^-{3,}$/gm, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (!fullText) {
+    return { shortText: '', fullText: '', isTruncated: false };
+  }
+
+  if (fullText.length <= maxChars) {
+    return { shortText: fullText, fullText, isTruncated: false };
+  }
+
+  const slice = fullText.slice(0, maxChars);
+  const lastSentenceEnd = Math.max(
+    slice.lastIndexOf('. '),
+    slice.lastIndexOf('! '),
+    slice.lastIndexOf('? ')
+  );
+
+  let shortText;
+  if (lastSentenceEnd >= Math.floor(maxChars * 0.55)) {
+    shortText = slice.slice(0, lastSentenceEnd + 1).trim();
+  } else {
+    const lastSpace = slice.lastIndexOf(' ');
+    shortText = `${(lastSpace > 40 ? slice.slice(0, lastSpace) : slice).trim()}…`;
+  }
+
+  return {
+    shortText,
+    fullText,
+    isTruncated: shortText.length < fullText.length
+  };
+}
+
+/**
+ * Resolves prioritized Open Library cover URLs.
+ * Prefers enriched coverId (exact verified edition art) before explicit ISBN,
+ * deduplicating when only one is available.
+ * @param {string} cleanIsbn
+ * @param {number | string | null | undefined} coverId
+ * @param {'M' | 'L'} size
+ * @returns {string[]}
+ */
+export function buildCoverCandidates(cleanIsbn, coverId, size) {
+  const candidates = [];
+  if (coverId) {
+    candidates.push(
+      `https://covers.openlibrary.org/b/id/${encodeURIComponent(String(coverId))}-${size}.jpg?default=false`
+    );
+  }
+  if (cleanIsbn) {
+    candidates.push(
+      `https://covers.openlibrary.org/b/isbn/${encodeURIComponent(cleanIsbn)}-${size}.jpg?default=false`
+    );
+  }
+  return candidates;
+}
+
+/**
+ * Normalizes a raw JSON book entry with Open Library cover URLs and archival fallbacks.
+ * @param {Record<string, any>} raw
+ * @param {number} index
+ */
+export function normalizeBook(raw, index) {
+  const title = String(raw.title || 'Untitled Volume').trim();
+  const author = String(raw.author || 'Unknown Author').trim();
+  const id = String(raw.id || `${title}-${author}-${index}`)
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-|-$/g, '');
+
+  const seed = hashString(`${title}-${author}`);
+  const fallbackColors = CURATED_COVER_PALETTE[seed % CURATED_COVER_PALETTE.length];
+  const spineColor = raw.spineColor || fallbackColors.spineColor;
+  const isLightSpine = getLuminance(spineColor) > 0.45;
+  const textColor = raw.textColor || (isLightSpine ? '#231E1A' : '#F6EFE3');
+
+  const cleanIsbn = String(raw.isbn || '').replace(/[^0-9Xx]/g, '');
+  const coverId = raw.coverId || null;
+  const authorLastName = getAuthorLastName({ author, authorLastName: raw.authorLastName });
+
+  const publishedYear = extractYear(raw.publishedDate);
+  const originalYear = extractYear(raw.originalPublishedDate);
+  const effectiveYear = originalYear !== null ? originalYear : publishedYear;
+
+  const parsedRating =
+    raw.rating === null || raw.rating === undefined || raw.rating === ''
+      ? null
+      : Math.max(1, Math.min(5, Math.round(Number(raw.rating))));
+
+  const genreRaw = raw.genre ? String(raw.genre).trim() : 'General';
+  const genres = genreRaw
+    .split(',')
+    .map((g) => g.trim())
+    .filter(Boolean);
+
+  const coverThumbUrls = buildCoverCandidates(cleanIsbn, coverId, 'M');
+  const coverLargeUrls = buildCoverCandidates(cleanIsbn, coverId, 'L');
+  const pages = Number(raw.pages) || 0;
+  const words = raw.words ? String(raw.words).trim() : '';
+  const ratingLabel = raw.ratingLabel ? String(raw.ratingLabel).trim() : '';
+  const ratingTier = getRatingTier(parsedRating, ratingLabel);
+
+  const workKey = raw.workKey ? String(raw.workKey).trim() : '';
+  const openLibraryUrl = workKey
+    ? `https://openlibrary.org${workKey}`
+    : cleanIsbn
+      ? `https://openlibrary.org/isbn/${encodeURIComponent(cleanIsbn)}`
+      : `https://openlibrary.org/search?q=${encodeURIComponent(`${title} ${author}`)}`;
+
+  const goodreadsUrl = `https://www.goodreads.com/search?q=${encodeURIComponent(
+    cleanIsbn || `${title} ${author}`
+  )}`;
+
+  return {
+    id,
+    title,
+    author,
+    authorLastName,
+    isbn: cleanIsbn,
+    coverId,
+    workKey,
+    openLibraryUrl,
+    goodreadsUrl,
+    pages,
+    words,
+    lengthLabel: getLengthLabel(raw),
+    lengthDisplay: formatLengthSummary(pages, words),
+    publishedDate: raw.publishedDate ? String(raw.publishedDate).trim() : '',
+    originalPublishedDate: raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : '',
+    effectiveYear,
+    translator: raw.translator ? String(raw.translator).trim() : '',
+    genre: genreRaw,
+    genres: genres.length > 0 ? genres : ['General'],
+    format: String(raw.format || 'paperback').toLowerCase(),
+    publisher: raw.publisher ? String(raw.publisher).trim() : '',
+    awards: raw.awards ? String(raw.awards).trim() : '',
+    dateRead: raw.dateRead ? String(raw.dateRead).trim() : '',
+    dateReadDisplay: formatDateReadText(raw.dateRead ? String(raw.dateRead).trim() : ''),
+    finishedInfo: formatRelativeDateFinished(raw.dateRead ? String(raw.dateRead).trim() : ''),
+    spineColor,
+    textColor,
+    isLightSpine,
+    read: Boolean(raw.read),
+    rating: parsedRating,
+    ratingLabel,
+    ratingTier,
+    notes: raw.notes ? String(raw.notes).trim() : '',
+    description: raw.description ? String(raw.description).trim() : '',
+    coverThumbUrls,
+    coverLargeUrls,
+    coverThumbUrl: coverThumbUrls[0] || '',
+    coverLargeUrl: coverLargeUrls[0] || ''
+  };
+}
+
+/**
+ * Extracts the most recent YYYY-MM-DD finished date and optional parenthetical note
+ * from a Date Read field.
+ * @param {string} dateReadStr
+ */
+export function parseFinishedDate(dateReadStr) {
+  const text = String(dateReadStr || '').trim();
+  if (!text || text.toLowerCase() === 'unread') return null;
+
+  const matches = [...text.matchAll(/\b(\d{4})-(\d{2})-(\d{2})\b/g)];
+  if (matches.length === 0) return null;
+
+  let latest = null;
+  for (const m of matches) {
+    const year = Number(m[1]);
+    const month = Number(m[2]);
+    const day = Number(m[3]);
+    const ts = new Date(year, month - 1, day).getTime();
+    if (!Number.isNaN(ts) && (!latest || ts > latest.timestamp)) {
+      latest = { iso: m[0], year, month, day, timestamp: ts };
+    }
+  }
+
+  if (!latest) return null;
+
+  const noteMatch = text.match(/\(([^)]+)\)/);
+  return {
+    ...latest,
+    contextNote: noteMatch ? noteMatch[1].trim() : ''
+  };
+}
+
+const MONTH_NAMES = [
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December'
+];
+
+/**
+ * Formats numeric year, month (1..12), and day (1..31) as "May 1, 2025".
+ * @param {number} year
+ * @param {number} month
+ * @param {number} day
+ * @returns {string}
+ */
+export function formatIsoDateParts(year, month, day) {
+  const monthName = MONTH_NAMES[month - 1];
+  if (!monthName) {
+    return `${year}-${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`;
+  }
+  return `${monthName} ${day}, ${year}`;
+}
+
+/**
+ * Replaces ISO YYYY-MM-DD dates in a dateRead string with "May 1, 2025" format.
+ * @param {string} dateReadStr
+ * @returns {string}
+ */
+export function formatDateReadText(dateReadStr) {
+  const text = String(dateReadStr || '').trim();
+  if (!text) return '';
+  return text.replace(/\b(\d{4})-(\d{2})-(\d{2})\b/g, (full, y, m, d) => {
+    const year = Number(y);
+    const month = Number(m);
+    const day = Number(d);
+    if (month < 1 || month > 12 || day < 1 || day > 31) return full;
+    return formatIsoDateParts(year, month, day);
+  });
+}
+
+/**
+ * Formats a finished date into natural relative prose followed by the date in parentheses,
+ * e.g. "Read yesterday (May 1, 2025)".
+ * @param {string} dateReadStr
+ * @param {Date} [referenceDate=new Date()]
+ */
+export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date()) {
+  const parsed = parseFinishedDate(dateReadStr);
+  if (!parsed) {
+    return {
+      text: 'Read (date not recorded)',
+      contextNote: '',
+      timestamp: -1
+    };
+  }
+
+  const todayYear = referenceDate.getFullYear();
+  const todayMonth = referenceDate.getMonth() + 1;
+  const todayDay = referenceDate.getDate();
+  const todayMidnight = new Date(todayYear, todayMonth - 1, todayDay).getTime();
+
+  const diffDays = Math.round((todayMidnight - parsed.timestamp) / 86400000);
+  const fullMonths =
+    (todayYear - parsed.year) * 12 +
+    (todayMonth - parsed.month) -
+    (todayDay < parsed.day ? 1 : 0);
+
+  let relative;
+  if (diffDays < 0) {
+    relative = 'Finished';
+  } else if (diffDays === 0) {
+    relative = 'Read today';
+  } else if (diffDays === 1) {
+    relative = 'Read yesterday';
+  } else if (diffDays < 7) {
+    relative = `Read ${diffDays} days ago`;
+  } else if (diffDays < 14) {
+    relative = 'Read 1 week ago';
+  } else if (diffDays < 30) {
+    const weeks = Math.floor(diffDays / 7);
+    relative = `Read ${weeks} weeks ago`;
+  } else if (fullMonths <= 1 && diffDays < 45) {
+    relative = 'Read 1 month ago';
+  } else if (fullMonths < 12) {
+    const months = Math.max(1, fullMonths);
+    relative = months === 1 ? 'Read 1 month ago' : `Read ${months} months ago`;
+  } else {
+    const years = Math.floor(fullMonths / 12);
+    relative = years <= 1 ? 'Read 1 year ago' : `Read ${years} years ago`;
+  }
+
+  return {
+    text: `${relative} (${formatIsoDateParts(parsed.year, parsed.month, parsed.day)})`,
+    contextNote: parsed.contextNote,
+    timestamp: parsed.timestamp
+  };
+}
+
+/**
+ * Filters to read books and sorts by most recently finished first.
+ * @param {Array<ReturnType<typeof normalizeBook>>} books
+ */
+export function sortReadingLogBooks(books) {
+  return books
+    .filter((b) => b.read)
+    .sort((a, b) => {
+      const tsA = a.finishedInfo?.timestamp ?? -1;
+      const tsB = b.finishedInfo?.timestamp ?? -1;
+      if (tsB !== tsA) return tsB - tsA;
+
+      const rA = a.rating ?? 0;
+      const rB = b.rating ?? 0;
+      if (rB !== rA) return rB - rA;
+
+      return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
+        sensitivity: 'base'
+      });
+    });
+}
+
+/**
+ * Sorts books grouped by author's last name, then full author name, then title.
+ * @param {Array<ReturnType<typeof normalizeBook>>} books
+ */
+export function sortBooksByAuthorAndTitle(books) {
+  return [...books].sort((a, b) => {
+    const lastCmp = a.authorLastName.localeCompare(b.authorLastName, undefined, { sensitivity: 'base' });
+    if (lastCmp !== 0) return lastCmp;
+
+    const fullAuthorCmp = a.author.localeCompare(b.author, undefined, { sensitivity: 'base' });
+    if (fullAuthorCmp !== 0) return fullAuthorCmp;
+
+    return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
+      sensitivity: 'base'
+    });
+  });
+}
+
+/**
+ * Evaluates whether a book matches the active filter criteria.
+ * @param {ReturnType<typeof normalizeBook>} book
+ * @param {{
+ *   search: string,
+ *   author: string,
+ *   genre: string,
+ *   era: string,
+ *   readStatus: string,
+ *   minRating: string
+ * }} filters
+ * @returns {boolean}
+ */
+export function matchesFilters(book, filters) {
+  const q = filters.search.trim().toLowerCase();
+  if (q) {
+    const haystack = [
+      book.title,
+      book.author,
+      book.translator,
+      book.genre,
+      book.publisher,
+      book.awards,
+      book.isbn,
+      book.publishedDate,
+      book.originalPublishedDate
+    ]
+      .join(' ')
+      .toLowerCase();
+    if (!haystack.includes(q)) return false;
+  }
+
+  if (filters.author !== 'all' && book.author !== filters.author) {
+    return false;
+  }
+
+  if (filters.genre !== 'all' && !book.genres.includes(filters.genre)) {
+    return false;
+  }
+
+  if (filters.era !== 'all') {
+    const year = book.effectiveYear;
+    if (year === null) return false;
+    if (filters.era === 'pre-1950' && year >= 1950) return false;
+    if (filters.era === '1950-1989' && (year < 1950 || year > 1989)) return false;
+    if (filters.era === '1990-2009' && (year < 1990 || year > 2009)) return false;
+    if (filters.era === '2010-plus' && year < 2010) return false;
+  }
+
+  if (filters.readStatus === 'read' && !book.read) return false;
+  if (filters.readStatus === 'unread' && book.read) return false;
+
+  if (filters.minRating !== 'all') {
+    const min = Number(filters.minRating);
+    if (!book.rating || book.rating < min) return false;
+  }
+
+  return true;
+}
+
+/**
+ * Determines how many book covers fit cleanly across one walnut shelf plank.
+ * Targets ~12 visible books on mobile (4 across x 3+ rows) and balanced rows on desktop.
+ * @param {number} shelfInnerWidth
+ * @returns {number}
+ */
+export function getShelfColumns(shelfInnerWidth) {
+  if (shelfInnerWidth < 300) return 3;
+  if (shelfInnerWidth < 520) return 4;
+  if (shelfInnerWidth < 740) return 5;
+  if (shelfInnerWidth < 960) return 6;
+  return 7;
+}
+
+/**
+ * Packs sorted books onto responsive walnut shelves with fixed columns per row
+ * and subtle same-author grouping metadata.
+ * @param {Array<ReturnType<typeof normalizeBook>>} sortedBooks
+ * @param {number} shelfInnerWidth
+ * @returns {Array<{ shelfIndex: number, cols: number, items: Array<{ book: any, sameAuthorPrev: boolean, sameAuthorNext: boolean }> }>}
+ */
+export function packCoversIntoShelves(sortedBooks, shelfInnerWidth) {
+  const cols = getShelfColumns(shelfInnerWidth);
+  const shelves = [];
+
+  for (let start = 0; start < sortedBooks.length; start += cols) {
+    const slice = sortedBooks.slice(start, start + cols);
+    const items = slice.map((book, idx) => {
+      const prev = idx > 0 ? slice[idx - 1] : null;
+      const next = idx < slice.length - 1 ? slice[idx + 1] : null;
+      return {
+        book,
+        sameAuthorPrev: Boolean(prev && prev.author === book.author),
+        sameAuthorNext: Boolean(next && next.author === book.author)
+      };
+    });
+
+    shelves.push({
+      shelfIndex: shelves.length,
+      cols,
+      items
+    });
+  }
+
+  return shelves;
+}

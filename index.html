@@ -1,0 +1,730 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anthony's Bookshelf</title>
+    <meta
+      name="description"
+      content="Anthony's personal book collection on warm walnut shelves with Open Library covers, tier ratings, reading log, and book descriptions."
+    />
+    <meta property="og:title" content="Anthony's Bookshelf" />
+    <meta
+      property="og:description"
+      content="Anthony's personal book collection on warm walnut shelves with Open Library covers, tier ratings, reading log, and book descriptions."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./js/app.js"></script>
+  </head>
+
+  <body
+    x-data="bookshelfApp"
+    x-init="init()"
+    @keydown.window="handleGlobalKeydown($event)"
+    x-cloak
+  >
+    <main class="page-container">
+      <!-- Editorial Collection Intro -->
+      <section class="library-intro" aria-label="Collection summary">
+        <div class="intro-title-row">
+          <div>
+            <h1 class="library-heading">Anthony's Bookshelf</h1>
+            <p class="library-meta" x-show="activeView === 'shelf'">
+              <span class="tabular-nums" x-text="books.length"></span>
+              <span>Volumes</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular-nums" x-text="readCount"></span>
+              <span>Read</span>
+              <span aria-hidden="true">·</span>
+              <span>Sorted by Author</span>
+            </p>
+            <p class="library-meta" x-show="activeView === 'log'">
+              <span>Reading Log</span>
+              <span aria-hidden="true">·</span>
+              <span class="tabular-nums" x-text="readCount"></span>
+              <span>Books Read</span>
+              <span aria-hidden="true">·</span>
+              <span>Most Recently Finished First</span>
+            </p>
+          </div>
+
+          <div class="intro-controls">
+            <!-- View Switcher -->
+            <div class="view-switch" role="tablist" aria-label="Library views">
+              <button
+                type="button"
+                role="tab"
+                class="seg-btn"
+                :class="{ 'is-active': activeView === 'shelf' }"
+                :aria-selected="activeView === 'shelf'"
+                @click="setView('shelf')"
+              >
+                Bookcase
+              </button>
+              <button
+                type="button"
+                role="tab"
+                class="seg-btn"
+                :class="{ 'is-active': activeView === 'log' }"
+                :aria-selected="activeView === 'log'"
+                @click="setView('log')"
+              >
+                Reading Log
+              </button>
+            </div>
+
+            <!-- Quiet Indicator Key (Bookcase View) -->
+            <div class="spine-legend" x-show="activeView === 'shelf'" aria-label="Shelf indicator key">
+              <span class="legend-item">
+                <span class="legend-tier-sample" aria-hidden="true">
+                  <span class="rating-tier-pill is-micro tier-s">S</span>
+                  <span class="rating-tier-pill is-micro tier-a">A</span>
+                  <span class="rating-tier-pill is-micro tier-b">B</span>
+                </span>
+                <span>= Rating Tier</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Workspace Filter Bar (compact search + expandable facets on mobile) -->
+      <section class="filter-bar" aria-label="Filter collection">
+        <div class="filter-mobile-top">
+          <label class="filter-field filter-search-mobile">
+            <span class="sr-only">Search books</span>
+            <input
+              type="search"
+              class="filter-input"
+              placeholder="Search title, author, translator, ISBN..."
+              x-model="filters.search"
+              aria-label="Search books by title, author, translator, or ISBN"
+            />
+          </label>
+          <button
+            type="button"
+            class="secondary-btn mobile-filter-toggle"
+            @click="mobileFiltersOpen = !mobileFiltersOpen"
+            :aria-expanded="mobileFiltersOpen"
+          >
+            <span x-text="activeFilterCount > 0 ? `Filters (${activeFilterCount})` : 'Filters'"></span>
+          </button>
+        </div>
+
+        <div class="filter-grid" :class="{ 'is-mobile-open': mobileFiltersOpen }">
+          <label class="filter-field filter-search-desktop">
+            <span class="filter-label">Search</span>
+            <input
+              type="search"
+              class="filter-input"
+              placeholder="Title, author, translator, ISBN..."
+              x-model="filters.search"
+              aria-label="Search books by title, author, translator, or ISBN"
+            />
+          </label>
+
+          <label class="filter-field">
+            <span class="filter-label">Author</span>
+            <select class="filter-select" x-model="filters.author" aria-label="Filter by author">
+              <option value="all">All Authors</option>
+              <template x-for="author in uniqueAuthors" :key="author">
+                <option :value="author" x-text="author"></option>
+              </template>
+            </select>
+          </label>
+
+          <label class="filter-field">
+            <span class="filter-label">Genre</span>
+            <select class="filter-select" x-model="filters.genre" aria-label="Filter by genre">
+              <option value="all">All Genres</option>
+              <template x-for="genre in uniqueGenres" :key="genre">
+                <option :value="genre" x-text="genre"></option>
+              </template>
+            </select>
+          </label>
+
+          <label class="filter-field">
+            <span class="filter-label">Published</span>
+            <select class="filter-select" x-model="filters.era" aria-label="Filter by published date">
+              <option value="all">All Dates</option>
+              <option value="pre-1950">Before 1950</option>
+              <option value="1950-1989">1950 – 1989</option>
+              <option value="1990-2009">1990 – 2009</option>
+              <option value="2010-plus">2010 – Present</option>
+            </select>
+          </label>
+
+          <div class="filter-field" x-show="activeView === 'shelf'">
+            <span class="filter-label">Status</span>
+            <div class="segmented-control" role="group" aria-label="Filter by read status">
+              <button
+                type="button"
+                class="seg-btn"
+                :class="{ 'is-active': filters.readStatus === 'all' }"
+                @click="filters.readStatus = 'all'"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="seg-btn"
+                :class="{ 'is-active': filters.readStatus === 'read' }"
+                @click="filters.readStatus = 'read'"
+              >
+                Read
+              </button>
+              <button
+                type="button"
+                class="seg-btn"
+                :class="{ 'is-active': filters.readStatus === 'unread' }"
+                @click="filters.readStatus = 'unread'"
+              >
+                Unread
+              </button>
+            </div>
+          </div>
+
+          <label class="filter-field">
+            <span class="filter-label">Min Rating</span>
+            <select class="filter-select" x-model="filters.minRating" aria-label="Filter by minimum rating">
+              <option value="all">Any Rating</option>
+              <option value="5">S - Masterpiece</option>
+              <option value="4">A - Standout &amp; up</option>
+              <option value="3">B - Solid &amp; up</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filter-status-row" x-show="hasActiveFilters" x-transition.opacity>
+          <p class="filter-match-summary">
+            <span>Showing</span>
+            <span class="tabular-nums" x-text="matchedCount"></span>
+            <span>of</span>
+            <span class="tabular-nums" x-text="activeView === 'log' ? readCount : books.length"></span>
+            <span x-text="activeView === 'log' ? 'read volumes' : 'volumes'"></span>
+          </p>
+          <button type="button" class="reset-link" @click="resetFilters()">
+            Reset filters
+          </button>
+        </div>
+      </section>
+
+      <!-- Warm Walnut Bookcase (Face-Out Covers on Shelves) -->
+      <section
+        id="bookcase"
+        class="bookcase-section"
+        aria-label="Virtual bookshelf"
+        x-show="activeView === 'shelf'"
+      >
+        <div class="state-card" x-show="loading">
+          <p class="state-text">Arranging volumes on the shelves…</p>
+        </div>
+
+        <div class="state-card state-error" x-show="!loading && loadError">
+          <p class="state-title">Could not load your collection file</p>
+          <p class="state-text" x-text="loadError"></p>
+          <button type="button" class="secondary-btn" @click="loadBooks()">
+            Try Again
+          </button>
+        </div>
+
+        <div class="state-card" x-show="!loading && !loadError && books.length === 0">
+          <p class="state-title">Your shelf is empty</p>
+          <p class="state-text">Add book entries to books.json to display them here.</p>
+        </div>
+
+        <div class="state-card" x-show="!loading && !loadError && books.length > 0 && filteredBooks.length === 0">
+          <p class="state-title">No matching books</p>
+          <p class="state-text">Adjust or reset your filters to show books on the shelves.</p>
+          <button type="button" class="secondary-btn" @click="resetFilters()">
+            Reset Filters
+          </button>
+        </div>
+
+        <div class="walnut-bookcase" x-show="!loading && !loadError && filteredBooks.length > 0">
+          <div class="walnut-crown" aria-hidden="true"></div>
+
+          <div class="bookcase-body" x-ref="bookcaseInner">
+            <template x-for="shelf in shelves" :key="shelf.shelfIndex">
+              <div class="shelf-tier">
+                <div class="shelf-recess">
+                  <div
+                    class="shelf-covers-grid"
+                    :style="{ '--shelf-cols': shelf.cols }"
+                  >
+                    <template x-for="item in shelf.items" :key="item.book.id">
+                      <div class="shelf-book-slot" :class="coverSlotClasses(item)">
+                        <button
+                          type="button"
+                          class="book-cover-card"
+                          :class="coverBtnClasses(item.book)"
+                          :style="{
+                            '--fallback-bg': item.book.spineColor,
+                            '--fallback-fg': item.book.textColor
+                          }"
+                          x-init="observeBookCover($el, item.book.id)"
+                          @click="openBook(item.book)"
+                          :title="`${item.book.title} — ${item.book.author}${item.book.ratingTier ? ' (' + item.book.ratingTier.label + ')' : ''}`"
+                          :aria-label="`${item.book.title} by ${item.book.author}${item.book.ratingTier ? ', rated ' + item.book.ratingTier.label : ''}. Click to inspect.`"
+                        >
+                          <!-- Archival Clothbound Fallback underneath until verified cover loads -->
+                          <span
+                            class="shelf-cover-fallback"
+                            x-show="!loadedCoverUrls[item.book.id]"
+                          >
+                            <span class="shelf-fallback-frame">
+                              <span class="shelf-fallback-author" x-text="item.book.authorLastName"></span>
+                              <span class="shelf-fallback-title" x-text="item.book.title"></span>
+                            </span>
+                          </span>
+
+                          <!-- Verified Open Library Front Cover (mounted only once preloaded) -->
+                          <template x-if="loadedCoverUrls[item.book.id]">
+                            <img
+                              class="shelf-cover-img is-visible"
+                              :src="loadedCoverUrls[item.book.id]"
+                              :alt="`${item.book.title} by ${item.book.author}`"
+                              referrerpolicy="no-referrer"
+                            />
+                          </template>
+
+                          <!-- Subtle spine hinge highlight & page-block edge -->
+                          <span class="cover-hinge-sheen" aria-hidden="true"></span>
+
+                          <!-- Color-coded tier rating pill overlaying the bottom edge of the cover -->
+                          <span
+                            class="shelf-rating-tier"
+                            x-show="item.book.ratingTier !== null"
+                            aria-hidden="true"
+                          >
+                            <template x-if="item.book.ratingTier">
+                              <span
+                                class="rating-tier-pill is-compact"
+                                :class="item.book.ratingTier.tierClass"
+                                x-text="item.book.ratingTier.letter"
+                              ></span>
+                            </template>
+                          </span>
+                        </button>
+
+                        <!-- Subtle author-group connector along shelf surface -->
+                        <span
+                          class="author-group-line"
+                          x-show="item.sameAuthorPrev || item.sameAuthorNext"
+                          aria-hidden="true"
+                        ></span>
+                      </div>
+                    </template>
+                  </div>
+                </div>
+
+                <!-- Layered Walnut Shelf Plank -->
+                <div class="walnut-plank" aria-hidden="true">
+                  <div class="walnut-plank-top"></div>
+                  <div class="walnut-plank-lip"></div>
+                </div>
+              </div>
+            </template>
+          </div>
+
+          <div class="walnut-plinth" aria-hidden="true"></div>
+        </div>
+      </section>
+
+      <!-- Reading Log Linear List View -->
+      <section
+        id="reading-log"
+        class="reading-log-section"
+        aria-label="Reading log"
+        x-show="activeView === 'log'"
+      >
+        <div class="state-card" x-show="loading">
+          <p class="state-text">Loading reading log…</p>
+        </div>
+
+        <div class="state-card" x-show="!loading && !loadError && readingLogBooks.length === 0">
+          <p class="state-title">No finished books match your filters</p>
+          <p class="state-text">Adjust or reset your filters to see your reading log entries.</p>
+          <button type="button" class="secondary-btn" @click="resetFilters()" x-show="hasActiveFilters">
+            Reset Filters
+          </button>
+        </div>
+
+        <div class="reading-log-list" x-show="!loading && !loadError && readingLogBooks.length > 0">
+          <template x-for="book in readingLogBooks" :key="book.id">
+            <button
+              type="button"
+              class="reading-log-tile"
+              x-init="observeBookCover($el, book.id)"
+              @click="openBook(book)"
+              :aria-label="`${book.title} by ${book.author}, ${book.finishedInfo.text}. Click for full book details.`"
+            >
+              <div
+                class="log-tile-cover"
+                :style="{
+                  '--fallback-bg': book.spineColor,
+                  '--fallback-fg': book.textColor
+                }"
+              >
+                <span
+                  class="shelf-cover-fallback"
+                  x-show="!loadedCoverUrls[book.id]"
+                >
+                  <span class="shelf-fallback-frame">
+                    <span class="shelf-fallback-author" x-text="book.authorLastName"></span>
+                    <span class="shelf-fallback-title" x-text="book.title"></span>
+                  </span>
+                </span>
+                <template x-if="loadedCoverUrls[book.id]">
+                  <img
+                    class="shelf-cover-img is-visible"
+                    :src="loadedCoverUrls[book.id]"
+                    :alt="`Cover of ${book.title}`"
+                    referrerpolicy="no-referrer"
+                  />
+                </template>
+                <span class="cover-hinge-sheen" aria-hidden="true"></span>
+              </div>
+
+              <div class="log-tile-body">
+                <div class="log-tile-header">
+                  <div class="log-tile-heading">
+                    <h2 class="log-tile-title" x-text="book.title"></h2>
+                    <p class="log-tile-author">
+                      <span>by </span>
+                      <span x-text="book.author"></span>
+                      <span aria-hidden="true">·</span>
+                      <span x-text="book.genre"></span>
+                      <span aria-hidden="true">·</span>
+                      <span class="tabular-nums" x-text="book.lengthDisplay"></span>
+                    </p>
+                  </div>
+
+                  <div class="log-tile-rating" x-show="book.ratingTier !== null">
+                    <template x-if="book.ratingTier">
+                      <span
+                        class="rating-tier-pill"
+                        :class="book.ratingTier.tierClass"
+                        x-text="book.ratingTier.label"
+                      ></span>
+                    </template>
+                  </div>
+                  <div class="log-tile-rating is-unrated" x-show="book.ratingTier === null">
+                    <span>Unrated</span>
+                  </div>
+                </div>
+
+                <p class="log-tile-finished">
+                  <span class="log-finished-date" x-text="book.finishedInfo.text"></span>
+                  <template x-if="book.finishedInfo.contextNote">
+                    <span class="log-finished-context" x-text="` · ${book.finishedInfo.contextNote}`"></span>
+                  </template>
+                </p>
+
+                <p class="log-tile-notes" :class="{ 'is-empty': !book.notes }">
+                  <span x-text="book.notes || 'No personal notes recorded.'"></span>
+                </p>
+              </div>
+            </button>
+          </template>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer-inner">
+        <span>Static collection read from <code>books.json</code></span>
+        <span aria-hidden="true">·</span>
+        <button type="button" class="footer-link-btn" @click="showGuideModal = true">
+          Google Sheets &amp; JSON Guide
+        </button>
+      </div>
+    </footer>
+
+    <!-- Enlarged Book Inspection Modal -->
+    <div
+      class="modal-backdrop"
+      x-show="selectedBook !== null"
+      x-transition.opacity.duration.200ms
+      @click.self="closeBook()"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-book-title"
+    >
+      <div
+        class="book-modal"
+        x-show="selectedBook !== null"
+        x-transition:enter="modal-enter"
+        x-transition:enter-start="modal-enter-start"
+        x-transition:enter-end="modal-enter-end"
+      >
+        <button
+          type="button"
+          class="modal-close-btn"
+          @click="closeBook()"
+          aria-label="Return book to shelf"
+        >
+          <span aria-hidden="true">✕</span>
+        </button>
+
+        <template x-if="selectedBook">
+          <div class="modal-layout">
+            <!-- Left Column: Enlarged Open Library Cover -->
+            <div class="modal-cover-column">
+              <div
+                class="cover-frame"
+                :style="{
+                  '--fallback-bg': selectedBook.spineColor,
+                  '--fallback-fg': selectedBook.textColor
+                }"
+              >
+                <template x-if="modalCoverUrl && modalCoverStatus === 'loaded'">
+                  <img
+                    class="cover-image is-visible"
+                    :src="modalCoverUrl"
+                    :alt="`Enlarged front cover of ${selectedBook.title} by ${selectedBook.author}`"
+                    referrerpolicy="no-referrer"
+                  />
+                </template>
+
+                <div
+                  class="cover-loading"
+                  x-show="modalCoverStatus === 'loading'"
+                  aria-hidden="true"
+                >
+                  <span>Loading enlarged cover…</span>
+                </div>
+
+                <div
+                  class="cover-fallback"
+                  x-show="modalCoverStatus === 'fallback' || (!modalCoverUrl && modalCoverStatus !== 'loading')"
+                >
+                  <div class="cover-fallback-inner">
+                    <span class="cover-fallback-author" x-text="selectedBook.author"></span>
+                    <h3 class="cover-fallback-title" x-text="selectedBook.title"></h3>
+                    <span
+                      class="cover-fallback-translator"
+                      x-show="selectedBook.translator"
+                      x-text="`Translated by ${selectedBook.translator}`"
+                    ></span>
+                    <span
+                      class="cover-fallback-publisher"
+                      x-text="selectedBook.publisher || selectedBook.genre"
+                    ></span>
+                  </div>
+                </div>
+              </div>
+
+              <p class="cover-source-caption">
+                <span x-show="modalCoverStatus === 'loaded'">Cover via Open Library</span>
+                <span x-show="modalCoverStatus !== 'loaded'">Archival Edition Binding</span>
+              </p>
+            </div>
+
+            <!-- Right Column: Description & Bibliographic Details -->
+            <div class="modal-details-column">
+              <p class="modal-kicker">
+                <span x-text="selectedBook.genre"></span>
+                <span aria-hidden="true">·</span>
+                <span class="capitalize" x-text="selectedBook.format"></span>
+              </p>
+
+              <h2 id="modal-book-title" class="modal-title" x-text="selectedBook.title"></h2>
+
+              <p class="modal-author-row">
+                <span>by </span>
+                <button
+                  type="button"
+                  class="author-filter-link"
+                  @click="filterByAuthor(selectedBook.author)"
+                  title="Highlight all books by this author"
+                >
+                  <span x-text="selectedBook.author"></span>
+                </button>
+              </p>
+
+              <!-- Read Status & Rating Summary -->
+              <div class="modal-reading-status">
+                <span class="status-indicator">
+                  <span x-text="selectedBook.read ? (selectedBook.dateReadDisplay ? `Read · ${selectedBook.dateReadDisplay}` : 'Read') : 'Unread'"></span>
+                </span>
+
+                <template x-if="selectedBook.ratingTier">
+                  <span class="rating-summary">
+                    <span aria-hidden="true">·</span>
+                    <span
+                      class="rating-tier-pill"
+                      :class="selectedBook.ratingTier.tierClass"
+                      x-text="selectedBook.ratingTier.label"
+                    ></span>
+                  </span>
+                </template>
+              </div>
+
+              <!-- Short Description from Open Library -->
+              <div class="modal-description-block" x-show="descriptionStatus !== 'empty'">
+                <p
+                  class="modal-description-loading"
+                  x-show="descriptionStatus === 'loading'"
+                >
+                  Fetching description from Open Library…
+                </p>
+                <div x-show="descriptionStatus === 'loaded'">
+                  <p
+                    class="modal-description-text"
+                    x-text="descriptionExpanded ? descriptionData.fullText : descriptionData.shortText"
+                  ></p>
+                  <button
+                    type="button"
+                    class="description-toggle-btn"
+                    x-show="descriptionData.isTruncated"
+                    @click="descriptionExpanded = !descriptionExpanded"
+                    x-text="descriptionExpanded ? 'Show less' : 'Read full description'"
+                  ></button>
+                </div>
+              </div>
+
+              <!-- Hairline-Divided Accession Metadata -->
+              <dl class="accession-list">
+                <div class="accession-row">
+                  <dt>Length</dt>
+                  <dd class="tabular-nums" x-text="selectedBook.lengthDisplay"></dd>
+                </div>
+
+                <div class="accession-row">
+                  <dt>Published</dt>
+                  <dd class="tabular-nums" x-text="formatPublishedSummary(selectedBook)"></dd>
+                </div>
+
+                <div class="accession-row" x-show="selectedBook.translator">
+                  <dt>Translator</dt>
+                  <dd x-text="selectedBook.translator"></dd>
+                </div>
+
+                <div class="accession-row" x-show="selectedBook.publisher">
+                  <dt>Publisher</dt>
+                  <dd x-text="selectedBook.publisher"></dd>
+                </div>
+
+                <div class="accession-row" x-show="selectedBook.awards">
+                  <dt>Awards</dt>
+                  <dd x-text="selectedBook.awards"></dd>
+                </div>
+
+                <div class="accession-row" x-show="selectedBook.isbn">
+                  <dt>ISBN</dt>
+                  <dd class="mono tabular-nums" x-text="selectedBook.isbn"></dd>
+                </div>
+              </dl>
+
+              <blockquote class="modal-notes" x-show="selectedBook.notes">
+                <p x-text="selectedBook.notes"></p>
+              </blockquote>
+
+              <div class="modal-external-links">
+                <a
+                  class="external-book-link"
+                  :href="selectedBook.goodreadsUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Goodreads</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+                <a
+                  class="external-book-link"
+                  :href="selectedBook.openLibraryUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span>Open Library</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+
+              <div class="modal-footer-nav">
+                <div class="modal-step-buttons">
+                  <button type="button" class="secondary-btn" @click="stepBook(-1)">
+                    ← Previous
+                  </button>
+                  <button type="button" class="secondary-btn" @click="stepBook(1)">
+                    Next →
+                  </button>
+                </div>
+                <button type="button" class="primary-btn" @click="closeBook()">
+                  Return to Shelf
+                </button>
+              </div>
+            </div>
+          </div>
+        </template>
+      </div>
+    </div>
+
+    <!-- Google Sheets & GitHub Pages Guide Modal -->
+    <div
+      class="modal-backdrop"
+      x-show="showGuideModal"
+      x-transition.opacity.duration.200ms
+      @click.self="showGuideModal = false"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="guide-modal-title"
+    >
+      <div class="guide-modal" x-show="showGuideModal">
+        <button
+          type="button"
+          class="modal-close-btn"
+          @click="showGuideModal = false"
+          aria-label="Close guide"
+        >
+          <span aria-hidden="true">✕</span>
+        </button>
+
+        <h2 id="guide-modal-title" class="guide-title">Connecting Your Google Sheet</h2>
+        <p class="guide-lead">
+          This site runs purely from static files—no build tools or servers needed. To display your
+          own library, export your Google Sheet rows into <code>books.json</code> and upload the
+          repository to GitHub Pages.
+        </p>
+
+        <ol class="guide-steps">
+          <li>
+            <strong>Prepare your columns:</strong> Include headers such as <code>title</code>,
+            <code>author</code>, <code>isbn</code>, <code>pages</code>,
+            <code>publishedDate</code>, <code>originalPublishedDate</code>,
+            <code>translator</code>, <code>genre</code>, <code>read</code> (true/false), and
+            <code>rating</code> (1–5). Covers and short descriptions are fetched automatically from
+            Open Library by <code>isbn</code>.
+          </li>
+          <li>
+            <strong>Export to JSON:</strong> Download your sheet as CSV or use a Sheets-to-JSON
+            add-on, then save the array into <code>books.json</code>.
+          </li>
+          <li>
+            <strong>Publish on GitHub Pages:</strong> Push the files to your GitHub repository, open
+            <em>Settings → Pages</em>, and deploy directly from the <code>main</code> branch root.
+          </li>
+        </ol>
+
+        <div class="guide-code-header">
+          <span>Example entry in <code>books.json</code></span>
+          <button type="button" class="secondary-btn" @click="copySampleJson()">
+            <span x-text="copiedSample ? 'Copied' : 'Copy JSON'"></span>
+          </button>
+        </div>
+        <pre class="guide-code"><code x-text="sheetSampleJson"></code></pre>
+      </div>
+    </div>
+  </body>
+</html>

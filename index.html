@@ -243,6 +243,20 @@
               <option value="3">B - Solid &amp; up</option>
             </select>
           </label>
+
+          <div class="filter-field">
+            <span class="filter-label">Awards</span>
+            <button
+              type="button"
+              class="filter-toggle-btn"
+              :class="{ 'is-active': filters.hasAwards }"
+              :aria-pressed="filters.hasAwards"
+              @click="filters.hasAwards = !filters.hasAwards"
+            >
+              <span class="filter-toggle-check" aria-hidden="true" x-text="filters.hasAwards ? '✓' : ''"></span>
+              <span>Has Awards</span>
+            </button>
+          </div>
         </div>
 
         <div class="filter-status-row" x-show="hasActiveFilters" x-transition.opacity>
@@ -632,7 +646,7 @@
               <!-- Read Status & Rating Summary -->
               <div class="modal-reading-status">
                 <span class="status-indicator">
-                  <span x-text="selectedBook.read ? (selectedBook.dateReadDisplay ? `Read · ${selectedBook.dateReadDisplay}` : 'Read') : 'Unread'"></span>
+                  <span x-text="selectedBook.dnf ? (selectedBook.dateReadDisplay ? `DNF (Did not finish) · ${selectedBook.dateReadDisplay}` : 'DNF (Did not finish)') : (selectedBook.read ? (selectedBook.dateReadDisplay ? `Read · ${selectedBook.dateReadDisplay}` : 'Read') : 'Unread')"></span>
                 </span>
 
                 <template x-if="selectedBook.ratingTier">
@@ -694,7 +708,21 @@
 
                 <div class="accession-row" x-show="selectedBook.awards">
                   <dt>Awards</dt>
-                  <dd x-text="selectedBook.awards"></dd>
+                  <dd class="modal-awards-list">
+                    <template x-for="(entry, idx) in selectedBook.awardEntries" :key="`${idx}-${entry.text}`">
+                      <span class="modal-award-entry">
+                        <template x-if="entry.badge">
+                          <span
+                            class="award-badge is-micro"
+                            :class="entry.badge.badgeClass"
+                            aria-hidden="true"
+                            x-text="entry.badge.shortLabel"
+                          ></span>
+                        </template>
+                        <span x-text="entry.text"></span>
+                      </span>
+                    </template>
+                  </dd>
                 </div>
 
                 <div class="accession-row" x-show="selectedBook.isbn">

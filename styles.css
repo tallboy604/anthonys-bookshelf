@@ -239,8 +239,8 @@ body {
 
 .filter-grid {
   display: grid;
-  grid-template-columns: minmax(210px, 1.8fr) repeat(3, minmax(135px, 1fr)) auto minmax(125px, 0.85fr);
-  gap: 12px;
+  grid-template-columns: minmax(180px, 1.55fr) repeat(3, minmax(118px, 1fr)) auto minmax(112px, 0.85fr) auto;
+  gap: 10px 12px;
   align-items: end;
 }
 
@@ -274,10 +274,68 @@ body {
 }
 
 .filter-input:focus,
-.filter-select:focus {
+.filter-select:focus,
+.filter-toggle-btn:focus-visible {
   outline: none;
   border-color: var(--accent-brass);
   box-shadow: 0 0 0 2px rgba(180, 131, 50, 0.16);
+}
+
+.filter-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--surface-border);
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: var(--ink-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    border-color 150ms var(--ease-settle),
+    background-color 150ms var(--ease-settle),
+    color 150ms var(--ease-settle);
+}
+
+.filter-toggle-btn:hover {
+  border-color: var(--accent-brass);
+  color: var(--ink-primary);
+}
+
+.filter-toggle-btn.is-active {
+  background-color: var(--bg-canvas-deep);
+  border-color: var(--accent-brass);
+  color: var(--ink-primary);
+  font-weight: 600;
+}
+
+.filter-toggle-check {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 15px;
+  height: 15px;
+  border-radius: 3px;
+  border: 1px solid var(--surface-border);
+  background-color: var(--surface-paper);
+  font-size: 0.72rem;
+  line-height: 1;
+  color: #ffffff;
+  flex-shrink: 0;
+  transition:
+    background-color 150ms var(--ease-settle),
+    border-color 150ms var(--ease-settle);
+}
+
+.filter-toggle-btn.is-active .filter-toggle-check {
+  background-color: var(--accent-brass);
+  border-color: var(--accent-brass);
 }
 
 .segmented-control {
@@ -1004,7 +1062,7 @@ body {
   margin: 0 0 8px;
   font-size: 0.86rem;
   font-weight: 500;
-  color: var(--accent-silk);
+  color: #1d4ed8;
 }
 
 .log-finished-context {
@@ -1361,6 +1419,19 @@ body {
   word-break: break-word;
 }
 
+.modal-awards-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.modal-award-entry {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
 .modal-notes {
   margin: 14px 0 0;
   padding: 10px 0 0;
@@ -1521,7 +1592,7 @@ body {
    Responsive Breakpoints (Mobile Density: ~12 Books Visible at Once)
    ========================================================================== */
 
-@media (max-width: 1024px) {
+@media (max-width: 1180px) {
   .filter-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }

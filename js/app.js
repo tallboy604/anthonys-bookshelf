@@ -14,7 +14,8 @@ const DEFAULT_FILTERS = {
   genre: 'all',
   era: 'all',
   readStatus: 'all',
-  minRating: 'all'
+  minRating: 'all',
+  hasAwards: false
 };
 
 const SHEET_SCHEMA_SAMPLE = `[
@@ -374,6 +375,7 @@ function createBookshelfApp() {
       if (this.filters.era !== 'all') count += 1;
       if (this.activeView === 'shelf' && this.filters.readStatus !== 'all') count += 1;
       if (this.filters.minRating !== 'all') count += 1;
+      if (this.filters.hasAwards) count += 1;
       return count;
     },
 

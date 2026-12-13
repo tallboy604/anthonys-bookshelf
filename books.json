@@ -4173,10 +4173,11 @@
     "genre": "Magical Realism, Literary Fiction",
     "publisher": "Vintage International",
     "awards": "World Fantasy Award (2006), Franz Kafka Prize (2006)",
-    "dateRead": "",
-    "read": false,
-    "rating": null,
-    "ratingLabel": ""
+    "dateRead": "2026-12-12",
+    "read": true,
+    "dnf": true,
+    "rating": 1,
+    "ratingLabel": "D - Weak"
   },
   {
     "id": "the-bee-sting-murray-2023",
@@ -4551,10 +4552,10 @@
     "genre": "Dystopian, Speculative Fiction",
     "publisher": "Harcourt / Harvest",
     "awards": "Nobel Prize in Literature (1998, Author)",
-    "dateRead": "2026-11-26",
-    "read": true,
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    "dateRead": "",
+    "read": false,
+    "rating": null,
+    "ratingLabel": ""
   },
   {
     "id": "the-cave-saramago-2003",
@@ -4614,10 +4615,10 @@
     "genre": "Historical Fiction, Philosophical Fiction",
     "publisher": "Harcourt / Harvest",
     "awards": "Nobel Prize in Literature (1998, Author)",
-    "dateRead": "",
-    "read": false,
-    "rating": null,
-    "ratingLabel": ""
+    "dateRead": "2026-11-26",
+    "read": true,
+    "rating": 4,
+    "ratingLabel": "A - Standout"
   },
   {
     "id": "the-rose-that-grew-from-concrete-shakur-1999",

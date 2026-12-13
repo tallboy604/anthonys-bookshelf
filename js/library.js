@@ -164,13 +164,7 @@ export function getRatingTier(rating, ratingLabel) {
   };
 }
 
-/**
- * Extracts major literary award badges (winners only, ignoring finalists/shortlists/nominees)
- * for Nobel, Pulitzer, Booker, and National Book Award.
- * @param {string | undefined | null} awardsStr
- * @returns {Array<{ key: string, shortLabel: string, name: string, badgeClass: string }>}
- */
-export function getMajorAwards(awardsStr) {
+function splitAwardClauses(awardsStr) {
   const raw = String(awardsStr || '').trim();
   if (!raw) return [];
 
@@ -189,44 +183,75 @@ export function getMajorAwards(awardsStr) {
     }
   }
   if (current.trim()) clauses.push(current.trim());
+  return clauses;
+}
 
+function matchMajorAward(clause) {
+  const lower = String(clause || '').toLowerCase();
+  if (/\b(finalist|shortlist|longlist|nominee)\b/.test(lower)) return null;
+
+  if (lower.includes('nobel prize')) {
+    return {
+      key: 'nobel',
+      shortLabel: 'N',
+      name: 'Nobel Prize in Literature',
+      badgeClass: 'award-nobel'
+    };
+  }
+  if (lower.includes('pulitzer prize')) {
+    return {
+      key: 'pulitzer',
+      shortLabel: 'P',
+      name: 'Pulitzer Prize',
+      badgeClass: 'award-pulitzer'
+    };
+  }
+  if (lower.includes('booker prize')) {
+    return {
+      key: 'booker',
+      shortLabel: 'B',
+      name: lower.includes('international booker') ? 'International Booker Prize' : 'Booker Prize',
+      badgeClass: 'award-booker'
+    };
+  }
+  if (lower.includes('national book award')) {
+    return {
+      key: 'nba',
+      shortLabel: 'NBA',
+      name: 'National Book Award',
+      badgeClass: 'award-nba'
+    };
+  }
+  return null;
+}
+
+/**
+ * Extracts major literary award badges (winners only, ignoring finalists/shortlists/nominees)
+ * for Nobel, Pulitzer, Booker, and National Book Award.
+ * @param {string | undefined | null} awardsStr
+ * @returns {Array<{ key: string, shortLabel: string, name: string, badgeClass: string }>}
+ */
+export function getMajorAwards(awardsStr) {
   const found = new Map();
-  for (const clause of clauses) {
-    const lower = clause.toLowerCase();
-    if (/\b(finalist|shortlist|longlist|nominee)\b/.test(lower)) continue;
-
-    if (lower.includes('nobel prize') && !found.has('nobel')) {
-      found.set('nobel', {
-        key: 'nobel',
-        shortLabel: 'N',
-        name: 'Nobel Prize in Literature',
-        badgeClass: 'award-nobel'
-      });
-    } else if (lower.includes('pulitzer prize') && !found.has('pulitzer')) {
-      found.set('pulitzer', {
-        key: 'pulitzer',
-        shortLabel: 'P',
-        name: 'Pulitzer Prize',
-        badgeClass: 'award-pulitzer'
-      });
-    } else if (lower.includes('booker prize') && !found.has('booker')) {
-      found.set('booker', {
-        key: 'booker',
-        shortLabel: 'B',
-        name: lower.includes('international booker') ? 'International Booker Prize' : 'Booker Prize',
-        badgeClass: 'award-booker'
-      });
-    } else if (lower.includes('national book award') && !found.has('nba')) {
-      found.set('nba', {
-        key: 'nba',
-        shortLabel: 'NBA',
-        name: 'National Book Award',
-        badgeClass: 'award-nba'
-      });
+  for (const clause of splitAwardClauses(awardsStr)) {
+    const badge = matchMajorAward(clause);
+    if (badge && !found.has(badge.key)) {
+      found.set(badge.key, badge);
     }
   }
-
   return [...found.values()];
+}
+
+/**
+ * Splits an awards string into individual entries with optional matching major award badge.
+ * @param {string | undefined | null} awardsStr
+ * @returns {Array<{ text: string, badge: { key: string, shortLabel: string, name: string, badgeClass: string } | null }>}
+ */
+export function getAwardEntries(awardsStr) {
+  return splitAwardClauses(awardsStr).map((text) => ({
+    text,
+    badge: matchMajorAward(text)
+  }));
 }
 
 /**
@@ -408,13 +433,19 @@ export function normalizeBook(raw, index) {
     publisher: raw.publisher ? String(raw.publisher).trim() : '',
     awards: raw.awards ? String(raw.awards).trim() : '',
     majorAwards: getMajorAwards(raw.awards),
+    awardEntries: getAwardEntries(raw.awards),
     dateRead: raw.dateRead ? String(raw.dateRead).trim() : '',
     dateReadDisplay: formatDateReadText(raw.dateRead ? String(raw.dateRead).trim() : ''),
-    finishedInfo: formatRelativeDateFinished(raw.dateRead ? String(raw.dateRead).trim() : ''),
+    dnf: Boolean(raw.dnf) || /\bdnf\b|\bdid not finish\b/i.test(String(raw.dateRead || '')),
+    finishedInfo: formatRelativeDateFinished(
+      raw.dateRead ? String(raw.dateRead).trim() : '',
+      new Date(),
+      Boolean(raw.dnf)
+    ),
     spineColor,
     textColor,
     isLightSpine,
-    read: Boolean(raw.read),
+    read: Boolean(raw.read || raw.dnf),
     rating: parsedRating,
     ratingLabel,
     ratingTier,
@@ -511,17 +542,20 @@ export function formatDateReadText(dateReadStr) {
  * e.g. "Read yesterday (May 1, 2025)".
  * @param {string} dateReadStr
  * @param {Date} [referenceDate=new Date()]
+ * @param {boolean} [isDnf=false]
  */
-export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date()) {
+export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date(), isDnf = false) {
   const parsed = parseFinishedDate(dateReadStr);
+  const dnfDetected = isDnf || /\bdnf\b|\bdid not finish\b/i.test(String(dateReadStr || ''));
   if (!parsed) {
     return {
-      text: 'Read (date not recorded)',
-      contextNote: '',
+      text: dnfDetected ? 'DNF (date not recorded)' : 'Read (date not recorded)',
+      contextNote: dnfDetected ? 'Did not finish' : '',
       timestamp: -1
     };
   }
 
+  const verb = dnfDetected ? 'DNF' : 'Read';
   const todayYear = referenceDate.getFullYear();
   const todayMonth = referenceDate.getMonth() + 1;
   const todayDay = referenceDate.getDate();
@@ -535,31 +569,37 @@ export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date
 
   let relative;
   if (diffDays < 0) {
-    relative = 'Finished';
+    relative = dnfDetected ? 'DNF' : 'Finished';
   } else if (diffDays === 0) {
-    relative = 'Read today';
+    relative = `${verb} today`;
   } else if (diffDays === 1) {
-    relative = 'Read yesterday';
+    relative = `${verb} yesterday`;
   } else if (diffDays < 7) {
-    relative = `Read ${diffDays} days ago`;
+    relative = `${verb} ${diffDays} days ago`;
   } else if (diffDays < 14) {
-    relative = 'Read 1 week ago';
+    relative = `${verb} 1 week ago`;
   } else if (diffDays < 30) {
     const weeks = Math.floor(diffDays / 7);
-    relative = `Read ${weeks} weeks ago`;
+    relative = `${verb} ${weeks} weeks ago`;
   } else if (fullMonths <= 1 && diffDays < 45) {
-    relative = 'Read 1 month ago';
+    relative = `${verb} 1 month ago`;
   } else if (fullMonths < 12) {
     const months = Math.max(1, fullMonths);
-    relative = months === 1 ? 'Read 1 month ago' : `Read ${months} months ago`;
+    relative = months === 1 ? `${verb} 1 month ago` : `${verb} ${months} months ago`;
   } else {
     const years = Math.floor(fullMonths / 12);
-    relative = years <= 1 ? 'Read 1 year ago' : `Read ${years} years ago`;
+    relative = years <= 1 ? `${verb} 1 year ago` : `${verb} ${years} years ago`;
   }
+
+  const rawNote = parsed.contextNote;
+  const contextNote =
+    dnfDetected && (!rawNote || /^(dnf|did not finish)$/i.test(rawNote))
+      ? 'Did not finish'
+      : rawNote;
 
   return {
     text: `${relative} (${formatIsoDateParts(parsed.year, parsed.month, parsed.day)})`,
-    contextNote: parsed.contextNote,
+    contextNote,
     timestamp: parsed.timestamp
   };
 }
@@ -613,7 +653,8 @@ export function sortBooksByAuthorAndTitle(books) {
  *   genre: string,
  *   era: string,
  *   readStatus: string,
- *   minRating: string
+ *   minRating: string,
+ *   hasAwards: boolean
  * }} filters
  * @returns {boolean}
  */
@@ -659,6 +700,10 @@ export function matchesFilters(book, filters) {
   if (filters.minRating !== 'all') {
     const min = Number(filters.minRating);
     if (!book.rating || book.rating < min) return false;
+  }
+
+  if (filters.hasAwards && !book.awards) {
+    return false;
   }
 
   return true;

@@ -490,14 +490,14 @@
                 <div class="log-tile-header">
                   <div class="log-tile-heading">
                     <h2 class="log-tile-title" x-text="book.title"></h2>
-                    <p class="log-tile-author">
-                      <span>by </span>
-                      <span x-text="book.author"></span>
-                      <span aria-hidden="true">·</span>
-                      <span x-text="book.genre"></span>
-                      <span aria-hidden="true">·</span>
-                      <span class="tabular-nums" x-text="book.lengthDisplay"></span>
-                    </p>
+                    <div class="log-tile-meta-list">
+                      <p class="log-tile-author">
+                        <span>by </span>
+                        <span x-text="book.author"></span>
+                      </p>
+                      <p class="log-tile-meta-line" x-show="book.genre" x-text="book.genre"></p>
+                      <p class="log-tile-meta-line tabular-nums" x-show="book.lengthDisplay" x-text="book.lengthDisplay"></p>
+                    </div>
                   </div>
 
                   <div class="log-tile-rating" x-show="book.ratingTier !== null">
@@ -807,9 +807,9 @@
             <strong>Prepare your columns:</strong> Include headers such as <code>title</code>,
             <code>author</code>, <code>isbn</code>, <code>pages</code>,
             <code>publishedDate</code>, <code>originalPublishedDate</code>,
-            <code>translator</code>, <code>genre</code>, <code>read</code> (true/false), and
-            <code>rating</code> (1–5). Covers and short descriptions are fetched automatically from
-            Open Library by <code>isbn</code>.
+            <code>translator</code>, <code>genre</code>, <code>dateRead</code> (array of
+            <code>{ date, dnf, notes }</code> entries), and <code>rating</code> (1–5). Covers and
+            short descriptions are fetched automatically from Open Library by <code>isbn</code>.
           </li>
           <li>
             <strong>Export to JSON:</strong> Download your sheet as CSV or use a Sheets-to-JSON

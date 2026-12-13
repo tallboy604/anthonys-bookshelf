@@ -409,6 +409,25 @@ export function normalizeBook(raw, index) {
     cleanIsbn || `${title} ${author}`
   )}`;
 
+  const dateReadEntries = normalizeReadEntries(raw.dateRead, raw.read, raw.dnf, raw.notes);
+  const latestReadEntry = getLatestReadEntry(dateReadEntries);
+  const read = dateReadEntries.length > 0;
+  const dnf = Boolean(latestReadEntry?.dnf);
+  const notes =
+    latestReadEntry?.notes ||
+    dateReadEntries
+      .map((entry) => entry.notes)
+      .filter(Boolean)
+      .join('\n\n');
+  const dateReadDisplay = dateReadEntries
+    .map((entry) => {
+      const formatted = formatDateReadText(entry.date);
+      if (!formatted) return '';
+      return dateReadEntries.length > 1 && entry.dnf ? `${formatted} (DNF)` : formatted;
+    })
+    .filter(Boolean)
+    .join(', ');
+
   return {
     id,
     title,
@@ -434,28 +453,95 @@ export function normalizeBook(raw, index) {
     awards: raw.awards ? String(raw.awards).trim() : '',
     majorAwards: getMajorAwards(raw.awards),
     awardEntries: getAwardEntries(raw.awards),
-    dateRead: raw.dateRead ? String(raw.dateRead).trim() : '',
-    dateReadDisplay: formatDateReadText(raw.dateRead ? String(raw.dateRead).trim() : ''),
-    dnf: Boolean(raw.dnf) || /\bdnf\b|\bdid not finish\b/i.test(String(raw.dateRead || '')),
-    finishedInfo: formatRelativeDateFinished(
-      raw.dateRead ? String(raw.dateRead).trim() : '',
-      new Date(),
-      Boolean(raw.dnf)
-    ),
+    dateRead: dateReadEntries,
+    dateReadDisplay,
+    dnf,
+    finishedInfo: formatRelativeDateFinished(latestReadEntry?.date || '', new Date(), dnf),
     spineColor,
     textColor,
     isLightSpine,
-    read: Boolean(raw.read || raw.dnf),
+    read,
     rating: parsedRating,
     ratingLabel,
     ratingTier,
-    notes: raw.notes ? String(raw.notes).trim() : '',
+    notes,
     description: raw.description ? String(raw.description).trim() : '',
     coverThumbUrls,
     coverLargeUrls,
     coverThumbUrl: coverThumbUrls[0] || '',
     coverLargeUrl: coverLargeUrls[0] || ''
   };
+}
+
+/**
+ * Normalizes raw dateRead (array of { date, dnf, notes } objects or legacy string)
+ * into a clean array of read-session objects.
+ * @param {unknown} rawDateRead
+ * @param {unknown} [legacyRead]
+ * @param {unknown} [legacyDnf]
+ * @param {unknown} [legacyNotes]
+ * @returns {Array<{ date: string, dnf: boolean, notes: string }>}
+ */
+export function normalizeReadEntries(rawDateRead, legacyRead = false, legacyDnf = false, legacyNotes = '') {
+  const fallbackNotes = legacyNotes ? String(legacyNotes).trim() : '';
+
+  if (Array.isArray(rawDateRead)) {
+    return rawDateRead
+      .filter((entry) => entry && typeof entry === 'object')
+      .map((entry) => ({
+        date: entry.date ? String(entry.date).trim() : '',
+        dnf: Boolean(entry.dnf),
+        notes: entry.notes ? String(entry.notes).trim() : ''
+      }));
+  }
+
+  const rawText = rawDateRead ? String(rawDateRead).trim() : '';
+  if (rawText && rawText.toLowerCase() !== 'unread') {
+    const matches = [...rawText.matchAll(/\b(\d{4}-\d{2}-\d{2})\b/g)];
+    const noteMatch = rawText.match(/\(([^)]+)\)/);
+    const parsedNotes = noteMatch ? noteMatch[1].trim() : fallbackNotes;
+    if (matches.length > 0) {
+      return matches.map((m, idx) => ({
+        date: m[1],
+        dnf: Boolean(legacyDnf),
+        notes: idx === matches.length - 1 ? parsedNotes : ''
+      }));
+    }
+    return [
+      {
+        date: rawText,
+        dnf: Boolean(legacyDnf),
+        notes: parsedNotes
+      }
+    ];
+  }
+
+  if (Boolean(legacyRead) || Boolean(legacyDnf) || fallbackNotes) {
+    return [
+      {
+        date: '',
+        dnf: Boolean(legacyDnf),
+        notes: fallbackNotes
+      }
+    ];
+  }
+
+  return [];
+}
+
+function getLatestReadEntry(entries) {
+  if (!Array.isArray(entries) || entries.length === 0) return null;
+
+  let bestEntry = entries[entries.length - 1];
+  let bestTs = -1;
+  for (const entry of entries) {
+    const parsed = parseFinishedDate(entry.date);
+    if (parsed && parsed.timestamp >= bestTs) {
+      bestTs = parsed.timestamp;
+      bestEntry = entry;
+    }
+  }
+  return bestEntry;
 }
 
 /**
@@ -550,7 +636,7 @@ export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date
   if (!parsed) {
     return {
       text: dnfDetected ? 'DNF (date not recorded)' : 'Read (date not recorded)',
-      contextNote: dnfDetected ? 'Did not finish' : '',
+      contextNote: '',
       timestamp: -1
     };
   }
@@ -593,8 +679,8 @@ export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date
 
   const rawNote = parsed.contextNote;
   const contextNote =
-    dnfDetected && (!rawNote || /^(dnf|did not finish)$/i.test(rawNote))
-      ? 'Did not finish'
+    dnfDetected && /^(dnf|did not finish)$/i.test(rawNote)
+      ? ''
       : rawNote;
 
   return {

@@ -1035,10 +1035,25 @@ body {
   color: var(--ink-primary);
 }
 
+.log-tile-meta-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-top: 2px;
+}
+
 .log-tile-author {
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.87rem;
+  font-weight: 500;
   color: var(--ink-secondary);
+}
+
+.log-tile-meta-line {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.35;
 }
 
 .log-tile-rating {

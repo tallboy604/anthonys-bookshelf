@@ -34,8 +34,13 @@ const SHEET_SCHEMA_SAMPLE = `[
     "genre": "Fantasy, Classics",
     "publisher": "Oneworld Classics",
     "awards": "Carnegie Medal (1972)",
-    "dateRead": "2026-09-27",
-    "read": true,
+    "dateRead": [
+      {
+        "date": "2026-09-27",
+        "dnf": false,
+        "notes": ""
+      }
+    ],
     "rating": 4,
     "ratingLabel": "A - Standout"
   }

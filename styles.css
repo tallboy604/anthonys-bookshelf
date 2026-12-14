@@ -634,7 +634,7 @@ body {
   aspect-ratio: 2 / 3;
   padding: 0;
   border: none;
-  border-right: 6px solid #bfa784;
+  border-right: calc(1.5px + var(--page-ratio, 0.25) * 12.5px) solid #bfa784;
   border-radius: 3px 4px 2px 2px;
   overflow: visible;
   background-color: var(--fallback-bg, #2c3e4c);
@@ -643,10 +643,8 @@ body {
   transform-origin: bottom center;
   will-change: transform, opacity, filter;
   box-shadow:
-    1px 0 0 #9f8765,
-    2px 0 0 #b49b78,
-    3px 0 0 #8a7353,
-    4px 0 3px rgba(0, 0, 0, 0.32),
+    1.5px 0 0 #8a7353,
+    3px 0 4px rgba(0, 0, 0, 0.34),
     0 9px 18px -3px rgba(0, 0, 0, 0.68),
     -2px 2px 6px rgba(0, 0, 0, 0.38);
   transition:
@@ -661,10 +659,8 @@ body {
   transform: translateY(-7px) scale(1.03);
   z-index: 8;
   box-shadow:
-    1px 0 0 #9f8765,
-    2px 0 0 #b49b78,
-    3px 0 0 #8a7353,
-    4px 0 4px rgba(0, 0, 0, 0.28),
+    1.5px 0 0 #8a7353,
+    3px 0 5px rgba(0, 0, 0, 0.3),
     0 16px 24px -4px rgba(0, 0, 0, 0.72),
     -3px 4px 10px rgba(0, 0, 0, 0.4);
 }
@@ -678,10 +674,8 @@ body {
   transform: translateY(-16px) scale(1.06);
   z-index: 12;
   box-shadow:
-    1px 0 0 #9f8765,
-    2px 0 0 #b49b78,
-    3px 0 0 #8a7353,
-    4px 0 4px rgba(0, 0, 0, 0.24),
+    1.5px 0 0 #8a7353,
+    3px 0 5px rgba(0, 0, 0, 0.26),
     0 22px 32px -6px rgba(0, 0, 0, 0.78);
 }
 
@@ -767,6 +761,7 @@ body {
     rgba(0, 0, 0, 0.1) 6px,
     transparent 12px
   );
+  box-shadow: inset -1px 0 0 rgba(0, 0, 0, 0.25);
   pointer-events: none;
 }
 
@@ -1156,13 +1151,12 @@ body {
   width: 72px;
   flex-shrink: 0;
   aspect-ratio: 2 / 3;
-  border-right: 5px solid #bfa784;
+  border-right: calc(1.5px + var(--page-ratio, 0.25) * 7.5px) solid #bfa784;
   border-radius: 3px 4px 2px 2px;
   background-color: var(--fallback-bg, #2c3e4c);
   color: var(--fallback-fg, #f6efe3);
   box-shadow:
-    1px 0 0 #9f8765,
-    2px 0 0 #8a7353,
+    1px 0 0 #8a7353,
     0 6px 12px -4px rgba(20, 12, 6, 0.32);
 }
 
@@ -1376,12 +1370,12 @@ body {
   position: relative;
   width: 100%;
   aspect-ratio: 2 / 3;
-  border-right: 6px solid #bfa784;
+  border-right: calc(2.5px + var(--page-ratio, 0.25) * 16.5px) solid #bfa784;
   border-radius: 4px 6px 6px 4px;
   overflow: hidden;
   background-color: var(--fallback-bg, #2c3e4c);
   box-shadow:
-    2px 0 0 #8a7353,
+    1.5px 0 0 #8a7353,
     -4px 8px 20px -4px rgba(24, 15, 9, 0.35),
     0 2px 6px rgba(24, 15, 9, 0.2),
     inset 4px 0 8px rgba(0, 0, 0, 0.18);
@@ -2044,6 +2038,10 @@ body {
 
   .shelf-covers-grid {
     gap: 10px;
+  }
+
+  .book-cover-card {
+    border-right-width: calc(1.5px + var(--page-ratio, 0.25) * 7.5px);
   }
 
   .shelf-book-slot.is-author-mid .author-group-line,

@@ -385,7 +385,8 @@
                           :class="coverBtnClasses(item.book)"
                           :style="{
                             '--fallback-bg': item.book.spineColor,
-                            '--fallback-fg': item.book.textColor
+                            '--fallback-fg': item.book.textColor,
+                            '--page-ratio': item.book.pageThicknessRatio
                           }"
                           x-init="observeBookCover($el, item.book.id)"
                           @click="openBook(item.book)"
@@ -521,7 +522,8 @@
                 class="log-tile-cover"
                 :style="{
                   '--fallback-bg': book.spineColor,
-                  '--fallback-fg': book.textColor
+                  '--fallback-fg': book.textColor,
+                  '--page-ratio': book.pageThicknessRatio
                 }"
               >
                 <span
@@ -658,7 +660,8 @@
                 class="cover-frame"
                 :style="{
                   '--fallback-bg': selectedBook.spineColor,
-                  '--fallback-fg': selectedBook.textColor
+                  '--fallback-fg': selectedBook.textColor,
+                  '--page-ratio': selectedBook.pageThicknessRatio
                 }"
               >
                 <template x-if="modalCoverUrl && modalCoverStatus === 'loaded'">

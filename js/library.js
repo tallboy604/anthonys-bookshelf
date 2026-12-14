@@ -297,17 +297,36 @@ export function getLengthLabel(book) {
 }
 
 /**
- * Formats a word count string/number as compact "125k words" (or "1.5k words" / "800 words").
- * @param {string | number} words
+ * Computes a normalized 0..1 thickness ratio from page count so shelf covers scale
+ * visually with book length.
+ * @param {number} pages
+ * @param {number} [minPages=32]
+ * @param {number} [maxPages=1600]
+ * @returns {number}
+ */
+export function getPageThicknessRatio(pages, minPages = 32, maxPages = 1600) {
+  const cleanPages = Number(pages) || 0;
+  if (cleanPages <= 0) return 0.25;
+  const clamped = Math.min(maxPages, Math.max(minPages, cleanPages));
+  return Math.round(((clamped - minPages) / (maxPages - minPages)) * 1000) / 1000;
+}
+
+/**
+ * Formats a word count number/string as compact "125k words" (or "1.5k words" / "800 words").
+ * @param {number | string | null | undefined} words
  * @returns {string}
  */
 export function formatWordCount(words) {
-  const cleanWords = String(words || '').replace(/[,\s~]+/g, '').trim();
+  if (words === null || words === undefined || words === '') return '';
+  const cleanWords = String(words).replace(/[,\s~]+/g, '').trim();
   if (!cleanWords) return '';
 
   const num = Number(cleanWords);
-  if (!Number.isFinite(num) || num <= 0) {
+  if (!Number.isFinite(num)) {
     return `${cleanWords} words`;
+  }
+  if (num <= 0) {
+    return '';
   }
   if (num >= 1000) {
     const kValue = Math.round(num / 100) / 10;
@@ -319,7 +338,7 @@ export function formatWordCount(words) {
 /**
  * Formats book length as "124 pages (123k words)".
  * @param {number} pages
- * @param {string} words
+ * @param {number | string} words
  * @returns {string}
  */
 export function formatLengthSummary(pages, words) {
@@ -679,18 +698,19 @@ export function cleanDescription(rawDescription, maxChars = 320) {
 
 /**
  * Resolves prioritized Open Library cover URLs.
- * Prefers enriched coverId (exact verified edition art) before explicit ISBN,
+ * Prefers enriched openLibraryCoverId (exact verified edition art) before explicit ISBN,
  * deduplicating when only one is available.
  * @param {string} cleanIsbn
- * @param {number | string | null | undefined} coverId
+ * @param {string | number | null | undefined} openLibraryCoverId
  * @param {'M' | 'L'} size
  * @returns {string[]}
  */
-export function buildCoverCandidates(cleanIsbn, coverId, size) {
+export function buildCoverCandidates(cleanIsbn, openLibraryCoverId, size) {
   const candidates = [];
-  if (coverId) {
+  const cleanCoverId = String(openLibraryCoverId ?? '').trim();
+  if (cleanCoverId) {
     candidates.push(
-      `https://covers.openlibrary.org/b/id/${encodeURIComponent(String(coverId))}-${size}.jpg?default=false`
+      `https://covers.openlibrary.org/b/id/${encodeURIComponent(cleanCoverId)}-${size}.jpg?default=false`
     );
   }
   if (cleanIsbn) {
@@ -777,7 +797,7 @@ export function normalizeBook(
   const textColor = raw.textColor || (isLightSpine ? '#231E1A' : '#F6EFE3');
 
   const cleanIsbn = String(raw.isbn || '').replace(/[^0-9Xx]/g, '');
-  const coverId = raw.coverId || null;
+  const openLibraryCoverId = String(raw.openLibraryCoverId ?? raw.coverId ?? '').trim();
 
   const publishedYear = extractYear(raw.publishedDate);
   const originalYear = extractYear(raw.originalPublishedDate);
@@ -791,10 +811,14 @@ export function normalizeBook(
 
   const resolvedGenres = resolveBookGenres(raw.genres, raw.genre, genresMap);
 
-  const coverThumbUrls = buildCoverCandidates(cleanIsbn, coverId, 'M');
-  const coverLargeUrls = buildCoverCandidates(cleanIsbn, coverId, 'L');
+  const coverThumbUrls = buildCoverCandidates(cleanIsbn, openLibraryCoverId, 'M');
+  const coverLargeUrls = buildCoverCandidates(cleanIsbn, openLibraryCoverId, 'L');
   const pages = Number(raw.pages) || 0;
-  const words = raw.words ? String(raw.words).trim() : '';
+  const parsedWords =
+    typeof raw.words === 'number'
+      ? raw.words
+      : Number(String(raw.words || '').replace(/[,\s~]+/g, '').trim());
+  const words = Number.isFinite(parsedWords) && parsedWords > 0 ? Math.round(parsedWords) : 0;
 
   const workKey = raw.workKey ? String(raw.workKey).trim() : '';
   const openLibraryUrl = workKey
@@ -874,11 +898,12 @@ export function normalizeBook(
     authorCountryName: authorInfo.countryName,
     authorFlagSvg: authorInfo.flagSvg,
     isbn: cleanIsbn,
-    coverId,
+    openLibraryCoverId,
     workKey,
     openLibraryUrl,
     goodreadsUrl,
     pages,
+    pageThicknessRatio: getPageThicknessRatio(pages),
     words,
     lengthLabel: getLengthLabel(raw),
     lengthDisplay: formatLengthSummary(pages, words),

@@ -1,0 +1,27 @@
+[
+  {
+    "id": "S",
+    "name": "Masterpiece",
+    "color": "#7c3aed"
+  },
+  {
+    "id": "A",
+    "name": "Standout",
+    "color": "#16a34a"
+  },
+  {
+    "id": "B",
+    "name": "Solid",
+    "color": "#2563eb"
+  },
+  {
+    "id": "C",
+    "name": "Fair",
+    "color": "#d97706"
+  },
+  {
+    "id": "D",
+    "name": "Weak",
+    "color": "#dc2626"
+  }
+]

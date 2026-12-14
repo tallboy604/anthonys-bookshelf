@@ -413,6 +413,7 @@
                             <span
                               class="rating-ribbon-badge"
                               :class="item.book.ratingTier ? item.book.ratingTier.tierClass : 'tier-unrated'"
+                              :style="item.book.ratingTier?.color ? { '--ribbon-bg': item.book.ratingTier.color } : {}"
                             >
                               <svg viewBox="0 0 18 28" aria-hidden="true">
                                 <path d="M1.5 1.5 H16.5 V26.5 L9 20.5 L1.5 26.5 Z" />
@@ -553,6 +554,7 @@
                       <span
                         class="rating-tier-pill"
                         :class="book.ratingTier.tierClass"
+                        :style="book.ratingTier.color ? { backgroundColor: book.ratingTier.color, borderColor: book.ratingTier.color } : {}"
                         x-text="book.ratingTier.label"
                       ></span>
                     </template>
@@ -749,6 +751,7 @@
                     <span
                       class="rating-tier-pill"
                       :class="selectedBook.ratingTier.tierClass"
+                      :style="selectedBook.ratingTier.color ? { backgroundColor: selectedBook.ratingTier.color, borderColor: selectedBook.ratingTier.color } : {}"
                       x-text="selectedBook.ratingTier.label"
                     ></span>
                   </span>
@@ -859,6 +862,7 @@
                           <span
                             class="rating-tier-pill"
                             :class="entry.ratingTier.tierClass"
+                            :style="entry.ratingTier.color ? { backgroundColor: entry.ratingTier.color, borderColor: entry.ratingTier.color } : {}"
                             x-text="entry.ratingTier.label"
                           ></span>
                         </template>
@@ -951,7 +955,7 @@
             <code>authorId</code> (matching <code>authors.json</code> and <code>countries.json</code>), <code>isbn</code>, <code>pages</code>,
             <code>publishedDate</code>, <code>originalPublishedDate</code>,
             <code>translator</code>, <code>genres</code> (acronym IDs from <code>genres.json</code>), and <code>awards</code>.
-            Reading history and ratings are maintained in <code>reading-log.json</code>. Covers and
+            Reading history is maintained in <code>reading-log.json</code> with tier metadata resolved from <code>ratings.json</code>. Covers and
             short descriptions are fetched automatically from Open Library by <code>isbn</code>.
           </li>
           <li>

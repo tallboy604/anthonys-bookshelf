@@ -246,34 +246,73 @@ export function formatLengthSummary(pages, words) {
 }
 
 /**
- * Resolves tier metadata (S/A/B/C/D) and CSS modifier class for color-coded rating pills.
- * @param {number | null} rating
- * @param {string} ratingLabel
- * @returns {{ letter: string, label: string, tierClass: string } | null}
+ * Resolves tier metadata (S/A/B/C/D) and pill color/class from ratings lookup.
+ * @param {string | number | null} ratingIdOrValue
+ * @param {string} [ratingLabel]
+ * @param {Record<string, any>} [ratingsMap={}]
+ * @returns {{ id: string, letter: string, name: string, label: string, color: string, value: number, tierClass: string } | null}
  */
-export function getRatingTier(rating, ratingLabel) {
-  const labelText = String(ratingLabel || '').trim();
-  const prefixMatch = labelText.match(/^([SABCD])\b/i);
-  let letter = prefixMatch ? prefixMatch[1].toUpperCase() : '';
+export function getRatingTier(ratingIdOrValue, ratingLabel = '', ratingsMap = {}) {
+  if (ratingIdOrValue === null || ratingIdOrValue === undefined || ratingIdOrValue === '') {
+    const rawLabel = String(ratingLabel || '').trim();
+    if (!rawLabel) return null;
+    const m = rawLabel.match(/^([SABCD])\b/i);
+    if (!m) return null;
+    ratingIdOrValue = m[1].toUpperCase();
+  }
 
-  if (!letter && rating !== null && rating !== undefined) {
+  let letter = '';
+  if (typeof ratingIdOrValue === 'number') {
     const map = { 5: 'S', 4: 'A', 3: 'B', 2: 'C', 1: 'D' };
-    letter = map[rating] || '';
+    letter = map[ratingIdOrValue] || '';
+  } else {
+    const raw = String(ratingIdOrValue).trim();
+    if (ratingsMap && typeof ratingsMap === 'object' && (ratingsMap[raw] || ratingsMap[raw.toUpperCase()])) {
+      letter = (ratingsMap[raw] ? raw : raw.toUpperCase()).trim();
+    } else {
+      const prefixMatch = raw.match(/^([SABCD])\b/i);
+      letter = prefixMatch ? prefixMatch[1].toUpperCase() : raw.toUpperCase();
+    }
   }
 
   if (!letter) return null;
 
-  const defaultLabels = {
-    S: 'S - Masterpiece',
-    A: 'A - Standout',
-    B: 'B - Solid',
-    C: 'C - Fair',
-    D: 'D - Weak'
+  const defaultMeta = {
+    S: { name: 'Masterpiece', color: '#7c3aed', value: 5 },
+    A: { name: 'Standout', color: '#16a34a', value: 4 },
+    B: { name: 'Solid', color: '#2563eb', value: 3 },
+    C: { name: 'Fair', color: '#d97706', value: 2 },
+    D: { name: 'Weak', color: '#dc2626', value: 1 }
   };
 
+  const lookup =
+    ratingsMap && typeof ratingsMap === 'object'
+      ? ratingsMap[letter] || ratingsMap[letter.toUpperCase()] || ratingsMap[letter.toLowerCase()]
+      : null;
+
+  const name =
+    lookup && lookup.name
+      ? String(lookup.name).trim()
+      : defaultMeta[letter]?.name || letter;
+
+  const color =
+    lookup && lookup.color
+      ? String(lookup.color).trim()
+      : defaultMeta[letter]?.color || '#6b7280';
+
+  const value =
+    lookup && typeof lookup.value === 'number'
+      ? lookup.value
+      : defaultMeta[letter]?.value ||
+        (typeof ratingIdOrValue === 'number' ? ratingIdOrValue : 0);
+
   return {
+    id: letter,
     letter,
-    label: labelText || defaultLabels[letter] || `${letter} Tier`,
+    name,
+    label: `${letter} - ${name}`,
+    color,
+    value,
     tierClass: `tier-${letter.toLowerCase()}`
   };
 }
@@ -625,7 +664,8 @@ export function normalizeBook(
   authorsMap = {},
   genresMap = {},
   countriesMap = {},
-  readingLogMap = {}
+  readingLogMap = {},
+  ratingsMap = {}
 ) {
   const title = String(raw.title || 'Untitled Volume').trim();
   const authorInfo = resolveAuthorInfo(raw, authorsMap, countriesMap);
@@ -682,17 +722,28 @@ export function normalizeBook(
     raw.read,
     raw.dnf,
     raw.notes,
+    raw.ratingId || null,
     parsedBookRating,
-    bookRatingLabel
+    bookRatingLabel,
+    ratingsMap
   );
   const readHistory = sortReadHistoryEntries(dateReadEntries);
   const latestReadEntry = readHistory[0] || null;
   const latestRatedEntry =
-    readHistory.find((entry) => entry.rating !== null || entry.ratingLabel !== '') || null;
+    readHistory.find(
+      (entry) =>
+        entry.ratingTier !== null ||
+        (entry.ratingId !== null && entry.ratingId !== undefined && entry.ratingId !== '') ||
+        entry.rating !== null ||
+        entry.ratingLabel !== ''
+    ) || null;
 
   const parsedRating = latestRatedEntry ? latestRatedEntry.rating : parsedBookRating;
   const ratingLabel = latestRatedEntry ? latestRatedEntry.ratingLabel : bookRatingLabel;
-  const ratingTier = getRatingTier(parsedRating, ratingLabel);
+  const ratingId = latestRatedEntry ? latestRatedEntry.ratingId : (raw.ratingId || null);
+  const ratingTier = latestRatedEntry
+    ? latestRatedEntry.ratingTier
+    : getRatingTier(ratingId || parsedRating, ratingLabel, ratingsMap);
 
   const read = dateReadEntries.length > 0;
   const dnf = Boolean(latestReadEntry?.dnf);
@@ -750,6 +801,7 @@ export function normalizeBook(
     textColor,
     isLightSpine,
     read,
+    ratingId: ratingTier ? ratingTier.id : (ratingId || null),
     rating: parsedRating,
     ratingLabel,
     ratingTier,
@@ -762,32 +814,54 @@ export function normalizeBook(
   };
 }
 
-function parseReadEntryRating(rawRating, rawRatingLabel) {
-  const parsedRating =
-    rawRating === null || rawRating === undefined || rawRating === ''
-      ? null
-      : Math.max(1, Math.min(5, Math.round(Number(rawRating))));
-  const cleanLabel = rawRatingLabel ? String(rawRatingLabel).trim() : '';
+function parseReadEntryRating(rawRatingId, rawRating, rawRatingLabel, ratingsMap = {}) {
+  let ratingId = rawRatingId;
+  let rating = rawRating;
+  let label = rawRatingLabel;
+  let map = ratingsMap;
+
+  if (
+    (typeof rawRatingId === 'number' || rawRatingId === null || rawRatingId === undefined) &&
+    typeof rawRating === 'string' &&
+    (typeof rawRatingLabel === 'object' || rawRatingLabel === undefined)
+  ) {
+    ratingId = null;
+    rating = rawRatingId;
+    label = rawRating;
+    map = rawRatingLabel || {};
+  }
+
+  const token =
+    ratingId !== undefined && ratingId !== null && ratingId !== ''
+      ? ratingId
+      : label
+        ? label
+        : rating;
+  const tier = getRatingTier(token, label, map);
   return {
-    rating: Number.isNaN(parsedRating) ? null : parsedRating,
-    ratingLabel: cleanLabel,
-    ratingTier: getRatingTier(Number.isNaN(parsedRating) ? null : parsedRating, cleanLabel)
+    ratingId: tier ? tier.id : null,
+    rating: tier ? tier.value : null,
+    ratingLabel: tier ? tier.label : (label ? String(label).trim() : ''),
+    ratingTier: tier
   };
 }
 
 /**
- * Normalizes raw dateRead (array of { date, dnf, rating, ratingLabel, notes } objects or legacy string)
+ * Normalizes raw dateRead (array of { date, dnf, ratingId, rating, ratingLabel, notes } objects or legacy string)
  * into a clean array of read-session objects.
  * @param {unknown} rawDateRead
  * @param {unknown} [legacyRead]
  * @param {unknown} [legacyDnf]
  * @param {unknown} [legacyNotes]
- * @param {number | null} [fallbackRating]
- * @param {string} [fallbackRatingLabel]
+ * @param {string | number | null} [arg5]
+ * @param {number | string | null} [arg6]
+ * @param {string | Record<string, any>} [arg7]
+ * @param {Record<string, any>} [arg8]
  * @returns {Array<{
  *   date: string,
  *   dateDisplay: string,
  *   dnf: boolean,
+ *   ratingId: string | null,
  *   rating: number | null,
  *   ratingLabel: string,
  *   ratingTier: ReturnType<typeof getRatingTier>,
@@ -800,11 +874,40 @@ export function normalizeReadEntries(
   legacyRead = false,
   legacyDnf = false,
   legacyNotes = '',
-  fallbackRating = null,
-  fallbackRatingLabel = ''
+  arg5 = null,
+  arg6 = null,
+  arg7 = '',
+  arg8 = {}
 ) {
+  let fallbackRatingId = null;
+  let fallbackRating = null;
+  let fallbackRatingLabel = '';
+  let ratingsMap = {};
+
+  if (typeof arg5 === 'object' && arg5 !== null && !Array.isArray(arg5) && arg6 === null && arg7 === '') {
+    ratingsMap = arg5;
+  } else if (typeof arg7 === 'object' && arg7 !== null) {
+    fallbackRating = arg5;
+    fallbackRatingLabel = String(arg6 || '');
+    ratingsMap = arg7;
+  } else if (typeof arg5 === 'string' && (arg5.length <= 2 || ['S', 'A', 'B', 'C', 'D'].includes(arg5.toUpperCase()))) {
+    fallbackRatingId = arg5;
+    fallbackRating = arg6;
+    fallbackRatingLabel = String(arg7 || '');
+    ratingsMap = typeof arg8 === 'object' && arg8 !== null ? arg8 : {};
+  } else {
+    fallbackRating = arg5;
+    fallbackRatingLabel = typeof arg6 === 'string' ? arg6 : '';
+    ratingsMap = typeof arg7 === 'object' && arg7 !== null ? arg7 : (typeof arg8 === 'object' && arg8 !== null ? arg8 : {});
+  }
+
   const fallbackNotes = legacyNotes ? String(legacyNotes).trim() : '';
-  const fallbackRatingInfo = parseReadEntryRating(fallbackRating, fallbackRatingLabel);
+  const fallbackRatingInfo = parseReadEntryRating(
+    fallbackRatingId,
+    fallbackRating,
+    fallbackRatingLabel,
+    ratingsMap
+  );
 
   if (Array.isArray(rawDateRead)) {
     return rawDateRead
@@ -813,9 +916,11 @@ export function normalizeReadEntries(
         const date = entry.date ? String(entry.date).trim() : '';
         const parsedDate = parseFinishedDate(date);
         const hasOwnRating =
-          entry.rating !== undefined || entry.ratingLabel !== undefined;
+          entry.ratingId !== undefined ||
+          entry.rating !== undefined ||
+          entry.ratingLabel !== undefined;
         const ratingInfo = hasOwnRating
-          ? parseReadEntryRating(entry.rating, entry.ratingLabel)
+          ? parseReadEntryRating(entry.ratingId, entry.rating, entry.ratingLabel, ratingsMap)
           : fallbackRatingInfo;
 
         return {

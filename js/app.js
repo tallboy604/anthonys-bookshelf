@@ -325,13 +325,15 @@ function createBookshelfApp() {
           authorsResponse,
           genresResponse,
           countriesResponse,
-          readingLogResponse
+          readingLogResponse,
+          ratingsResponse
         ] = await Promise.all([
           fetch('./books.json', { cache: 'no-cache' }),
           fetch('./authors.json', { cache: 'no-cache' }).catch(() => null),
           fetch('./genres.json', { cache: 'no-cache' }).catch(() => null),
           fetch('./countries.json', { cache: 'no-cache' }).catch(() => null),
-          fetch('./reading-log.json', { cache: 'no-cache' }).catch(() => null)
+          fetch('./reading-log.json', { cache: 'no-cache' }).catch(() => null),
+          fetch('./ratings.json', { cache: 'no-cache' }).catch(() => null)
         ]);
         if (!booksResponse.ok) {
           throw new Error(`HTTP ${booksResponse.status} while loading books.json`);
@@ -374,8 +376,23 @@ function createBookshelfApp() {
             readingLogMap = parsedLog;
           }
         }
+        let ratingsMap = {};
+        if (ratingsResponse && ratingsResponse.ok) {
+          const parsedRatings = await ratingsResponse.json();
+          if (Array.isArray(parsedRatings)) {
+            for (const r of parsedRatings) {
+              if (!r || typeof r !== 'object' || !r.id) continue;
+              ratingsMap[String(r.id).trim().toUpperCase()] = r;
+            }
+          } else if (parsedRatings && typeof parsedRatings === 'object') {
+            for (const [k, v] of Object.entries(parsedRatings)) {
+              if (!v || typeof v !== 'object') continue;
+              ratingsMap[String(v.id || k).trim().toUpperCase()] = { id: v.id || k, ...v };
+            }
+          }
+        }
         const normalized = data.map((item, idx) =>
-          normalizeBook(item, idx, authorsMap, genresMap, countriesMap, readingLogMap)
+          normalizeBook(item, idx, authorsMap, genresMap, countriesMap, readingLogMap, ratingsMap)
         );
         const sorted = sortBooksByAuthorAndTitle(normalized);
         this.books = sorted;

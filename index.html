@@ -685,8 +685,43 @@
 
               <!-- Read Status & Rating Summary -->
               <div class="modal-reading-status">
-                <span class="status-indicator">
-                  <span x-text="selectedBook.dnf ? (selectedBook.dateReadDisplay ? `DNF (Did not finish) · ${selectedBook.dateReadDisplay}` : 'DNF (Did not finish)') : (selectedBook.read ? (selectedBook.dateReadDisplay ? `Read · ${selectedBook.dateReadDisplay}` : 'Read') : 'Unread')"></span>
+                <span
+                  class="status-indicator"
+                  :class="selectedBook.read ? 'is-read' : 'is-unread'"
+                >
+                  <template x-if="selectedBook.read">
+                    <svg
+                      class="status-indicator-icon"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <circle cx="8" cy="8" r="6.5" stroke="currentColor" stroke-width="1.5" />
+                      <path
+                        d="M5.2 8.2l1.9 1.9 3.8-4"
+                        stroke="currentColor"
+                        stroke-width="1.6"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </template>
+                  <template x-if="!selectedBook.read">
+                    <svg
+                      class="status-indicator-icon"
+                      viewBox="0 0 16 16"
+                      fill="none"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M4.5 2.75h7a1 1 0 0 1 1 1v9.5l-4.5-2.7-4.5 2.7v-9.5a1 1 0 0 1 1-1Z"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        stroke-linejoin="round"
+                      />
+                    </svg>
+                  </template>
+                  <span x-text="selectedBook.read ? 'Read' : 'Unread'"></span>
                 </span>
 
                 <template x-if="selectedBook.ratingTier">
@@ -783,19 +818,23 @@
                   </dd>
                 </div>
 
-                <div class="accession-row" x-show="selectedBook.isbn">
+                <div class="accession-row">
                   <dt>ISBN</dt>
-                  <dd class="mono tabular-nums" x-text="selectedBook.isbn"></dd>
+                  <dd
+                    class="tabular-nums"
+                    :class="selectedBook.isbn ? 'mono' : 'is-muted-value'"
+                    x-text="selectedBook.isbn || 'Not listed'"
+                  ></dd>
                 </div>
               </dl>
 
-              <!-- Read Dates, Ratings & Notes -->
+              <!-- Reading Log -->
               <section
                 class="modal-read-history"
                 x-show="selectedBook.readHistory && selectedBook.readHistory.length > 0"
-                aria-label="Read dates"
+                aria-label="Reading Log"
               >
-                <h3 class="modal-section-heading">Read Dates</h3>
+                <h3 class="modal-section-heading">Reading Log</h3>
                 <ul class="read-history-list">
                   <template
                     x-for="(entry, idx) in selectedBook.readHistory"
@@ -804,7 +843,10 @@
                     <li class="read-history-entry">
                       <div class="read-history-entry-header">
                         <div class="read-history-date-group">
-                          <span class="read-history-date" x-text="entry.dateDisplay"></span>
+                          <span
+                            class="read-history-date"
+                            x-text="entry.date ? `Finished ${entry.dateDisplay}` : 'Finished (date not recorded)'"
+                          ></span>
                           <span class="read-history-dnf-badge" x-show="entry.dnf">DNF</span>
                         </div>
                         <template x-if="entry.ratingTier">

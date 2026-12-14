@@ -1457,7 +1457,22 @@ body {
 .status-indicator {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
+  gap: 6px;
+  font-weight: 600;
+}
+
+.status-indicator.is-read {
+  color: #15803d;
+}
+
+.status-indicator.is-unread {
+  color: #6b7280;
+}
+
+.status-indicator-icon {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
 }
 
 .rating-summary {
@@ -1531,6 +1546,10 @@ body {
   word-break: break-word;
 }
 
+.accession-row dd.is-muted-value {
+  color: var(--ink-muted);
+}
+
 .modal-author-country {
   display: inline-flex;
   align-items: center;
@@ -1591,8 +1610,7 @@ body {
 .read-history-entry {
   padding: 10px 12px;
   border-radius: 6px;
-  border: 1px solid rgba(223, 214, 199, 0.85);
-  background-color: var(--bg-canvas-deep);
+  border: 1px solid #e2e4e8;
 }
 
 .read-history-entry-header {

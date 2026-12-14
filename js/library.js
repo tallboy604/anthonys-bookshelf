@@ -150,23 +150,43 @@ export function getLengthLabel(book) {
 }
 
 /**
- * Formats book length as "124 pages (123000 words)".
+ * Formats a word count string/number as compact "125k words" (or "1.5k words" / "800 words").
+ * @param {string | number} words
+ * @returns {string}
+ */
+export function formatWordCount(words) {
+  const cleanWords = String(words || '').replace(/[,\s~]+/g, '').trim();
+  if (!cleanWords) return '';
+
+  const num = Number(cleanWords);
+  if (!Number.isFinite(num) || num <= 0) {
+    return `${cleanWords} words`;
+  }
+  if (num >= 1000) {
+    const kValue = Math.round(num / 100) / 10;
+    return `${kValue}k words`;
+  }
+  return `${Math.round(num)} words`;
+}
+
+/**
+ * Formats book length as "124 pages (123k words)".
  * @param {number} pages
  * @param {string} words
  * @returns {string}
  */
 export function formatLengthSummary(pages, words) {
   const cleanPages = Number(pages) > 0 ? Math.round(Number(pages)) : 0;
-  const cleanWords = String(words || '').replace(/[,\s~]+/g, '').trim();
+  const formattedWords = formatWordCount(words);
 
-  if (cleanPages > 0 && cleanWords) {
-    return `${cleanPages} pages (${cleanWords} words)`;
+  if (cleanPages > 0 && formattedWords) {
+    return `${cleanPages} pages (${formattedWords})`;
   }
   if (cleanPages > 0) {
     return `${cleanPages} pages`;
   }
-  if (cleanWords) {
-    return `${cleanWords} words`;
+  if (formattedWords) {
+    return formattedWords;
   }
   return 'Not listed';
 }
@@ -496,12 +516,54 @@ export function buildCoverCandidates(cleanIsbn, coverId, size) {
 }
 
 /**
+ * Resolves genre acronym IDs (or legacy strings) against genres.json lookup map.
+ * @param {unknown} rawGenres
+ * @param {unknown} rawGenre
+ * @param {Record<string, any>} [genresMap={}]
+ * @returns {{ genreIds: string[], genres: string[], genreDisplay: string }}
+ */
+function resolveBookGenres(rawGenres, rawGenre, genresMap = {}) {
+  const source = Array.isArray(rawGenres)
+    ? rawGenres
+    : Array.isArray(rawGenre)
+      ? rawGenre
+      : String(rawGenre || '')
+          .split(',')
+          .map((g) => g.trim())
+          .filter(Boolean);
+
+  const genreIds = [];
+  const genres = [];
+  for (const item of source) {
+    const token = String(item || '').trim();
+    if (!token) continue;
+    genreIds.push(token);
+    const mapped = genresMap && typeof genresMap === 'object' ? genresMap[token] : null;
+    const label =
+      typeof mapped === 'string'
+        ? mapped.trim()
+        : mapped && typeof mapped === 'object' && mapped.name
+          ? String(mapped.name).trim()
+          : '';
+    genres.push(label || token);
+  }
+
+  const finalGenres = genres.length > 0 ? genres : ['General'];
+  return {
+    genreIds,
+    genres: finalGenres,
+    genreDisplay: finalGenres.join(', ')
+  };
+}
+
+/**
  * Normalizes a raw JSON book entry with Open Library cover URLs and archival fallbacks.
  * @param {Record<string, any>} raw
  * @param {number} index
  * @param {Record<string, any>} [authorsMap={}]
+ * @param {Record<string, any>} [genresMap={}]
  */
-export function normalizeBook(raw, index, authorsMap = {}) {
+export function normalizeBook(raw, index, authorsMap = {}, genresMap = {}) {
   const title = String(raw.title || 'Untitled Volume').trim();
   const author = String(raw.author || 'Unknown Author').trim();
   const id = String(raw.id || `${title}-${author}-${index}`)
@@ -529,11 +591,7 @@ export function normalizeBook(raw, index, authorsMap = {}) {
       : Math.max(1, Math.min(5, Math.round(Number(raw.rating))));
   const bookRatingLabel = raw.ratingLabel ? String(raw.ratingLabel).trim() : '';
 
-  const genreRaw = raw.genre ? String(raw.genre).trim() : 'General';
-  const genres = genreRaw
-    .split(',')
-    .map((g) => g.trim())
-    .filter(Boolean);
+  const resolvedGenres = resolveBookGenres(raw.genres, raw.genre, genresMap);
 
   const coverThumbUrls = buildCoverCandidates(cleanIsbn, coverId, 'M');
   const coverLargeUrls = buildCoverCandidates(cleanIsbn, coverId, 'L');
@@ -608,8 +666,9 @@ export function normalizeBook(raw, index, authorsMap = {}) {
     originalPublishedDate: raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : '',
     effectiveYear,
     translator: raw.translator ? String(raw.translator).trim() : '',
-    genre: genreRaw,
-    genres: genres.length > 0 ? genres : ['General'],
+    genre: resolvedGenres.genreDisplay,
+    genres: resolvedGenres.genres,
+    genreIds: resolvedGenres.genreIds,
     format: String(raw.format || 'paperback').toLowerCase(),
     publisher: raw.publisher ? String(raw.publisher).trim() : '',
     awards: normalizeAwardsList(raw.awards),
@@ -975,6 +1034,7 @@ export function matchesFilters(book, filters) {
       book.authorCountryCode,
       book.translator,
       book.genre,
+      Array.isArray(book.genreIds) ? book.genreIds.join(' ') : '',
       book.publisher,
       book.awards.map(formatAwardEntryText).join(' '),
       book.isbn,

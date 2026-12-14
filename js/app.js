@@ -33,7 +33,7 @@ const SHEET_SCHEMA_SAMPLE = `[
     "publishedDate": "2010",
     "originalPublishedDate": "1972",
     "translator": "",
-    "genre": "Fantasy, Classics",
+    "genres": ["FAN", "CLS"],
     "publisher": "Oneworld Classics",
     "awards": [
       {
@@ -331,9 +331,10 @@ function createBookshelfApp() {
       this.loading = true;
       this.loadError = '';
       try {
-        const [booksResponse, authorsResponse] = await Promise.all([
+        const [booksResponse, authorsResponse, genresResponse] = await Promise.all([
           fetch('./books.json', { cache: 'no-cache' }),
-          fetch('./authors.json', { cache: 'no-cache' }).catch(() => null)
+          fetch('./authors.json', { cache: 'no-cache' }).catch(() => null),
+          fetch('./genres.json', { cache: 'no-cache' }).catch(() => null)
         ]);
         if (!booksResponse.ok) {
           throw new Error(`HTTP ${booksResponse.status} while loading books.json`);
@@ -349,7 +350,14 @@ function createBookshelfApp() {
             authorsMap = parsedAuthors;
           }
         }
-        const normalized = data.map((item, idx) => normalizeBook(item, idx, authorsMap));
+        let genresMap = {};
+        if (genresResponse && genresResponse.ok) {
+          const parsedGenres = await genresResponse.json();
+          if (parsedGenres && typeof parsedGenres === 'object' && !Array.isArray(parsedGenres)) {
+            genresMap = parsedGenres;
+          }
+        }
+        const normalized = data.map((item, idx) => normalizeBook(item, idx, authorsMap, genresMap));
         const sorted = sortBooksByAuthorAndTitle(normalized);
         this.books = sorted;
         this.enqueueAllCovers(sorted);

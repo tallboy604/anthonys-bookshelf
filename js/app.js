@@ -483,9 +483,9 @@ function createBookshelfApp() {
     },
 
     get readingLogBooks() {
-      const logFilters = { ...this.filters, readStatus: 'read' };
-      const matchingRead = this.books.filter((book) => matchesFilters(book, logFilters));
-      return sortReadingLogBooks(matchingRead);
+      const logFilters = { ...this.filters, readStatus: 'logged' };
+      const matchingLogged = this.books.filter((book) => matchesFilters(book, logFilters));
+      return sortReadingLogBooks(matchingLogged);
     },
 
     get activeBookList() {
@@ -498,6 +498,10 @@ function createBookshelfApp() {
 
     get readCount() {
       return this.books.filter((b) => b.read).length;
+    },
+
+    get readingCount() {
+      return this.books.filter((b) => b.status === 'READING').length;
     },
 
     get shelves() {
@@ -690,7 +694,7 @@ function createBookshelfApp() {
     pickRandomBook() {
       const pool = this.activeBookList.length > 0 ? this.activeBookList : this.books;
       if (pool.length === 0) return;
-      const unreadPool = pool.filter((b) => !b.read);
+      const unreadPool = pool.filter((b) => !b.read && b.status !== 'READING');
       const candidates =
         this.activeView === 'shelf' && unreadPool.length > 0 && this.filters.readStatus === 'all'
           ? unreadPool

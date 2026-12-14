@@ -840,8 +840,11 @@ export function normalizeBook(
     ? latestRatedEntry.ratingTier
     : getRatingTier(ratingId || parsedRating, ratingLabel, ratingsMap);
 
-  const read = dateReadEntries.length > 0;
-  const dnf = Boolean(latestReadEntry?.dnf);
+  const inReadingLog = dateReadEntries.length > 0;
+  const status = latestReadEntry ? latestReadEntry.status : null;
+  const isReading = status === 'READING';
+  const read = readHistory.some((entry) => entry.status === 'FINISHED' || entry.status === 'DNF');
+  const dnf = status === 'DNF';
   const notes =
     latestReadEntry?.notes ||
     readHistory
@@ -850,9 +853,13 @@ export function normalizeBook(
       .join('\n\n');
   const dateReadDisplay = readHistory
     .map((entry) => {
+      if (entry.status === 'READING') {
+        const formatted = formatDateReadText(entry.date);
+        return formatted ? `Currently reading (${formatted})` : 'Currently reading';
+      }
       const formatted = formatDateReadText(entry.date);
       if (!formatted) return '';
-      return readHistory.length > 1 && entry.dnf ? `${formatted} (DNF)` : formatted;
+      return readHistory.length > 1 && entry.status === 'DNF' ? `${formatted} (DNF)` : formatted;
     })
     .filter(Boolean)
     .join(', ');
@@ -892,8 +899,11 @@ export function normalizeBook(
     dateRead: dateReadEntries,
     readHistory,
     dateReadDisplay,
+    status,
+    inReadingLog,
+    isReading,
     dnf,
-    finishedInfo: formatRelativeDateFinished(latestReadEntry?.date || '', new Date(), dnf),
+    finishedInfo: formatRelativeDateFinished(latestReadEntry?.date || '', new Date(), status || 'FINISHED'),
     spineColor,
     textColor,
     isLightSpine,
@@ -943,8 +953,17 @@ function parseReadEntryRating(rawRatingId, rawRating, rawRatingLabel, ratingsMap
   };
 }
 
+export function normalizeReadingStatus(rawStatus, legacyDnf = false, fallback = 'FINISHED') {
+  const clean = String(rawStatus || '').trim().toUpperCase();
+  if (clean === 'FINISHED' || clean === 'READING' || clean === 'DNF') {
+    return clean;
+  }
+  if (legacyDnf) return 'DNF';
+  return fallback;
+}
+
 /**
- * Normalizes raw dateRead (array of { date, dnf, ratingId, rating, ratingLabel, notes } objects or legacy string)
+ * Normalizes raw dateRead (array of { date, status, ratingId, rating, ratingLabel, notes } objects or legacy string)
  * into a clean array of read-session objects.
  * @param {unknown} rawDateRead
  * @param {unknown} [legacyRead]
@@ -957,7 +976,9 @@ function parseReadEntryRating(rawRatingId, rawRating, rawRatingLabel, ratingsMap
  * @returns {Array<{
  *   date: string,
  *   dateDisplay: string,
+ *   status: 'FINISHED' | 'READING' | 'DNF',
  *   dnf: boolean,
+ *   isReading: boolean,
  *   ratingId: string | null,
  *   rating: number | null,
  *   ratingLabel: string,
@@ -1012,6 +1033,7 @@ export function normalizeReadEntries(
       .map((entry) => {
         const date = entry.date ? String(entry.date).trim() : '';
         const parsedDate = parseFinishedDate(date);
+        const status = normalizeReadingStatus(entry.status, Boolean(entry.dnf), 'FINISHED');
         const hasOwnRating =
           entry.ratingId !== undefined ||
           entry.rating !== undefined ||
@@ -1020,10 +1042,18 @@ export function normalizeReadEntries(
           ? parseReadEntryRating(entry.ratingId, entry.rating, entry.ratingLabel, ratingsMap)
           : fallbackRatingInfo;
 
+        const dateDisplay = date
+          ? formatDateReadText(date)
+          : status === 'READING'
+            ? 'Currently reading'
+            : 'Date not recorded';
+
         return {
           date,
-          dateDisplay: date ? formatDateReadText(date) : 'Date not recorded',
-          dnf: Boolean(entry.dnf),
+          dateDisplay,
+          status,
+          dnf: status === 'DNF',
+          isReading: status === 'READING',
           ...ratingInfo,
           notes: entry.notes ? String(entry.notes).trim() : '',
           timestamp: parsedDate ? parsedDate.timestamp : -1
@@ -1033,6 +1063,7 @@ export function normalizeReadEntries(
 
   const rawText = rawDateRead ? String(rawDateRead).trim() : '';
   if (rawText && rawText.toLowerCase() !== 'unread') {
+    const legacyStatus = legacyDnf ? 'DNF' : 'FINISHED';
     const matches = [...rawText.matchAll(/\b(\d{4}-\d{2}-\d{2})\b/g)];
     const noteMatch = rawText.match(/\(([^)]+)\)/);
     const parsedNotes = noteMatch ? noteMatch[1].trim() : fallbackNotes;
@@ -1042,7 +1073,9 @@ export function normalizeReadEntries(
         return {
           date: m[1],
           dateDisplay: formatDateReadText(m[1]),
-          dnf: Boolean(legacyDnf),
+          status: legacyStatus,
+          dnf: legacyStatus === 'DNF',
+          isReading: false,
           ...fallbackRatingInfo,
           notes: idx === matches.length - 1 ? parsedNotes : '',
           timestamp: parsedDate ? parsedDate.timestamp : -1
@@ -1054,7 +1087,9 @@ export function normalizeReadEntries(
       {
         date: rawText,
         dateDisplay: formatDateReadText(rawText) || 'Date not recorded',
-        dnf: Boolean(legacyDnf),
+        status: legacyStatus,
+        dnf: legacyStatus === 'DNF',
+        isReading: false,
         ...fallbackRatingInfo,
         notes: parsedNotes,
         timestamp: parsedDate ? parsedDate.timestamp : -1
@@ -1063,11 +1098,14 @@ export function normalizeReadEntries(
   }
 
   if (Boolean(legacyRead) || Boolean(legacyDnf) || fallbackNotes) {
+    const legacyStatus = legacyDnf ? 'DNF' : 'FINISHED';
     return [
       {
         date: '',
         dateDisplay: 'Date not recorded',
-        dnf: Boolean(legacyDnf),
+        status: legacyStatus,
+        dnf: legacyStatus === 'DNF',
+        isReading: false,
         ...fallbackRatingInfo,
         notes: fallbackNotes,
         timestamp: -1
@@ -1083,6 +1121,10 @@ function sortReadHistoryEntries(entries) {
   return entries
     .map((entry, idx) => ({ entry, idx }))
     .sort((a, b) => {
+      const readingA = a.entry.status === 'READING' ? 1 : 0;
+      const readingB = b.entry.status === 'READING' ? 1 : 0;
+      if (readingB !== readingA) return readingB - readingA;
+
       const tsA = a.entry.timestamp ?? -1;
       const tsB = b.entry.timestamp ?? -1;
       if (tsB !== tsA) return tsB - tsA;
@@ -1171,15 +1213,42 @@ export function formatDateReadText(dateReadStr) {
 }
 
 /**
- * Formats a finished date into natural relative prose followed by the date in parentheses,
- * e.g. "Read yesterday (May 1, 2025)".
+ * Formats a finished or reading date into natural relative prose followed by the date in parentheses,
+ * e.g. "Read yesterday (May 1, 2025)" or "Currently reading".
  * @param {string} dateReadStr
  * @param {Date} [referenceDate=new Date()]
- * @param {boolean} [isDnf=false]
+ * @param {'FINISHED' | 'READING' | 'DNF' | boolean} [statusOrDnf='FINISHED']
  */
-export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date(), isDnf = false) {
+export function formatRelativeDateFinished(
+  dateReadStr,
+  referenceDate = new Date(),
+  statusOrDnf = 'FINISHED'
+) {
+  const status =
+    typeof statusOrDnf === 'boolean'
+      ? statusOrDnf
+        ? 'DNF'
+        : 'FINISHED'
+      : normalizeReadingStatus(statusOrDnf, false, 'FINISHED');
+
   const parsed = parseFinishedDate(dateReadStr);
-  const dnfDetected = isDnf || /\bdnf\b|\bdid not finish\b/i.test(String(dateReadStr || ''));
+  const dnfDetected = status === 'DNF' || /\bdnf\b|\bdid not finish\b/i.test(String(dateReadStr || ''));
+
+  if (status === 'READING') {
+    if (!parsed) {
+      return {
+        text: 'Currently reading',
+        contextNote: '',
+        timestamp: -1
+      };
+    }
+    return {
+      text: `Currently reading (started ${formatIsoDateParts(parsed.year, parsed.month, parsed.day)})`,
+      contextNote: parsed.contextNote,
+      timestamp: parsed.timestamp
+    };
+  }
+
   if (!parsed) {
     return {
       text: dnfDetected ? 'DNF (date not recorded)' : 'Read (date not recorded)',
@@ -1238,13 +1307,18 @@ export function formatRelativeDateFinished(dateReadStr, referenceDate = new Date
 }
 
 /**
- * Filters to read books and sorts by most recently finished first.
+ * Filters to logged books (currently reading, finished, or DNF) and sorts READING first,
+ * then most recently finished first.
  * @param {Array<ReturnType<typeof normalizeBook>>} books
  */
 export function sortReadingLogBooks(books) {
   return books
-    .filter((b) => b.read)
+    .filter((b) => b.inReadingLog || b.read)
     .sort((a, b) => {
+      const readingA = a.status === 'READING' ? 1 : 0;
+      const readingB = b.status === 'READING' ? 1 : 0;
+      if (readingB !== readingA) return readingB - readingA;
+
       const tsA = a.finishedInfo?.timestamp ?? -1;
       const tsB = b.finishedInfo?.timestamp ?? -1;
       if (tsB !== tsA) return tsB - tsA;
@@ -1341,7 +1415,9 @@ export function matchesFilters(book, filters) {
   }
 
   if (filters.readStatus === 'read' && !book.read) return false;
-  if (filters.readStatus === 'unread' && book.read) return false;
+  if (filters.readStatus === 'reading' && book.status !== 'READING') return false;
+  if (filters.readStatus === 'unread' && (book.read || book.status === 'READING')) return false;
+  if (filters.readStatus === 'logged' && !(book.inReadingLog || book.read)) return false;
 
   if (filters.minRating !== 'all') {
     const min = Number(filters.minRating);

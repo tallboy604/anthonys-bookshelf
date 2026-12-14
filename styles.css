@@ -361,13 +361,13 @@ body {
 .seg-btn {
   flex: 1;
   height: 28px;
-  padding: 0 8px;
+  padding: 0 5px;
   border: none;
   border-radius: 4px;
   background: transparent;
   color: var(--ink-secondary);
   font-family: var(--font-sans);
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   font-weight: 500;
   cursor: pointer;
   white-space: nowrap;
@@ -495,12 +495,62 @@ body {
   position: relative;
   padding: 26px 24px 0;
   background:
-    linear-gradient(180deg, rgba(16, 8, 4, 0.56) 0%, rgba(30, 16, 9, 0.16) 24%, rgba(25, 13, 7, 0.08) 78%, rgba(12, 6, 3, 0.42) 100%),
+    linear-gradient(180deg, rgba(25, 13, 7, 0.14) 0%, rgba(25, 13, 7, 0.06) 52%, rgba(12, 6, 3, 0.44) 100%),
     repeating-linear-gradient(90deg, rgba(255, 215, 175, 0.015) 0px, rgba(255, 215, 175, 0.015) 2px, transparent 2px, transparent 11px),
-    linear-gradient(180deg, #27150c 0%, #341d11 55%, #2b170d 100%);
+    linear-gradient(180deg, #2d180d 0%, #361e12 52%, #29150c 100%);
   box-shadow:
-    inset 12px 0 22px -8px rgba(0, 0, 0, 0.55),
-    inset -12px 0 22px -8px rgba(0, 0, 0, 0.55);
+    inset 14px 0 24px -8px rgba(0, 0, 0, 0.62),
+    inset -14px 0 24px -8px rgba(0, 0, 0, 0.62);
+}
+
+/* Warm overhead cabinet light strip & cone illuminating each shelf */
+.shelf-recess::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 4%,
+      rgba(255, 224, 170, 0.36) 22%,
+      rgba(255, 240, 208, 0.72) 50%,
+      rgba(255, 224, 170, 0.36) 78%,
+      transparent 96%
+    ) 0 0 / 100% 3px no-repeat,
+    radial-gradient(
+      ellipse 72% 28% at 50% 0%,
+      rgba(255, 232, 186, 0.44) 0%,
+      rgba(255, 210, 145, 0.18) 52%,
+      transparent 100%
+    ),
+    radial-gradient(
+      ellipse 88% 82% at 50% 4%,
+      rgba(255, 216, 152, 0.24) 0%,
+      rgba(255, 198, 124, 0.1) 46%,
+      transparent 78%
+    );
+}
+
+.shelf-recess::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 6;
+  background:
+    radial-gradient(
+      ellipse 76% 42% at 50% 0%,
+      rgba(255, 236, 194, 0.13) 0%,
+      rgba(255, 220, 160, 0.04) 55%,
+      transparent 85%
+    ),
+    linear-gradient(
+      180deg,
+      transparent 70%,
+      rgba(10, 5, 2, 0.24) 100%
+    );
 }
 
 .shelf-covers-grid {
@@ -558,8 +608,10 @@ body {
 
 .walnut-plank-top {
   height: 7px;
-  background: linear-gradient(180deg, #74492f 0%, #5b3723 100%);
-  box-shadow: inset 0 1px 0 rgba(255, 226, 192, 0.22);
+  background:
+    radial-gradient(66% 140% at 50% 0%, rgba(255, 228, 178, 0.28) 0%, rgba(255, 214, 150, 0.1) 55%, transparent 100%),
+    linear-gradient(180deg, #74492f 0%, #5b3723 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 232, 196, 0.34);
 }
 
 .walnut-plank-lip {
@@ -582,7 +634,7 @@ body {
   aspect-ratio: 2 / 3;
   padding: 0;
   border: none;
-  border-right: 3px solid #e9e0cf;
+  border-right: 6px solid #bfa784;
   border-radius: 3px 4px 2px 2px;
   overflow: visible;
   background-color: var(--fallback-bg, #2c3e4c);
@@ -591,9 +643,12 @@ body {
   transform-origin: bottom center;
   will-change: transform, opacity, filter;
   box-shadow:
-    3px 0 0 rgba(0, 0, 0, 0.2),
-    0 8px 16px -3px rgba(0, 0, 0, 0.65),
-    -2px 2px 6px rgba(0, 0, 0, 0.35);
+    1px 0 0 #9f8765,
+    2px 0 0 #b49b78,
+    3px 0 0 #8a7353,
+    4px 0 3px rgba(0, 0, 0, 0.32),
+    0 9px 18px -3px rgba(0, 0, 0, 0.68),
+    -2px 2px 6px rgba(0, 0, 0, 0.38);
   transition:
     transform 170ms var(--ease-settle),
     box-shadow 170ms var(--ease-settle),
@@ -606,7 +661,10 @@ body {
   transform: translateY(-7px) scale(1.03);
   z-index: 8;
   box-shadow:
-    3px 0 0 rgba(0, 0, 0, 0.18),
+    1px 0 0 #9f8765,
+    2px 0 0 #b49b78,
+    3px 0 0 #8a7353,
+    4px 0 4px rgba(0, 0, 0, 0.28),
     0 16px 24px -4px rgba(0, 0, 0, 0.72),
     -3px 4px 10px rgba(0, 0, 0, 0.4);
 }
@@ -620,7 +678,10 @@ body {
   transform: translateY(-16px) scale(1.06);
   z-index: 12;
   box-shadow:
-    4px 0 0 rgba(0, 0, 0, 0.15),
+    1px 0 0 #9f8765,
+    2px 0 0 #b49b78,
+    3px 0 0 #8a7353,
+    4px 0 4px rgba(0, 0, 0, 0.24),
     0 22px 32px -6px rgba(0, 0, 0, 0.78);
 }
 
@@ -792,7 +853,9 @@ body {
 
 .rating-ribbon-badge path {
   fill: var(--ribbon-bg, #64748b);
-  stroke: none;
+  stroke: #111111;
+  stroke-width: 1.5;
+  stroke-linejoin: round;
 }
 
 .rating-ribbon-letter {
@@ -851,6 +914,11 @@ body {
   --ribbon-fg: #f8fafc;
 }
 
+.rating-ribbon-badge.tier-reading {
+  --ribbon-bg: #c28829;
+  --ribbon-fg: #fffbeb;
+}
+
 /* Bookmark Ribbon Overlaying Top-Left of Shelf Cover */
 .shelf-rating-ribbon {
   position: absolute;
@@ -893,7 +961,7 @@ body {
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.02em;
-  border: 1.25px solid transparent;
+  border: 1.5px solid #111111;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.55);
   pointer-events: auto;
 }
@@ -927,7 +995,7 @@ body {
 .award-badge.award-nobel {
   border-radius: 999px;
   background: linear-gradient(145deg, #facc15 0%, #ca8a04 100%);
-  border-color: #fef08a;
+  border-color: #111111;
   color: #2b1a00;
 }
 
@@ -935,7 +1003,7 @@ body {
 .award-badge.award-pulitzer {
   border-radius: 4px;
   background: linear-gradient(145deg, #e11d48 0%, #9f1239 100%);
-  border-color: #fecdd3;
+  border-color: #111111;
   color: #fff1f2;
 }
 
@@ -943,7 +1011,7 @@ body {
 .award-badge.award-booker {
   border-radius: 4px 4px 10px 10px;
   background: linear-gradient(145deg, #0d9488 0%, #115e59 100%);
-  border-color: #99f6e4;
+  border-color: #111111;
   color: #f0fdfa;
 }
 
@@ -957,7 +1025,7 @@ body {
   font-size: 0.52rem;
   letter-spacing: 0.02em;
   background: linear-gradient(145deg, #292524 0%, #0c0a09 100%);
-  border-color: #f59e0b;
+  border-color: #111111;
   color: #fbbf24;
 }
 
@@ -974,7 +1042,7 @@ body {
 .award-badge.award-hugo {
   border-radius: 10px 10px 3px 3px;
   background: linear-gradient(145deg, #2563eb 0%, #1e3a8a 100%);
-  border-color: #bfdbfe;
+  border-color: #111111;
   color: #eff6ff;
 }
 
@@ -984,7 +1052,7 @@ body {
   font-size: 0.56rem;
   letter-spacing: -0.03em;
   background: linear-gradient(145deg, #9333ea 0%, #4c1d95 100%);
-  border-color: #e9d5ff;
+  border-color: #111111;
   color: #faf5ff;
 }
 
@@ -993,14 +1061,14 @@ body {
   font-size: 0.46rem;
 }
 
-/* Other Less-Known Awards: Pewter-Slate Double-Rimmed Seal with Gold Star */
+/* Other Less-Known Awards: Pewter-Slate Rim Seal with Gold Star */
 .award-badge.award-other {
   border-radius: 7px 7px 7px 2px;
   border-width: 1.5px;
-  border-style: double;
+  border-style: solid;
   font-size: 0.66rem;
   background: linear-gradient(145deg, #64748b 0%, #334155 100%);
-  border-color: #cbd5e1;
+  border-color: #111111;
   color: #fef08a;
 }
 
@@ -1020,10 +1088,8 @@ body {
   height: 13px;
   border-radius: 2px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.82);
-  box-shadow:
-    0 1px 3px rgba(0, 0, 0, 0.55),
-    0 0 0 0.5px rgba(0, 0, 0, 0.35);
+  border: 1.5px solid #111111;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.55);
   pointer-events: auto;
 }
 
@@ -1090,12 +1156,13 @@ body {
   width: 72px;
   flex-shrink: 0;
   aspect-ratio: 2 / 3;
-  border-right: 3px solid #e9e0cf;
+  border-right: 5px solid #bfa784;
   border-radius: 3px 4px 2px 2px;
   background-color: var(--fallback-bg, #2c3e4c);
   color: var(--fallback-fg, #f6efe3);
   box-shadow:
-    2px 0 0 rgba(0, 0, 0, 0.15),
+    1px 0 0 #9f8765,
+    2px 0 0 #8a7353,
     0 6px 12px -4px rgba(20, 12, 6, 0.32);
 }
 
@@ -1159,6 +1226,11 @@ body {
   white-space: nowrap;
   flex-shrink: 0;
   padding-top: 2px;
+}
+
+.log-tile-rating.is-reading-status {
+  font-weight: 600;
+  color: #b45309;
 }
 
 .log-tile-rating.is-unrated {
@@ -1304,10 +1376,12 @@ body {
   position: relative;
   width: 100%;
   aspect-ratio: 2 / 3;
+  border-right: 6px solid #bfa784;
   border-radius: 4px 6px 6px 4px;
   overflow: hidden;
   background-color: var(--fallback-bg, #2c3e4c);
   box-shadow:
+    2px 0 0 #8a7353,
     -4px 8px 20px -4px rgba(24, 15, 9, 0.35),
     0 2px 6px rgba(24, 15, 9, 0.2),
     inset 4px 0 8px rgba(0, 0, 0, 0.18);
@@ -1497,6 +1571,14 @@ body {
   color: #15803d;
 }
 
+.status-indicator.is-reading {
+  color: #b45309;
+}
+
+.status-indicator.is-dnf {
+  color: #991b1b;
+}
+
 .status-indicator.is-unread {
   color: #6b7280;
 }
@@ -1641,6 +1723,19 @@ body {
   font-size: 0.85rem;
   font-weight: 600;
   color: var(--ink-primary);
+}
+
+.read-history-reading-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 6px;
+  border-radius: 3px;
+  background-color: #b45309;
+  color: #fffbeb;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
 }
 
 .read-history-dnf-badge {

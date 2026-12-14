@@ -2,295 +2,302 @@
   {
     "bookId": "watership-down-adams-1973",
     "date": "",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": ""
   },
   {
     "bookId": "slaughterhouse-five-vonnegut-1971",
     "date": "2008-06-19",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "the-autobiography-of-malcolm-x-malcolm-x-1992",
     "date": "2008-08-13",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": ""
   },
   {
     "bookId": "the-prince-machiavelli-1992",
     "date": "2008-10-20",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "blood-meridian-mccarthy-1992",
     "date": "2009-01-12",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "the-old-man-and-the-sea-hemingway-1995",
     "date": "2009-01-13",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": ""
   },
   {
     "bookId": "animal-farm-1984-orwell-2003",
     "date": "2009-02-02",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": "Animal Farm"
   },
   {
     "bookId": "the-road-mccarthy-2007",
     "date": "2009-11-02",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "kitchen-confidential-adventures-in-the-culinary-underbelly-bourdain-2007",
     "date": "2010-02-02",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": ""
   },
   {
     "bookId": "hocus-pocus-vonnegut-1991",
     "date": "2010-04-22",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "man-s-search-for-meaning-frankl-2006",
     "date": "2012-02-21",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "gangster-carcaterra-2001",
     "date": "2013-07-31",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "alive-the-story-of-the-andes-survivors-read-1975",
     "date": "2013-12-31",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": ""
   },
   {
     "bookId": "rising-sun-crichton-1992",
     "date": "2014-12-16",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "prelude-to-foundation-asimov-1989",
     "date": "2015-04-01",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": null,
     "notes": ""
   },
   {
     "bookId": "get-jiro-bourdain-2012",
     "date": "2015-12-15",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": ""
   },
   {
     "bookId": "the-border-trilogy-1-all-the-pretty-horses-mccarthy-1999",
     "date": "2026-06-25",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": ""
   },
   {
     "bookId": "siddhartha-hesse-1981",
     "date": "2026-07-13",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "S",
     "notes": ""
   },
   {
     "bookId": "the-short-novels-of-john-steinbeck-steinbeck-1953",
     "date": "2026-08-27",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": "Tortilla Flat"
   },
   {
     "bookId": "the-plague-camus-2000",
     "date": "2026-09-20",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": "A fascinating insight into how an epidemic impacted a city in the 1940s and how the city and propel reacted. Beautifully written slow burn with a lot of parallels to how it felt during COVID."
   },
   {
     "bookId": "the-plague-the-fall-exile-and-the-kingdom-and-selected-essays-camus-2004",
     "date": "2026-09-20",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": "The Plague"
   },
   {
     "bookId": "watership-down-adams-2010",
     "date": "2026-09-27",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": ""
   },
   {
     "bookId": "the-lure-of-the-labrador-wild-wallace-1983",
     "date": "2026-10-01",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": ""
   },
   {
     "bookId": "crime-and-punishment-dostoevsky-2000",
     "date": "2026-10-16",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "S",
     "notes": "A page turner once you get past the first chapter which I could not comprehend on first reading. A beautiful character study and emotional rollercoaster about how a man is punished, not only externally by society but more so by his inner conflict and internal conflict."
   },
   {
     "bookId": "the-martian-chronicles-bradbury-1984",
     "date": "2026-10-21",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": "Took me a while to understand that eavh chapter was a separate independent but interrelated chronologically ordered story. didn't particularly like the prose and general writing style but the ending made it all worth it. Probably deserves a reread."
   },
   {
     "bookId": "never-let-me-go-ishiguro-2006",
     "date": "2026-10-24",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": "Very moving and emotional. Slow burn with big payoff at the end which makes everything else make sense. need to reread."
   },
   {
     "bookId": "the-complete-short-stories-of-ernest-hemingway-hemingway-1998",
     "date": "2026-10-26",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "S",
     "notes": "The Snows of Kilamanjaro (Need to reread this for sure), Hills Like White Elephants, The Short Happy Life of Francis Macomber, Big Two-Hearted River"
   },
   {
     "bookId": "the-old-man-and-the-sea-hemingway-1995",
     "date": "2026-10-27",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": ""
   },
   {
     "bookId": "the-outsider-camus-2000",
     "date": "2026-10-28",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": ""
   },
   {
     "bookId": "metamorphosis-and-other-stories-kafka-2005",
     "date": "2026-10-30",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "S",
     "notes": "Metamorphosis (Reads like a fantasy book but gripping and deep commentary on alienation and isolation in society), In the Penal Settlement"
   },
   {
     "bookId": "the-great-gatsby-fitzgerald-2000",
     "date": "2026-11-02",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": ""
   },
   {
     "bookId": "the-poisonwood-bible-kingsolver-1999",
     "date": "2026-11-10",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": "\"illusions mistaken for truth are the pavement under our feet. they are what we call civilization.\" p532"
   },
   {
     "bookId": "the-murderbot-diaries-vol-1-all-systems-red-artificial-condition-wells-2021",
     "date": "2026-11-12",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": "East fun read but quite though provoking and relevant in this time of rapid AI advancement"
   },
   {
     "bookId": "the-sailor-who-fell-from-grace-with-the-sea-mishima-1994",
     "date": "2026-11-14",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "S",
     "notes": ""
   },
   {
     "bookId": "barbarian-days-a-surfing-life-finnegan-2016",
     "date": "2026-11-18",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": ""
   },
   {
     "bookId": "the-portable-conrad-conrad-1976",
     "date": "2026-11-20",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": "Heart of Darkness — \"The horror, the horror!\" Very dark, moody and amazingly poetic prose. Need to reread."
   },
   {
     "bookId": "the-gospel-according-to-jesus-christ-saramago-1994",
     "date": "2026-11-26",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": "p141 \"...since mankind seeks an explanation for everything, whether it be true or false, tales and legends will be invented, containing facts to begin with, then moving gradually away from the facts, until they become pure fantasy.\" p157 \"... if one waits long enough, the truth becomes a lie and a lie becomes the truth.\""
   },
   {
     "bookId": "train-dreams-johnson-2012",
     "date": "2026-11-27",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "A",
     "notes": ""
   },
   {
     "bookId": "as-i-lay-dying-faulkner-1990",
     "date": "2026-11-29",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "S",
     "notes": "p71 \"In a strange room you must empty yourself for sleep. And before you are emptied for sleep, what are you. And when you are emptied for sleep, you are not. And when you are filled with sleep, you never were.\""
   },
   {
     "bookId": "the-odyssey-homer-2016",
     "date": "2026-12-04",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "B",
     "notes": "Read Oxford World Classics edition new translation by Verity (chosen over the Shewring translation). A bit difficult to read but awe inspiring to consider that such a tale was written in 800 BC"
   },
   {
     "bookId": "lolita-nabokov-2011",
     "date": "2026-12-08",
-    "dnf": false,
+    "status": "FINISHED",
     "ratingId": "S",
     "notes": ""
   },
   {
     "bookId": "kafka-on-the-shore-murakami-2006",
     "date": "2026-12-12",
-    "dnf": true,
+    "status": "DNF",
     "ratingId": "D",
     "notes": "DNF 2/3 through. Overrated genre fiction. Reads like YA with pointless explicit sex. didn't even want to finish it. Murukami never again."
+  },
+  {
+    "bookId": "goodbye-columbus-roth-2012",
+    "date": "",
+    "status": "READING",
+    "ratingId": null,
+    "notes": ""
   }
 ]

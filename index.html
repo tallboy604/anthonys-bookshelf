@@ -950,13 +950,13 @@
             <strong>Prepare your columns:</strong> Include headers such as <code>title</code>,
             <code>authorId</code> (matching <code>authors.json</code> and <code>countries.json</code>), <code>isbn</code>, <code>pages</code>,
             <code>publishedDate</code>, <code>originalPublishedDate</code>,
-            <code>translator</code>, <code>genres</code> (acronym IDs from <code>genres.json</code>), <code>dateRead</code> (array of
-            <code>{ date, dnf, rating, ratingLabel, notes }</code> entries), and <code>rating</code> (1–5). Covers and
+            <code>translator</code>, <code>genres</code> (acronym IDs from <code>genres.json</code>), and <code>awards</code>.
+            Reading history and ratings are maintained in <code>reading-log.json</code>. Covers and
             short descriptions are fetched automatically from Open Library by <code>isbn</code>.
           </li>
           <li>
             <strong>Export to JSON:</strong> Download your sheet as CSV or use a Sheets-to-JSON
-            add-on, then save the array into <code>books.json</code>.
+            add-on, then save the book array into <code>books.json</code> and reading records into <code>reading-log.json</code>.
           </li>
           <li>
             <strong>Publish on GitHub Pages:</strong> Push the files to your GitHub repository, open

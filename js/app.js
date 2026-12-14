@@ -22,8 +22,9 @@ const DEFAULT_FILTERS = {
 
 const SHEET_SCHEMA_SAMPLE = `[
   {
+    "id": "watership-down-adams-2010",
     "title": "Watership Down",
-    "authorId": "ADAMS_R",
+    "authorId": "adams-richard",
     "isbn": "",
     "coverId": 6450196,
     "workKey": "/works/OL2096536W",
@@ -41,18 +42,7 @@ const SHEET_SCHEMA_SAMPLE = `[
         "year": "1972",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-09-27",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   }
 ]`;
 
@@ -330,11 +320,18 @@ function createBookshelfApp() {
       this.loading = true;
       this.loadError = '';
       try {
-        const [booksResponse, authorsResponse, genresResponse, countriesResponse] = await Promise.all([
+        const [
+          booksResponse,
+          authorsResponse,
+          genresResponse,
+          countriesResponse,
+          readingLogResponse
+        ] = await Promise.all([
           fetch('./books.json', { cache: 'no-cache' }),
           fetch('./authors.json', { cache: 'no-cache' }).catch(() => null),
           fetch('./genres.json', { cache: 'no-cache' }).catch(() => null),
-          fetch('./countries.json', { cache: 'no-cache' }).catch(() => null)
+          fetch('./countries.json', { cache: 'no-cache' }).catch(() => null),
+          fetch('./reading-log.json', { cache: 'no-cache' }).catch(() => null)
         ]);
         if (!booksResponse.ok) {
           throw new Error(`HTTP ${booksResponse.status} while loading books.json`);
@@ -364,7 +361,22 @@ function createBookshelfApp() {
             countriesMap = parsedCountries;
           }
         }
-        const normalized = data.map((item, idx) => normalizeBook(item, idx, authorsMap, genresMap, countriesMap));
+        let readingLogMap = {};
+        if (readingLogResponse && readingLogResponse.ok) {
+          const parsedLog = await readingLogResponse.json();
+          if (Array.isArray(parsedLog)) {
+            for (const entry of parsedLog) {
+              if (!entry || typeof entry !== 'object' || !entry.bookId) continue;
+              if (!readingLogMap[entry.bookId]) readingLogMap[entry.bookId] = [];
+              readingLogMap[entry.bookId].push(entry);
+            }
+          } else if (parsedLog && typeof parsedLog === 'object') {
+            readingLogMap = parsedLog;
+          }
+        }
+        const normalized = data.map((item, idx) =>
+          normalizeBook(item, idx, authorsMap, genresMap, countriesMap, readingLogMap)
+        );
         const sorted = sortBooksByAuthorAndTitle(normalized);
         this.books = sorted;
         this.enqueueAllCovers(sorted);

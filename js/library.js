@@ -617,8 +617,16 @@ function resolveBookGenres(rawGenres, rawGenre, genresMap = {}) {
  * @param {Record<string, any>} [authorsMap={}]
  * @param {Record<string, any>} [genresMap={}]
  * @param {Record<string, any>} [countriesMap={}]
+ * @param {Record<string, any>} [readingLogMap={}]
  */
-export function normalizeBook(raw, index, authorsMap = {}, genresMap = {}, countriesMap = {}) {
+export function normalizeBook(
+  raw,
+  index,
+  authorsMap = {},
+  genresMap = {},
+  countriesMap = {},
+  readingLogMap = {}
+) {
   const title = String(raw.title || 'Untitled Volume').trim();
   const authorInfo = resolveAuthorInfo(raw, authorsMap, countriesMap);
   const { author, authorLastName, authorId } = authorInfo;
@@ -664,8 +672,13 @@ export function normalizeBook(raw, index, authorsMap = {}, genresMap = {}, count
     cleanIsbn || `${title} ${author}`
   )}`;
 
+  const bookReadEntries =
+    readingLogMap && (readingLogMap[id] || (raw.id && readingLogMap[raw.id]))
+      ? readingLogMap[id] || readingLogMap[raw.id]
+      : raw.dateRead;
+
   const dateReadEntries = normalizeReadEntries(
-    raw.dateRead,
+    bookReadEntries,
     raw.read,
     raw.dnf,
     raw.notes,

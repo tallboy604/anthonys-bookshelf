@@ -1,882 +1,882 @@
 {
-  "ADAMS_R": {
+  "adams-richard": {
     "firstName": "Richard",
     "middleName": "",
     "lastName": "Adams",
     "countryCode": "GB"
   },
-  "ANONYMOUS": {
+  "anonymous": {
     "firstName": "",
     "middleName": "",
     "lastName": "Anonymous",
     "countryCode": ""
   },
-  "ASIMOV_I": {
+  "asimov-isaac": {
     "firstName": "Isaac",
     "middleName": "",
     "lastName": "Asimov",
     "countryCode": "RU"
   },
-  "ATWOOD_M": {
+  "atwood-margaret": {
     "firstName": "Margaret",
     "middleName": "",
     "lastName": "Atwood",
     "countryCode": "CA"
   },
-  "AURELIUS_M": {
+  "aurelius-marcus": {
     "firstName": "Marcus",
     "middleName": "",
     "lastName": "Aurelius",
     "countryCode": "IT"
   },
-  "AUSTEN_J": {
+  "austen-jane": {
     "firstName": "Jane",
     "middleName": "",
     "lastName": "Austen",
     "countryCode": "GB"
   },
-  "BEAH_I": {
+  "beah-ishmael": {
     "firstName": "Ishmael",
     "middleName": "",
     "lastName": "Beah",
     "countryCode": "SL"
   },
-  "BOLANO_R": {
+  "bolano-roberto": {
     "firstName": "Roberto",
     "middleName": "",
     "lastName": "Bolaño",
     "countryCode": "CL"
   },
-  "BORGES_J": {
+  "borges-jorge": {
     "firstName": "Jorge",
     "middleName": "Luis",
     "lastName": "Borges",
     "countryCode": "AR"
   },
-  "BOUCHER_A": {
+  "boucher-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Boucher",
     "countryCode": "US"
   },
-  "BOURDAIN_A": {
+  "bourdain-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
     "countryCode": "US"
   },
-  "BOURDAIN_A_ROSE_J_ET_AL": {
+  "bourdain-anthony-rose-joel-et-al": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
     "displayName": "Anthony Bourdain, Joel Rose, et al.",
     "countryCode": "US"
   },
-  "BOURDAIN_A_ROSE_J_FOSS_L": {
+  "bourdain-anthony-rose-joel-foss-langdon": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
     "displayName": "Anthony Bourdain, Joel Rose & Langdon Foss",
     "countryCode": "US"
   },
-  "BOURDAIN_A_ROSE_J_GARZA_A_VILLARRUBIA_J": {
+  "bourdain-anthony-rose-joel-garza-ale-villarrubia-jose": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
     "displayName": "Anthony Bourdain, Joel Rose, Alé Garza & José Villarrubia",
     "countryCode": "US"
   },
-  "BRADBURY_R": {
+  "bradbury-ray": {
     "firstName": "Ray",
     "middleName": "",
     "lastName": "Bradbury",
     "countryCode": "US"
   },
-  "BRONTE_C": {
+  "bronte-charlotte": {
     "firstName": "Charlotte",
     "middleName": "",
     "lastName": "Brontë",
     "countryCode": "GB"
   },
-  "BRONTE_E": {
+  "bronte-emily": {
     "firstName": "Emily",
     "middleName": "",
     "lastName": "Brontë",
     "countryCode": "GB"
   },
-  "BUCK_P": {
+  "buck-pearl": {
     "firstName": "Pearl",
     "middleName": "S.",
     "lastName": "Buck",
     "countryCode": "US"
   },
-  "BULGAKOV_M": {
+  "bulgakov-mikhail": {
     "firstName": "Mikhail",
     "middleName": "",
     "lastName": "Bulgakov",
     "countryCode": "UA"
   },
-  "BUTLER_O": {
+  "butler-octavia": {
     "firstName": "Octavia",
     "middleName": "E.",
     "lastName": "Butler",
     "countryCode": "US"
   },
-  "BYRD_R": {
+  "byrd-richard": {
     "firstName": "Richard",
     "middleName": "E.",
     "lastName": "Byrd",
     "countryCode": "US"
   },
-  "CALVINO_I": {
+  "calvino-italo": {
     "firstName": "Italo",
     "middleName": "",
     "lastName": "Calvino",
     "countryCode": "CU"
   },
-  "CAMUS_A": {
+  "camus-albert": {
     "firstName": "Albert",
     "middleName": "",
     "lastName": "Camus",
     "countryCode": "DZ"
   },
-  "CAPOTE_T": {
+  "capote-truman": {
     "firstName": "Truman",
     "middleName": "",
     "lastName": "Capote",
     "countryCode": "US"
   },
-  "CARCATERRA_L": {
+  "carcaterra-lorenzo": {
     "firstName": "Lorenzo",
     "middleName": "",
     "lastName": "Carcaterra",
     "countryCode": "US"
   },
-  "CHENG_N": {
+  "cheng-nien": {
     "firstName": "Nien",
     "middleName": "",
     "lastName": "Cheng",
     "countryCode": "CN"
   },
-  "CHRISTIE_A": {
+  "christie-agatha": {
     "firstName": "Agatha",
     "middleName": "",
     "lastName": "Christie",
     "countryCode": "GB"
   },
-  "CLARKE_A": {
+  "clarke-arthur": {
     "firstName": "Arthur",
     "middleName": "C.",
     "lastName": "Clarke",
     "countryCode": "GB"
   },
-  "CLAVELL_J": {
+  "clavell-james": {
     "firstName": "James",
     "middleName": "",
     "lastName": "Clavell",
     "countryCode": "AU"
   },
-  "CONRAD_J": {
+  "conrad-joseph": {
     "firstName": "Joseph",
     "middleName": "",
     "lastName": "Conrad",
     "countryCode": "UA"
   },
-  "COUPLAND_D": {
+  "coupland-douglas": {
     "firstName": "Douglas",
     "middleName": "",
     "lastName": "Coupland",
     "countryCode": "DE"
   },
-  "CRICHTON_M": {
+  "crichton-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Crichton",
     "countryCode": "US"
   },
-  "CUNNINGHAM_M": {
+  "cunningham-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Cunningham",
     "countryCode": "US"
   },
-  "DELILLO_D": {
+  "delillo-don": {
     "firstName": "Don",
     "middleName": "",
     "lastName": "DeLillo",
     "countryCode": "US"
   },
-  "DEWITT_P": {
+  "dewitt-patrick": {
     "firstName": "Patrick",
     "middleName": "",
     "lastName": "deWitt",
     "countryCode": "CA"
   },
-  "DICK_P": {
+  "dick-philip": {
     "firstName": "Philip",
     "middleName": "K.",
     "lastName": "Dick",
     "countryCode": "US"
   },
-  "DICKENS_C": {
+  "dickens-charles": {
     "firstName": "Charles",
     "middleName": "",
     "lastName": "Dickens",
     "countryCode": "GB"
   },
-  "DOERR_A": {
+  "doerr-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Doerr",
     "countryCode": "US"
   },
-  "DOSTOEVSKY_F": {
+  "dostoevsky-fyodor": {
     "firstName": "Fyodor",
     "middleName": "",
     "lastName": "Dostoevsky",
     "countryCode": "RU"
   },
-  "DOYLE_A": {
+  "doyle-arthur": {
     "firstName": "Arthur",
     "middleName": "Conan",
     "lastName": "Doyle",
     "countryCode": "GB"
   },
-  "DROBNIES_A": {
+  "drobnies-adrienne": {
     "firstName": "Adrienne",
     "middleName": "",
     "lastName": "Drobnies",
     "countryCode": "US"
   },
-  "ELIOT_G": {
+  "eliot-george": {
     "firstName": "George",
     "middleName": "",
     "lastName": "Eliot",
     "countryCode": "GB"
   },
-  "ENDO_S": {
+  "endo-shusaku": {
     "firstName": "Shūsaku",
     "middleName": "",
     "lastName": "Endō",
     "countryCode": "JP"
   },
-  "FAULKNER_W": {
+  "faulkner-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Faulkner",
     "countryCode": "US"
   },
-  "FINNEGAN_W": {
+  "finnegan-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Finnegan",
     "countryCode": "US"
   },
-  "FITZGERALD_F": {
+  "fitzgerald-f": {
     "firstName": "F.",
     "middleName": "Scott",
     "lastName": "Fitzgerald",
     "countryCode": "US"
   },
-  "FLEMING_I": {
+  "fleming-ian": {
     "firstName": "Ian",
     "middleName": "",
     "lastName": "Fleming",
     "countryCode": "GB"
   },
-  "FOLLETT_K": {
+  "follett-ken": {
     "firstName": "Ken",
     "middleName": "",
     "lastName": "Follett",
     "countryCode": "GB"
   },
-  "FOWLES_J": {
+  "fowles-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Fowles",
     "countryCode": "GB"
   },
-  "FRANKL_V": {
+  "frankl-viktor": {
     "firstName": "Viktor",
     "middleName": "E.",
     "lastName": "Frankl",
     "countryCode": "AT"
   },
-  "FREEMAN_J": {
+  "freeman-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Freeman",
     "displayName": "John Freeman (ed.)",
     "countryCode": "US"
   },
-  "GARCIA_MARQUEZ_G": {
+  "garcia-marquez-gabriel": {
     "firstName": "Gabriel",
     "middleName": "",
     "lastName": "García Márquez",
     "countryCode": "CO"
   },
-  "GARLAND_A": {
+  "garland-alex": {
     "firstName": "Alex",
     "middleName": "",
     "lastName": "Garland",
     "countryCode": "GB"
   },
-  "GOLDING_W": {
+  "golding-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Golding",
     "countryCode": "GB"
   },
-  "GURNAH_A": {
+  "gurnah-abdulrazak": {
     "firstName": "Abdulrazak",
     "middleName": "",
     "lastName": "Gurnah",
     "countryCode": "TZ"
   },
-  "HADFIELD_C": {
+  "hadfield-chris": {
     "firstName": "Chris",
     "middleName": "",
     "lastName": "Hadfield",
     "countryCode": "CA"
   },
-  "HASTINGS_M": {
+  "hastings-max": {
     "firstName": "Max",
     "middleName": "",
     "lastName": "Hastings",
     "countryCode": "GB"
   },
-  "HAWKING_S": {
+  "hawking-stephen": {
     "firstName": "Stephen",
     "middleName": "",
     "lastName": "Hawking",
     "countryCode": "GB"
   },
-  "HEINLEIN_R": {
+  "heinlein-robert": {
     "firstName": "Robert",
     "middleName": "A.",
     "lastName": "Heinlein",
     "countryCode": "US"
   },
-  "HEMINGWAY_E": {
+  "hemingway-ernest": {
     "firstName": "Ernest",
     "middleName": "",
     "lastName": "Hemingway",
     "countryCode": "US"
   },
-  "HERBERT_F": {
+  "herbert-frank": {
     "firstName": "Frank",
     "middleName": "",
     "lastName": "Herbert",
     "countryCode": "US"
   },
-  "HERODOTUS": {
+  "herodotus": {
     "firstName": "",
     "middleName": "",
     "lastName": "Herodotus",
     "countryCode": "TR"
   },
-  "HESSE_H": {
+  "hesse-hermann": {
     "firstName": "Hermann",
     "middleName": "",
     "lastName": "Hesse",
     "countryCode": "DE"
   },
-  "HOMER": {
+  "homer": {
     "firstName": "",
     "middleName": "",
     "lastName": "Homer",
     "countryCode": "GR"
   },
-  "HOSSEINI_K": {
+  "hosseini-khaled": {
     "firstName": "Khaled",
     "middleName": "",
     "lastName": "Hosseini",
     "countryCode": "AF"
   },
-  "HUMPHREYS_C": {
+  "humphreys-c": {
     "firstName": "C.",
     "middleName": "C.",
     "lastName": "Humphreys",
     "countryCode": "CA"
   },
-  "HUSON_B": {
+  "huson-brett": {
     "firstName": "Brett",
     "middleName": "D.",
     "lastName": "Huson",
     "displayName": "Hetxw'ms Gyetxw (Brett D. Huson)",
     "countryCode": "CA"
   },
-  "HUXLEY_A": {
+  "huxley-aldous": {
     "firstName": "Aldous",
     "middleName": "",
     "lastName": "Huxley",
     "countryCode": "GB"
   },
-  "ISHIGURO_K": {
+  "ishiguro-kazuo": {
     "firstName": "Kazuo",
     "middleName": "",
     "lastName": "Ishiguro",
     "countryCode": "JP"
   },
-  "JOHNSON_D": {
+  "johnson-denis": {
     "firstName": "Denis",
     "middleName": "",
     "lastName": "Johnson",
     "countryCode": "US"
   },
-  "JOYCE_J": {
+  "joyce-james": {
     "firstName": "James",
     "middleName": "",
     "lastName": "Joyce",
     "countryCode": "IE"
   },
-  "KAFKA_F": {
+  "kafka-franz": {
     "firstName": "Franz",
     "middleName": "",
     "lastName": "Kafka",
     "countryCode": "CZ"
   },
-  "KAWABATA_Y": {
+  "kawabata-yasunari": {
     "firstName": "Yasunari",
     "middleName": "",
     "lastName": "Kawabata",
     "countryCode": "JP"
   },
-  "KEYES_D": {
+  "keyes-daniel": {
     "firstName": "Daniel",
     "middleName": "",
     "lastName": "Keyes",
     "countryCode": "US"
   },
-  "KING_S": {
+  "king-stephen": {
     "firstName": "Stephen",
     "middleName": "",
     "lastName": "King",
     "countryCode": "US"
   },
-  "KINGSOLVER_B": {
+  "kingsolver-barbara": {
     "firstName": "Barbara",
     "middleName": "",
     "lastName": "Kingsolver",
     "countryCode": "US"
   },
-  "KOGAWA_J": {
+  "kogawa-joy": {
     "firstName": "Joy",
     "middleName": "",
     "lastName": "Kogawa",
     "countryCode": "CA"
   },
-  "KUNDERA_M": {
+  "kundera-milan": {
     "firstName": "Milan",
     "middleName": "",
     "lastName": "Kundera",
     "countryCode": "CZ"
   },
-  "LANLING_XIAOXIAO_SHENG": {
+  "lanling-xiaoxiao-sheng": {
     "firstName": "",
     "middleName": "",
     "lastName": "Lanling Xiaoxiao Sheng",
     "countryCode": "CN"
   },
-  "LARSSON_S": {
+  "larsson-stieg": {
     "firstName": "Stieg",
     "middleName": "",
     "lastName": "Larsson",
     "countryCode": "SE"
   },
-  "LE_CARRE_J": {
+  "le-carre-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "le Carré",
     "countryCode": "GB"
   },
-  "LE_GUIN_U": {
+  "le-guin-ursula": {
     "firstName": "Ursula",
     "middleName": "K.",
     "lastName": "Le Guin",
     "countryCode": "US"
   },
-  "LEE_H": {
+  "lee-harper": {
     "firstName": "Harper",
     "middleName": "",
     "lastName": "Lee",
     "countryCode": "US"
   },
-  "LEM_S": {
+  "lem-stanis-aw": {
     "firstName": "Stanisław",
     "middleName": "",
     "lastName": "Lem",
     "countryCode": "UA"
   },
-  "LIANG_D": {
+  "liang-diane": {
     "firstName": "Diane",
     "middleName": "Wei",
     "lastName": "Liang",
     "countryCode": "CN"
   },
-  "LONDON_J": {
+  "london-jack": {
     "firstName": "Jack",
     "middleName": "",
     "lastName": "London",
     "countryCode": "US"
   },
-  "MACHIAVELLI_N": {
+  "machiavelli-niccolo": {
     "firstName": "Niccolò",
     "middleName": "",
     "lastName": "Machiavelli",
     "countryCode": "IT"
   },
-  "MALCOLM_X_HALEY_A": {
+  "malcolm-x-haley-alex": {
     "firstName": "",
     "middleName": "",
     "lastName": "Malcolm X",
     "displayName": "Malcolm X & Alex Haley",
     "countryCode": "US"
   },
-  "MANN_P": {
+  "mann-peter": {
     "firstName": "Peter",
     "middleName": "",
     "lastName": "Mann",
     "countryCode": "US"
   },
-  "MARCH_J": {
+  "march-jenny": {
     "firstName": "Jenny",
     "middleName": "",
     "lastName": "March",
     "countryCode": "GB"
   },
-  "MARTIN_G": {
+  "martin-george": {
     "firstName": "George",
     "middleName": "R. R.",
     "lastName": "Martin",
     "countryCode": "US"
   },
-  "MCCARTHY_C": {
+  "mccarthy-cormac": {
     "firstName": "Cormac",
     "middleName": "",
     "lastName": "McCarthy",
     "countryCode": "US"
   },
-  "MCEWAN_I": {
+  "mcewan-ian": {
     "firstName": "Ian",
     "middleName": "",
     "lastName": "McEwan",
     "countryCode": "GB"
   },
-  "MCMURTRY_L": {
+  "mcmurtry-larry": {
     "firstName": "Larry",
     "middleName": "",
     "lastName": "McMurtry",
     "countryCode": "US"
   },
-  "MELVILLE_H": {
+  "melville-herman": {
     "firstName": "Herman",
     "middleName": "",
     "lastName": "Melville",
     "countryCode": "US"
   },
-  "MILLER_M": {
+  "miller-madeline": {
     "firstName": "Madeline",
     "middleName": "",
     "lastName": "Miller",
     "countryCode": "US"
   },
-  "MILLER_W": {
+  "miller-walter": {
     "firstName": "Walter",
     "middleName": "M.",
     "lastName": "Miller",
     "displayName": "Walter M. Miller, Jr.",
     "countryCode": "US"
   },
-  "MISHIMA_Y": {
+  "mishima-yukio": {
     "firstName": "Yukio",
     "middleName": "",
     "lastName": "Mishima",
     "countryCode": "JP"
   },
-  "MOMADAY_N": {
+  "momaday-n": {
     "firstName": "N.",
     "middleName": "Scott",
     "lastName": "Momaday",
     "countryCode": "US"
   },
-  "MORRISON_T": {
+  "morrison-toni": {
     "firstName": "Toni",
     "middleName": "",
     "lastName": "Morrison",
     "countryCode": "US"
   },
-  "MOWAT_F": {
+  "mowat-farley": {
     "firstName": "Farley",
     "middleName": "",
     "lastName": "Mowat",
     "countryCode": "CA"
   },
-  "MURAKAMI_H": {
+  "murakami-haruki": {
     "firstName": "Haruki",
     "middleName": "",
     "lastName": "Murakami",
     "countryCode": "JP"
   },
-  "MURRAY_P": {
+  "murray-paul": {
     "firstName": "Paul",
     "middleName": "",
     "lastName": "Murray",
     "countryCode": "IE"
   },
-  "NABOKOV_V": {
+  "nabokov-vladimir": {
     "firstName": "Vladimir",
     "middleName": "",
     "lastName": "Nabokov",
     "countryCode": "RU"
   },
-  "ORWELL_G": {
+  "orwell-george": {
     "firstName": "George",
     "middleName": "",
     "lastName": "Orwell",
     "countryCode": "IN"
   },
-  "PATCHETT_A": {
+  "patchett-ann": {
     "firstName": "Ann",
     "middleName": "",
     "lastName": "Patchett",
     "countryCode": "US"
   },
-  "POE_E": {
+  "poe-edgar": {
     "firstName": "Edgar",
     "middleName": "Allan",
     "lastName": "Poe",
     "countryCode": "US"
   },
-  "PROULX_A": {
+  "proulx-annie": {
     "firstName": "Annie",
     "middleName": "",
     "lastName": "Proulx",
     "countryCode": "US"
   },
-  "PUSHKIN_A": {
+  "pushkin-alexander": {
     "firstName": "Alexander",
     "middleName": "",
     "lastName": "Pushkin",
     "countryCode": "RU"
   },
-  "PYNCHON_T": {
+  "pynchon-thomas": {
     "firstName": "Thomas",
     "middleName": "",
     "lastName": "Pynchon",
     "countryCode": "US"
   },
-  "RAND_A": {
+  "rand-ayn": {
     "firstName": "Ayn",
     "middleName": "",
     "lastName": "Rand",
     "countryCode": "RU"
   },
-  "READ_P": {
+  "read-piers": {
     "firstName": "Piers",
     "middleName": "Paul",
     "lastName": "Read",
     "countryCode": "GB"
   },
-  "ROBINSON_M": {
+  "robinson-marilynne": {
     "firstName": "Marilynne",
     "middleName": "",
     "lastName": "Robinson",
     "countryCode": "US"
   },
-  "ROTH_P": {
+  "roth-philip": {
     "firstName": "Philip",
     "middleName": "",
     "lastName": "Roth",
     "countryCode": "US"
   },
-  "SAGAN_C": {
+  "sagan-carl": {
     "firstName": "Carl",
     "middleName": "",
     "lastName": "Sagan",
     "countryCode": "US"
   },
-  "SALINGER_J": {
+  "salinger-j": {
     "firstName": "J.",
     "middleName": "D.",
     "lastName": "Salinger",
     "countryCode": "US"
   },
-  "SARAMAGO_J": {
+  "saramago-jose": {
     "firstName": "José",
     "middleName": "",
     "lastName": "Saramago",
     "countryCode": "PT"
   },
-  "SHAKUR_T": {
+  "shakur-tupac": {
     "firstName": "Tupac",
     "middleName": "",
     "lastName": "Shakur",
     "countryCode": "US"
   },
-  "SHELLEY_M": {
+  "shelley-mary": {
     "firstName": "Mary",
     "middleName": "",
     "lastName": "Shelley",
     "countryCode": "GB"
   },
-  "SHIRER_W": {
+  "shirer-william": {
     "firstName": "William",
     "middleName": "L.",
     "lastName": "Shirer",
     "countryCode": "US"
   },
-  "SOLZHENITSYN_A": {
+  "solzhenitsyn-aleksandr": {
     "firstName": "Aleksandr",
     "middleName": "",
     "lastName": "Solzhenitsyn",
     "countryCode": "RU"
   },
-  "STARKELL_D": {
+  "starkell-don": {
     "firstName": "Don",
     "middleName": "",
     "lastName": "Starkell",
     "countryCode": "CA"
   },
-  "STEINBECK_J": {
+  "steinbeck-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Steinbeck",
     "countryCode": "US"
   },
-  "STOKER_B": {
+  "stoker-bram": {
     "firstName": "Bram",
     "middleName": "",
     "lastName": "Stoker",
     "countryCode": "IE"
   },
-  "SUN_TZU": {
+  "sun-tzu": {
     "firstName": "",
     "middleName": "",
     "lastName": "Sun Tzu",
     "countryCode": "CN"
   },
-  "TEVIS_W": {
+  "tevis-walter": {
     "firstName": "Walter",
     "middleName": "",
     "lastName": "Tevis",
     "countryCode": "US"
   },
-  "TOKARCZUK_O": {
+  "tokarczuk-olga": {
     "firstName": "Olga",
     "middleName": "",
     "lastName": "Tokarczuk",
     "countryCode": "PL"
   },
-  "TOLKIEN_J": {
+  "tolkien-j": {
     "firstName": "J.",
     "middleName": "R. R.",
     "lastName": "Tolkien",
     "countryCode": "ZA"
   },
-  "TOLSTOY_L": {
+  "tolstoy-leo": {
     "firstName": "Leo",
     "middleName": "",
     "lastName": "Tolstoy",
     "countryCode": "RU"
   },
-  "VONNEGUT_K": {
+  "vonnegut-kurt": {
     "firstName": "Kurt",
     "middleName": "",
     "lastName": "Vonnegut",
     "countryCode": "US"
   },
-  "WALLACE_DF": {
+  "wallace-david": {
     "firstName": "David",
     "middleName": "Foster",
     "lastName": "Wallace",
     "countryCode": "US"
   },
-  "WALLACE_DI": {
+  "wallace-dillon": {
     "firstName": "Dillon",
     "middleName": "",
     "lastName": "Wallace",
     "countryCode": "US"
   },
-  "WAUGH_E": {
+  "waugh-evelyn": {
     "firstName": "Evelyn",
     "middleName": "",
     "lastName": "Waugh",
     "countryCode": "GB"
   },
-  "WELLS_M": {
+  "wells-martha": {
     "firstName": "Martha",
     "middleName": "",
     "lastName": "Wells",
     "countryCode": "US"
   },
-  "WHITE_T": {
+  "white-timothy": {
     "firstName": "Timothy",
     "middleName": "",
     "lastName": "White",
     "countryCode": "US"
   },
-  "WILDE_O": {
+  "wilde-oscar": {
     "firstName": "Oscar",
     "middleName": "",
     "lastName": "Wilde",
     "countryCode": "IE"
   },
-  "WILLIAMS_J": {
+  "williams-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Williams",
     "countryCode": "US"
   },
-  "WILLIAMS_T": {
+  "williams-tad": {
     "firstName": "Tad",
     "middleName": "",
     "lastName": "Williams",
     "countryCode": "US"
   },
-  "WOLFE_G": {
+  "wolfe-gene": {
     "firstName": "Gene",
     "middleName": "",
     "lastName": "Wolfe",
     "countryCode": "US"
   },
-  "WOOLF_V": {
+  "woolf-virginia": {
     "firstName": "Virginia",
     "middleName": "",
     "lastName": "Woolf",
     "countryCode": "GB"
   },
-  "WRIGHT_R": {
+  "wright-richard": {
     "firstName": "Richard",
     "middleName": "",
     "lastName": "Wright",
     "countryCode": "US"
   },
-  "WYNDHAM_J": {
+  "wyndham-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Wyndham",
     "countryCode": "GB"
   },
-  "YAGISAWA_S": {
+  "yagisawa-satoshi": {
     "firstName": "Satoshi",
     "middleName": "",
     "lastName": "Yagisawa",
     "countryCode": "JP"
   },
-  "YAHGULANAAS_M": {
+  "yahgulanaas-michael": {
     "firstName": "Michael",
     "middleName": "Nicoll",
     "lastName": "Yahgulanaas",
     "countryCode": "CA"
   },
-  "YOSHIMURA_A": {
+  "yoshimura-akira": {
     "firstName": "Akira",
     "middleName": "",
     "lastName": "Yoshimura",
     "countryCode": "JP"
   },
-  "YOUNG_R_MCFADDEN_T": {
+  "young-rusty-mcfadden-thomas": {
     "firstName": "Rusty",
     "middleName": "",
     "lastName": "Young",

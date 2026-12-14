@@ -2,7 +2,7 @@
   {
     "id": "watership-down-adams-1973",
     "title": "Watership Down",
-    "authorId": "ADAMS_R",
+    "authorId": "adams-richard",
     "isbn": "",
     "coverId": 6450196,
     "workKey": "/works/OL2096536W",
@@ -29,23 +29,12 @@
         "year": "1972",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "watership-down-adams-2010",
     "title": "Watership Down",
-    "authorId": "ADAMS_R",
+    "authorId": "adams-richard",
     "isbn": "",
     "coverId": 6450196,
     "workKey": "/works/OL2096536W",
@@ -72,23 +61,12 @@
         "year": "1972",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-09-27",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "the-epic-of-gilgamesh-anonymous-1960",
     "title": "The Epic of Gilgamesh",
-    "authorId": "ANONYMOUS",
+    "authorId": "anonymous",
     "isbn": "",
     "coverId": 7383773,
     "workKey": "/works/OL17296922W",
@@ -102,15 +80,12 @@
       "CLS"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "foundation-asimov-1986",
     "title": "Foundation",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 14612610,
     "workKey": "/works/OL46125W",
@@ -130,15 +105,12 @@
         "year": "1966",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "foundation-and-empire-asimov-1983",
     "title": "Foundation and Empire",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 9300695,
     "workKey": "/works/OL46224W",
@@ -158,15 +130,12 @@
         "year": "1966",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "foundation-s-edge-asimov-1983",
     "title": "Foundation's Edge",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 6700720,
     "workKey": "/works/OL46302W",
@@ -192,15 +161,12 @@
         "year": "1983",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "prelude-to-foundation-asimov-1989",
     "title": "Prelude to Foundation",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 12816973,
     "workKey": "/works/OL46172W",
@@ -220,23 +186,12 @@
         "year": "1989",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2015-04-01",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "robots-and-empire-asimov-1985",
     "title": "Robots and Empire",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 9302088,
     "workKey": "/works/OL46178W",
@@ -256,15 +211,12 @@
         "year": "1986",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "second-foundation-asimov-1986",
     "title": "Second Foundation",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 9261324,
     "workKey": "/works/OL46309W",
@@ -284,15 +236,12 @@
         "year": "1966",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-gods-themselves-asimov-1984",
     "title": "The Gods Themselves",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 15138118,
     "workKey": "/works/OL46395W",
@@ -324,15 +273,12 @@
         "year": "1973",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-robots-of-dawn-asimov-1984",
     "title": "The Robots of Dawn",
-    "authorId": "ASIMOV_I",
+    "authorId": "asimov-isaac",
     "isbn": "",
     "coverId": 14372309,
     "workKey": "/works/OL46377W",
@@ -358,15 +304,12 @@
         "year": "1984",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-blind-assassin-atwood-2000",
     "title": "The Blind Assassin",
-    "authorId": "ATWOOD_M",
+    "authorId": "atwood-margaret",
     "isbn": "",
     "coverId": 11041760,
     "workKey": "/works/OL675698W",
@@ -393,15 +336,12 @@
         "year": "2000",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "meditations-aurelius-2004",
     "title": "Meditations",
-    "authorId": "AURELIUS_M",
+    "authorId": "aurelius-marcus",
     "isbn": "",
     "coverId": 211529,
     "workKey": "/works/OL1317211W",
@@ -414,15 +354,12 @@
       "PHL"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "emma-austen-2003",
     "title": "Emma",
-    "authorId": "AUSTEN_J",
+    "authorId": "austen-jane",
     "isbn": "9780141439587",
     "coverId": 9278312,
     "workKey": "/works/OL66513W",
@@ -435,15 +372,12 @@
       "CLS"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "a-long-way-gone-memoirs-of-a-boy-soldier-beah-2007",
     "title": "A Long Way Gone: Memoirs of a Boy Soldier",
-    "authorId": "BEAH_I",
+    "authorId": "beah-ishmael",
     "isbn": "",
     "coverId": 11592698,
     "workKey": "/works/OL8034119W",
@@ -457,15 +391,12 @@
       "BIO"
     ],
     "publisher": "Douglas & McIntyre",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "2666-bola-o-2009",
     "title": "2666",
-    "authorId": "BOLANO_R",
+    "authorId": "bolano-roberto",
     "isbn": "",
     "coverId": 1047310,
     "workKey": "/works/OL712025W",
@@ -491,15 +422,12 @@
         "year": "2008",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-return-bola-o-2010",
     "title": "The Return",
-    "authorId": "BOLANO_R",
+    "authorId": "bolano-roberto",
     "isbn": "",
     "coverId": 8241988,
     "workKey": "/works/OL15316413W",
@@ -513,15 +441,12 @@
       "LIT"
     ],
     "publisher": "Picador",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-savage-detectives-bola-o-2008",
     "title": "The Savage Detectives",
-    "authorId": "BOLANO_R",
+    "authorId": "bolano-roberto",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -547,15 +472,12 @@
         "year": "1998",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "ficciones-borges-1993",
     "title": "Ficciones",
-    "authorId": "BORGES_J",
+    "authorId": "borges-jorge",
     "isbn": "",
     "coverId": 10832290,
     "workKey": "/works/OL110971W",
@@ -576,15 +498,12 @@
         "year": "1961",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-case-of-the-baker-street-irregulars-boucher-1986",
     "title": "The Case of the Baker Street Irregulars",
-    "authorId": "BOUCHER_A",
+    "authorId": "boucher-anthony",
     "isbn": "",
     "coverId": 6805320,
     "workKey": "/works/OL15841966W",
@@ -598,15 +517,12 @@
       "DET"
     ],
     "publisher": "Macmillan / Vintage",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "a-cook-s-tour-in-search-of-the-perfect-meal-bourdain-2002",
     "title": "A Cook's Tour: In Search of the Perfect Meal",
-    "authorId": "BOURDAIN_A",
+    "authorId": "bourdain-anthony",
     "isbn": "",
     "coverId": 6805529,
     "workKey": "/works/OL3347993W",
@@ -620,15 +536,12 @@
       "FOD"
     ],
     "publisher": "Ecco",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "kitchen-confidential-adventures-in-the-culinary-underbelly-bourdain-2007",
     "title": "Kitchen Confidential: Adventures in the Culinary Underbelly",
-    "authorId": "BOURDAIN_A",
+    "authorId": "bourdain-anthony",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL39182979W",
@@ -642,23 +555,12 @@
       "FOD"
     ],
     "publisher": "Ecco",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2010-02-02",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": ""
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    "awards": []
   },
   {
     "id": "medium-raw-a-bloody-valentine-to-the-world-of-food-and-the-people-who-cook-bourdain-2010",
     "title": "Medium Raw: A Bloody Valentine to the World of Food and the People Who Cook",
-    "authorId": "BOURDAIN_A",
+    "authorId": "bourdain-anthony",
     "isbn": "",
     "coverId": 7644738,
     "workKey": "/works/OL17471274W",
@@ -672,15 +574,12 @@
       "FOD"
     ],
     "publisher": "Ecco",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "get-jiro-bourdain-2012",
     "title": "Get Jiro!",
-    "authorId": "BOURDAIN_A_ROSE_J_FOSS_L",
+    "authorId": "bourdain-anthony-rose-joel-foss-langdon",
     "isbn": "",
     "coverId": 12847381,
     "workKey": "/works/OL16416602W",
@@ -694,23 +593,12 @@
       "ACT"
     ],
     "publisher": "Vertigo / DC Comics",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2015-12-15",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": ""
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    "awards": []
   },
   {
     "id": "anthony-bourdain-s-hungry-ghosts-bourdain-2018",
     "title": "Anthony Bourdain's Hungry Ghosts",
-    "authorId": "BOURDAIN_A_ROSE_J_ET_AL",
+    "authorId": "bourdain-anthony-rose-joel-et-al",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL19761184W",
@@ -725,15 +613,12 @@
       "ANT"
     ],
     "publisher": "Berger Books / Dark Horse",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "get-jiro-blood-and-sushi-bourdain-2015",
     "title": "Get Jiro! Blood and Sushi",
-    "authorId": "BOURDAIN_A_ROSE_J_GARZA_A_VILLARRUBIA_J",
+    "authorId": "bourdain-anthony-rose-joel-garza-ale-villarrubia-jose",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -747,15 +632,12 @@
       "ACT"
     ],
     "publisher": "Vertigo / DC Comics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-martian-chronicles-bradbury-1984",
     "title": "The Martian Chronicles",
-    "authorId": "BRADBURY_R",
+    "authorId": "bradbury-ray",
     "isbn": "",
     "coverId": 9346537,
     "workKey": "/works/OL103134W",
@@ -768,23 +650,12 @@
       "SF"
     ],
     "publisher": "Bantam / Spectra",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-10-21",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": "Took me a while to understand that eavh chapter was a separate independent but interrelated chronologically ordered story. didn't particularly like the prose and general writing style but the ending made it all worth it. Probably deserves a reread."
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    "awards": []
   },
   {
     "id": "jane-eyre-bront-2006",
     "title": "Jane Eyre",
-    "authorId": "BRONTE_C",
+    "authorId": "bronte-charlotte",
     "isbn": "",
     "coverId": 8235363,
     "workKey": "/works/OL1095427W",
@@ -798,15 +669,12 @@
       "VIC"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "wuthering-heights-bront-2003",
     "title": "Wuthering Heights",
-    "authorId": "BRONTE_E",
+    "authorId": "bronte-emily",
     "isbn": "",
     "coverId": 12818862,
     "workKey": "/works/OL21177W",
@@ -820,15 +688,12 @@
       "VIC"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-good-earth-buck-1994",
     "title": "The Good Earth",
-    "authorId": "BUCK_P",
+    "authorId": "buck-pearl",
     "isbn": "",
     "coverId": 2626823,
     "workKey": "/works/OL1140109W",
@@ -854,15 +719,12 @@
         "year": "1932",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-master-and-margarita-bulgakov-1996",
     "title": "The Master and Margarita",
-    "authorId": "BULGAKOV_M",
+    "authorId": "bulgakov-mikhail",
     "isbn": "",
     "coverId": 15013644,
     "workKey": "/works/OL36999384W",
@@ -877,15 +739,12 @@
       "LIT"
     ],
     "publisher": "Grove Press",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "parable-of-the-sower-butler-2019",
     "title": "Parable of the Sower",
-    "authorId": "BUTLER_O",
+    "authorId": "butler-octavia",
     "isbn": "",
     "coverId": 10466266,
     "workKey": "/works/OL35623W",
@@ -906,15 +765,12 @@
         "year": "1995",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "alone-byrd-1938",
     "title": "Alone",
-    "authorId": "BYRD_R",
+    "authorId": "byrd-richard",
     "isbn": "",
     "coverId": 811212,
     "workKey": "/works/OL2744599W",
@@ -928,15 +784,12 @@
       "NF"
     ],
     "publisher": "International Collectors Library",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "invisible-cities-calvino-1997",
     "title": "Invisible Cities",
-    "authorId": "CALVINO_I",
+    "authorId": "calvino-italo",
     "isbn": "",
     "coverId": 15566011,
     "workKey": "/works/OL39113026W",
@@ -950,15 +803,12 @@
       "MGR"
     ],
     "publisher": "Vintage Classics (Penguin)",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-outsider-camus-2000",
     "title": "The Outsider",
-    "authorId": "CAMUS_A",
+    "authorId": "camus-albert",
     "isbn": "",
     "coverId": 15335300,
     "workKey": "/works/OL46723111W",
@@ -979,23 +829,12 @@
         "year": "1957",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-10-28",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": ""
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    ]
   },
   {
     "id": "the-plague-camus-2000",
     "title": "The Plague",
-    "authorId": "CAMUS_A",
+    "authorId": "camus-albert",
     "isbn": "",
     "coverId": 745331,
     "workKey": "/works/OL1230720W",
@@ -1016,23 +855,12 @@
         "year": "1957",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-09-20",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": "A fascinating insight into how an epidemic impacted a city in the 1940s and how the city and propel reacted. Beautifully written slow burn with a lot of parallels to how it felt during COVID."
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "the-plague-the-fall-exile-and-the-kingdom-and-selected-essays-camus-2004",
     "title": "The Plague, The Fall, Exile and the Kingdom, and Selected Essays",
-    "authorId": "CAMUS_A",
+    "authorId": "camus-albert",
     "isbn": "",
     "coverId": 745331,
     "workKey": "/works/OL1230720W",
@@ -1053,23 +881,12 @@
         "year": "1957",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-09-20",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": "The Plague"
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "in-cold-blood-capote-1994",
     "title": "In Cold Blood",
-    "authorId": "CAPOTE_T",
+    "authorId": "capote-truman",
     "isbn": "",
     "coverId": 228066,
     "workKey": "/works/OL1992198W",
@@ -1090,15 +907,12 @@
         "year": "1966",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "gangster-carcaterra-2001",
     "title": "Gangster",
-    "authorId": "CARCATERRA_L",
+    "authorId": "carcaterra-lorenzo",
     "isbn": "",
     "coverId": 209334,
     "workKey": "/works/OL1748420W",
@@ -1112,23 +926,12 @@
       "THR"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2013-07-31",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "life-and-death-in-shanghai-cheng-1987",
     "title": "Life and Death in Shanghai",
-    "authorId": "CHENG_N",
+    "authorId": "cheng-nien",
     "isbn": "",
     "coverId": 94533,
     "workKey": "/works/OL2139457W",
@@ -1142,15 +945,12 @@
       "BIO"
     ],
     "publisher": "Grafton Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "and-then-there-were-none-christie-2011",
     "title": "And Then There Were None",
-    "authorId": "CHRISTIE_A",
+    "authorId": "christie-agatha",
     "isbn": "",
     "coverId": 11172296,
     "workKey": "/works/OL471565W",
@@ -1164,15 +964,12 @@
       "CRM"
     ],
     "publisher": "William Morrow",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "rendezvous-with-rama-clarke-1974",
     "title": "Rendezvous with Rama",
-    "authorId": "CLARKE_A",
+    "authorId": "clarke-arthur",
     "isbn": "",
     "coverId": 13472608,
     "workKey": "/works/OL17417W",
@@ -1216,15 +1013,12 @@
         "year": "1974",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "gai-jin-clavell-1994",
     "title": "Gai-Jin",
-    "authorId": "CLAVELL_J",
+    "authorId": "clavell-james",
     "isbn": "",
     "coverId": 280532,
     "workKey": "/works/OL2918757W",
@@ -1238,15 +1032,12 @@
       "ADV"
     ],
     "publisher": "Dell Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "king-rat-clavell-1983",
     "title": "King Rat",
-    "authorId": "CLAVELL_J",
+    "authorId": "clavell-james",
     "isbn": "",
     "coverId": 13268339,
     "workKey": "/works/OL2918736W",
@@ -1260,15 +1051,12 @@
       "WAR"
     ],
     "publisher": "Dell Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "noble-house-clavell-1981",
     "title": "Noble House",
-    "authorId": "CLAVELL_J",
+    "authorId": "clavell-james",
     "isbn": "",
     "coverId": 4364176,
     "workKey": "/works/OL15649560W",
@@ -1282,15 +1070,12 @@
       "ADV"
     ],
     "publisher": "Dell Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "sh-gun-clavell-1986",
     "title": "Shōgun",
-    "authorId": "CLAVELL_J",
+    "authorId": "clavell-james",
     "isbn": "",
     "coverId": 2394441,
     "workKey": "/works/OL2918756W",
@@ -1304,15 +1089,12 @@
       "ADV"
     ],
     "publisher": "Dell Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "tai-pan-clavell-1986",
     "title": "Tai-Pan",
-    "authorId": "CLAVELL_J",
+    "authorId": "clavell-james",
     "isbn": "",
     "coverId": 1004316,
     "workKey": "/works/OL2918760W",
@@ -1326,15 +1108,12 @@
       "ADV"
     ],
     "publisher": "Dell Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "whirlwind-clavell-1987",
     "title": "Whirlwind",
-    "authorId": "CLAVELL_J",
+    "authorId": "clavell-james",
     "isbn": "",
     "coverId": 6657272,
     "workKey": "/works/OL2918754W",
@@ -1348,15 +1127,12 @@
       "ADV"
     ],
     "publisher": "Dell Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-portable-conrad-conrad-1976",
     "title": "The Portable Conrad",
-    "authorId": "CONRAD_J",
+    "authorId": "conrad-joseph",
     "isbn": "",
     "coverId": 95958,
     "workKey": "/works/OL39021W",
@@ -1370,23 +1146,12 @@
       "ADV"
     ],
     "publisher": "The Viking Portable Library",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-11-20",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": "Heart of Darkness — \"The horror, the horror!\" Very dark, moody and amazingly poetic prose. Need to reread."
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    "awards": []
   },
   {
     "id": "jpod-coupland-2006",
     "title": "jPod",
-    "authorId": "COUPLAND_D",
+    "authorId": "coupland-douglas",
     "isbn": "",
     "coverId": 877209,
     "workKey": "/works/OL14854122W",
@@ -1400,15 +1165,12 @@
       "SAT"
     ],
     "publisher": "Random House Canada",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "life-after-god-coupland-1994",
     "title": "Life After God",
-    "authorId": "COUPLAND_D",
+    "authorId": "coupland-douglas",
     "isbn": "",
     "coverId": 409389,
     "workKey": "/works/OL14854129W",
@@ -1422,15 +1184,12 @@
       "LIT"
     ],
     "publisher": "Pocket Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "microserfs-coupland-1995",
     "title": "Microserfs",
-    "authorId": "COUPLAND_D",
+    "authorId": "coupland-douglas",
     "isbn": "",
     "coverId": 7446224,
     "workKey": "/works/OL14854130W",
@@ -1444,15 +1203,12 @@
       "SAT"
     ],
     "publisher": "HarperCollins / Flamingo",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "a-case-of-need-crichton-1969",
     "title": "A Case of Need",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 12369402,
     "workKey": "/works/OL46903W",
@@ -1473,15 +1229,12 @@
         "year": "1969",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "airframe-crichton-1997",
     "title": "Airframe",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 9253423,
     "workKey": "/works/OL46900W",
@@ -1494,15 +1247,12 @@
       "TTH"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "congo-crichton-1981",
     "title": "Congo",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 10653144,
     "workKey": "/works/OL46913W",
@@ -1516,15 +1266,12 @@
       "THR"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "eaters-of-the-dead-crichton-1988",
     "title": "Eaters of the Dead",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 12640575,
     "workKey": "/works/OL46873W",
@@ -1538,15 +1285,12 @@
       "ADV"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "jurassic-park-crichton-1991",
     "title": "Jurassic Park",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 12882940,
     "workKey": "/works/OL46881W",
@@ -1560,15 +1304,12 @@
       "TTH"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "next-crichton-2007",
     "title": "Next",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 10657368,
     "workKey": "/works/OL46904W",
@@ -1582,15 +1323,12 @@
       "TTH"
     ],
     "publisher": "HarperFiction",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "prey-crichton-2003",
     "title": "Prey",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 10984324,
     "workKey": "/works/OL46883W",
@@ -1604,15 +1342,12 @@
       "TTH"
     ],
     "publisher": "Avon Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "rising-sun-crichton-1992",
     "title": "Rising Sun",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 10657212,
     "workKey": "/works/OL46887W",
@@ -1626,23 +1361,12 @@
       "THR"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2014-12-16",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "sphere-crichton-1993",
     "title": "Sphere",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 9254423,
     "workKey": "/works/OL46917W",
@@ -1656,15 +1380,12 @@
       "TTH"
     ],
     "publisher": "HarperFiction",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "state-of-fear-crichton-2005",
     "title": "State of Fear",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 8393255,
     "workKey": "/works/OL46914W",
@@ -1677,15 +1398,12 @@
       "TTH"
     ],
     "publisher": "Avon Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-andromeda-strain-crichton-1970",
     "title": "The Andromeda Strain",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 9330577,
     "workKey": "/works/OL46909W",
@@ -1699,15 +1417,12 @@
       "TTH"
     ],
     "publisher": "Dell Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-great-train-robbery-crichton-1976",
     "title": "The Great Train Robbery",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 9311829,
     "workKey": "/works/OL46905W",
@@ -1721,15 +1436,12 @@
       "THR"
     ],
     "publisher": "Avon Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-lost-world-crichton-1996",
     "title": "The Lost World",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 10656102,
     "workKey": "/works/OL46876W",
@@ -1743,15 +1455,12 @@
       "TTH"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-terminal-man-crichton-1973",
     "title": "The Terminal Man",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 9311837,
     "workKey": "/works/OL46875W",
@@ -1765,15 +1474,12 @@
       "TTH"
     ],
     "publisher": "Avon Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "timeline-crichton-2000",
     "title": "Timeline",
-    "authorId": "CRICHTON_M",
+    "authorId": "crichton-michael",
     "isbn": "",
     "coverId": 12451613,
     "workKey": "/works/OL46884W",
@@ -1787,15 +1493,12 @@
       "HFIC"
     ],
     "publisher": "Ballantine Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-hours-cunningham-2000",
     "title": "The Hours",
-    "authorId": "CUNNINGHAM_M",
+    "authorId": "cunningham-michael",
     "isbn": "",
     "coverId": 223032,
     "workKey": "/works/OL30838W",
@@ -1821,15 +1524,12 @@
         "year": "1999",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "cosmopolis-delillo-2004",
     "title": "Cosmopolis",
-    "authorId": "DELILLO_D",
+    "authorId": "delillo-don",
     "isbn": "",
     "coverId": 473372,
     "workKey": "/works/OL1921194W",
@@ -1843,15 +1543,12 @@
       "PMF"
     ],
     "publisher": "Picador",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "libra-delillo-1989",
     "title": "Libra",
-    "authorId": "DELILLO_D",
+    "authorId": "delillo-don",
     "isbn": "",
     "coverId": 4081765,
     "workKey": "/works/OL1921198W",
@@ -1878,15 +1575,12 @@
         "year": "1988",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "white-noise-delillo-2009",
     "title": "White Noise",
-    "authorId": "DELILLO_D",
+    "authorId": "delillo-don",
     "isbn": "",
     "coverId": 94015,
     "workKey": "/works/OL1921196W",
@@ -1907,15 +1601,12 @@
         "year": "1985",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-sisters-brothers-dewitt-2011",
     "title": "The Sisters Brothers",
-    "authorId": "DEWITT_P",
+    "authorId": "dewitt-patrick",
     "isbn": "",
     "coverId": 7438807,
     "workKey": "/works/OL16190670W",
@@ -1948,15 +1639,12 @@
         "year": "2011",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "ubik-dick-2012",
     "title": "Ubik",
-    "authorId": "DICK_P",
+    "authorId": "dick-philip",
     "isbn": "",
     "coverId": 5018327,
     "workKey": "/works/OL2172454W",
@@ -1969,15 +1657,12 @@
       "SF"
     ],
     "publisher": "Mariner Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "great-expectations-dickens-2003",
     "title": "Great Expectations",
-    "authorId": "DICKENS_C",
+    "authorId": "dickens-charles",
     "isbn": "",
     "coverId": 13322313,
     "workKey": "/works/OL8721462W",
@@ -1991,15 +1676,12 @@
       "BLD"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "all-the-light-we-cannot-see-doerr-2014",
     "title": "All the Light We Cannot See",
-    "authorId": "DOERR_A",
+    "authorId": "doerr-anthony",
     "isbn": "",
     "coverId": 14559680,
     "workKey": "/works/OL16821606W",
@@ -2025,15 +1707,12 @@
         "year": "2015",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "cloud-cuckoo-land-doerr-2021",
     "title": "Cloud Cuckoo Land",
-    "authorId": "DOERR_A",
+    "authorId": "doerr-anthony",
     "isbn": "",
     "coverId": 13253465,
     "workKey": "/works/OL24164954W",
@@ -2054,15 +1733,12 @@
         "year": "2021",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "crime-and-punishment-dostoevsky-2000",
     "title": "Crime and Punishment",
-    "authorId": "DOSTOEVSKY_F",
+    "authorId": "dostoevsky-fyodor",
     "isbn": "",
     "coverId": 15183762,
     "workKey": "/works/OL45018229W",
@@ -2076,23 +1752,12 @@
       "CLS"
     ],
     "publisher": "Wordsworth Classics",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-10-16",
-        "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
-        "notes": "A page turner once you get past the first chapter which I could not comprehend on first reading. A beautiful character study and emotional rollercoaster about how a man is punished, not only externally by society but more so by his inner conflict and internal conflict."
-      }
-    ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    "awards": []
   },
   {
     "id": "devils-demons-the-possessed-dostoevsky-2008",
     "title": "Devils (Demons / The Possessed)",
-    "authorId": "DOSTOEVSKY_F",
+    "authorId": "dostoevsky-fyodor",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL25829976W",
@@ -2106,15 +1771,12 @@
       "PHF"
     ],
     "publisher": "Wordsworth Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "notes-from-underground-dostoevsky-2015",
     "title": "Notes from Underground",
-    "authorId": "DOSTOEVSKY_F",
+    "authorId": "dostoevsky-fyodor",
     "isbn": "",
     "coverId": 6908257,
     "workKey": "/works/OL166934W",
@@ -2128,15 +1790,12 @@
       "CLS"
     ],
     "publisher": "Wordsworth Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-brothers-karamazov-dostoevsky-2007",
     "title": "The Brothers Karamazov",
-    "authorId": "DOSTOEVSKY_F",
+    "authorId": "dostoevsky-fyodor",
     "isbn": "",
     "coverId": 11263774,
     "workKey": "/works/OL24600223W",
@@ -2150,15 +1809,12 @@
       "CLS"
     ],
     "publisher": "Wordsworth Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-house-of-the-dead-the-gambler-dostoevsky-2010",
     "title": "The House of the Dead / The Gambler",
-    "authorId": "DOSTOEVSKY_F",
+    "authorId": "dostoevsky-fyodor",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -2172,15 +1828,12 @@
       "SAB"
     ],
     "publisher": "Wordsworth Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-idiot-dostoevsky-2004",
     "title": "The Idiot",
-    "authorId": "DOSTOEVSKY_F",
+    "authorId": "dostoevsky-fyodor",
     "isbn": "",
     "coverId": 10249475,
     "workKey": "/works/OL20906897W",
@@ -2194,15 +1847,12 @@
       "CLS"
     ],
     "publisher": "Wordsworth Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-complete-sherlock-holmes-doyle-2003",
     "title": "The Complete Sherlock Holmes",
-    "authorId": "DOYLE_A",
+    "authorId": "doyle-arthur",
     "isbn": "",
     "coverId": 12501284,
     "workKey": "/works/OL262554W",
@@ -2216,15 +1866,12 @@
       "DET"
     ],
     "publisher": "Barnes & Noble Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-hound-of-the-baskervilles-doyle-1998",
     "title": "The Hound of the Baskervilles",
-    "authorId": "DOYLE_A",
+    "authorId": "doyle-arthur",
     "isbn": "",
     "coverId": 8063264,
     "workKey": "/works/OL262454W",
@@ -2238,15 +1885,12 @@
       "DET"
     ],
     "publisher": "Oxford World's Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "salt-and-ashes-drobnies-2019",
     "title": "Salt and Ashes",
-    "authorId": "DROBNIES_A",
+    "authorId": "drobnies-adrienne",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -2266,15 +1910,12 @@
         "year": "2020",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "middlemarch-eliot-1998",
     "title": "Middlemarch",
-    "authorId": "ELIOT_G",
+    "authorId": "eliot-george",
     "isbn": "",
     "coverId": 252882,
     "workKey": "/works/OL20867W",
@@ -2288,15 +1929,12 @@
       "LRL"
     ],
     "publisher": "Oxford World's Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "silence-end-2016",
     "title": "Silence",
-    "authorId": "ENDO_S",
+    "authorId": "endo-shusaku",
     "isbn": "",
     "coverId": 6601656,
     "workKey": "/works/OL15391655W",
@@ -2317,15 +1955,12 @@
         "year": "1966",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "as-i-lay-dying-faulkner-1990",
     "title": "As I Lay Dying",
-    "authorId": "FAULKNER_W",
+    "authorId": "faulkner-william",
     "isbn": "",
     "coverId": 9327716,
     "workKey": "/works/OL82929W",
@@ -2346,23 +1981,12 @@
         "year": "1949",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-11-29",
-        "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
-        "notes": "p71 \"In a strange room you must empty yourself for sleep. And before you are emptied for sleep, what are you. And when you are emptied for sleep, you are not. And when you are filled with sleep, you never were.\""
-      }
-    ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    ]
   },
   {
     "id": "the-sound-and-the-fury-faulkner-2014",
     "title": "The Sound and the Fury",
-    "authorId": "FAULKNER_W",
+    "authorId": "faulkner-william",
     "isbn": "",
     "coverId": 8292212,
     "workKey": "/works/OL82870W",
@@ -2383,15 +2007,12 @@
         "year": "1949",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "barbarian-days-a-surfing-life-finnegan-2016",
     "title": "Barbarian Days: A Surfing Life",
-    "authorId": "FINNEGAN_W",
+    "authorId": "finnegan-william",
     "isbn": "",
     "coverId": 7901808,
     "workKey": "/works/OL17625868W",
@@ -2413,23 +2034,12 @@
         "year": "2016",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-11-18",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "the-great-gatsby-fitzgerald-2000",
     "title": "The Great Gatsby",
-    "authorId": "FITZGERALD_F",
+    "authorId": "fitzgerald-f",
     "isbn": "",
     "coverId": 10590366,
     "workKey": "/works/OL468431W",
@@ -2443,23 +2053,12 @@
       "CLS"
     ],
     "publisher": "Penguin Modern Classics",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-11-02",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": ""
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    "awards": []
   },
   {
     "id": "casino-royale-fleming-2012",
     "title": "Casino Royale",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 5540820,
     "workKey": "/works/OL85753W",
@@ -2473,15 +2072,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "diamonds-are-forever-fleming-2012",
     "title": "Diamonds Are Forever",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 5540817,
     "workKey": "/works/OL85747W",
@@ -2495,15 +2091,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "doctor-no-fleming-2012",
     "title": "Doctor No",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 6491664,
     "workKey": "/works/OL85736W",
@@ -2517,15 +2110,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "for-your-eyes-only-fleming-2012",
     "title": "For Your Eyes Only",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109569,
     "workKey": "/works/OL85748W",
@@ -2539,15 +2129,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "from-russia-with-love-fleming-2012",
     "title": "From Russia, with Love",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109458,
     "workKey": "/works/OL85732W",
@@ -2561,15 +2148,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "goldfinger-fleming-2012",
     "title": "Goldfinger",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109454,
     "workKey": "/works/OL85750W",
@@ -2583,15 +2167,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "live-and-let-die-fleming-2012",
     "title": "Live and Let Die",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109570,
     "workKey": "/works/OL85746W",
@@ -2605,15 +2186,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "moonraker-fleming-2012",
     "title": "Moonraker",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 6593911,
     "workKey": "/works/OL85743W",
@@ -2627,15 +2205,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "octopussy-and-the-living-daylights-fleming-2012",
     "title": "Octopussy and The Living Daylights",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 7911833,
     "workKey": "/works/OL85739W",
@@ -2649,15 +2224,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "on-her-majesty-s-secret-service-fleming-2012",
     "title": "On Her Majesty's Secret Service",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109572,
     "workKey": "/works/OL85744W",
@@ -2671,15 +2243,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-man-with-the-golden-gun-fleming-2012",
     "title": "The Man with the Golden Gun",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109575,
     "workKey": "/works/OL85741W",
@@ -2693,15 +2262,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-spy-who-loved-me-fleming-2012",
     "title": "The Spy Who Loved Me",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109573,
     "workKey": "/works/OL85742W",
@@ -2715,15 +2281,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "thunderball-fleming-2012",
     "title": "Thunderball",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 109571,
     "workKey": "/works/OL85745W",
@@ -2737,15 +2300,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "you-only-live-twice-fleming-2012",
     "title": "You Only Live Twice",
-    "authorId": "FLEMING_I",
+    "authorId": "fleming-ian",
     "isbn": "",
     "coverId": 14076122,
     "workKey": "/works/OL267791W",
@@ -2759,15 +2319,12 @@
       "THR"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-pillars-of-the-earth-follett-1990",
     "title": "The Pillars of the Earth",
-    "authorId": "FOLLETT_K",
+    "authorId": "follett-ken",
     "isbn": "",
     "coverId": 9269909,
     "workKey": "/works/OL1914022W",
@@ -2780,15 +2337,12 @@
       "HFIC"
     ],
     "publisher": "Pan Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-magus-fowles-2004",
     "title": "The Magus",
-    "authorId": "FOWLES_J",
+    "authorId": "fowles-john",
     "isbn": "",
     "coverId": 5424278,
     "workKey": "/works/OL15028W",
@@ -2802,15 +2356,12 @@
       "PSYT"
     ],
     "publisher": "Vintage Classics (Penguin)",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "man-s-search-for-meaning-frankl-2006",
     "title": "Man's Search for Meaning",
-    "authorId": "FRANKL_V",
+    "authorId": "frankl-viktor",
     "isbn": "",
     "coverId": 11203708,
     "workKey": "/works/OL24557376W",
@@ -2824,23 +2375,12 @@
       "PSY"
     ],
     "publisher": "Beacon Press",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2012-02-21",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-penguin-book-of-the-modern-american-short-story-freeman-2021",
     "title": "The Penguin Book of the Modern American Short Story",
-    "authorId": "FREEMAN_J",
+    "authorId": "freeman-john",
     "isbn": "",
     "coverId": 13195993,
     "workKey": "/works/OL25764501W",
@@ -2854,15 +2394,12 @@
       "ANT"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "one-hundred-years-of-solitude-garc-a-m-rquez-2006",
     "title": "One Hundred Years of Solitude",
-    "authorId": "GARCIA_MARQUEZ_G",
+    "authorId": "garcia-marquez-gabriel",
     "isbn": "",
     "coverId": 15332241,
     "workKey": "/works/OL43108828W",
@@ -2888,15 +2425,12 @@
         "year": "1972",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-autumn-of-the-patriarch-garc-a-m-rquez-2006",
     "title": "The Autumn of the Patriarch",
-    "authorId": "GARCIA_MARQUEZ_G",
+    "authorId": "garcia-marquez-gabriel",
     "isbn": "",
     "coverId": 15114341,
     "workKey": "/works/OL34652146W",
@@ -2918,15 +2452,12 @@
         "year": "1982",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-beach-garland-1998",
     "title": "The Beach",
-    "authorId": "GARLAND_A",
+    "authorId": "garland-alex",
     "isbn": "",
     "coverId": 2912802,
     "workKey": "/works/OL1925478W",
@@ -2947,15 +2478,12 @@
         "year": "1997",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "lord-of-the-flies-golding-1999",
     "title": "Lord of the Flies",
-    "authorId": "GOLDING_W",
+    "authorId": "golding-william",
     "isbn": "",
     "coverId": 8684447,
     "workKey": "/works/OL455327W",
@@ -2976,15 +2504,12 @@
         "year": "1983",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "desertion-gurnah-2022",
     "title": "Desertion",
-    "authorId": "GURNAH_A",
+    "authorId": "gurnah-abdulrazak",
     "isbn": "",
     "coverId": 226965,
     "workKey": "/works/OL3958402W",
@@ -3005,15 +2530,12 @@
         "year": "2021",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-darkest-dark-hadfield-2016",
     "title": "The Darkest Dark",
-    "authorId": "HADFIELD_C",
+    "authorId": "hadfield-chris",
     "isbn": "",
     "coverId": 8784072,
     "workKey": "/works/OL20132773W",
@@ -3033,15 +2555,12 @@
         "year": "2017",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "abyss-the-cuban-missile-crisis-1962-hastings-2022",
     "title": "Abyss: The Cuban Missile Crisis 1962",
-    "authorId": "HASTINGS_M",
+    "authorId": "hastings-max",
     "isbn": "",
     "coverId": 12993546,
     "workKey": "/works/OL27642539W",
@@ -3055,15 +2574,12 @@
       "NF"
     ],
     "publisher": "William Collins",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "brief-answers-to-the-big-questions-hawking-2018",
     "title": "Brief Answers to the Big Questions",
-    "authorId": "HAWKING_S",
+    "authorId": "hawking-stephen",
     "isbn": "",
     "coverId": 8815165,
     "workKey": "/works/OL19552275W",
@@ -3077,15 +2593,12 @@
       "NF"
     ],
     "publisher": "Bantam Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "stranger-in-a-strange-land-heinlein-1991",
     "title": "Stranger in a Strange Land",
-    "authorId": "HEINLEIN_R",
+    "authorId": "heinlein-robert",
     "isbn": "",
     "coverId": 14630668,
     "workKey": "/works/OL59688W",
@@ -3105,15 +2618,12 @@
         "year": "1962",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-farewell-to-arms-hemingway-2014",
     "title": "A Farewell to Arms",
-    "authorId": "HEMINGWAY_E",
+    "authorId": "hemingway-ernest",
     "isbn": "",
     "coverId": 7226599,
     "workKey": "/works/OL63072W",
@@ -3134,15 +2644,12 @@
         "year": "1954",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-moveable-feast-hemingway-2000",
     "title": "A Moveable Feast",
-    "authorId": "HEMINGWAY_E",
+    "authorId": "hemingway-ernest",
     "isbn": "",
     "coverId": 7268728,
     "workKey": "/works/OL63064W",
@@ -3164,15 +2671,12 @@
         "year": "1954",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-complete-short-stories-of-ernest-hemingway-hemingway-1998",
     "title": "The Complete Short Stories of Ernest Hemingway",
-    "authorId": "HEMINGWAY_E",
+    "authorId": "hemingway-ernest",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -3193,23 +2697,12 @@
         "year": "1954",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-10-26",
-        "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
-        "notes": "The Snows of Kilamanjaro (Need to reread this for sure), Hills Like White Elephants, The Short Happy Life of Francis Macomber, Big Two-Hearted River"
-      }
-    ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    ]
   },
   {
     "id": "the-old-man-and-the-sea-hemingway-1995",
     "title": "The Old Man and the Sea",
-    "authorId": "HEMINGWAY_E",
+    "authorId": "hemingway-ernest",
     "isbn": "",
     "coverId": 463307,
     "workKey": "/works/OL63073W",
@@ -3236,30 +2729,12 @@
         "year": "1953",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2009-01-13",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": ""
-      },
-      {
-        "date": "2026-10-27",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "the-sun-also-rises-hemingway-2006",
     "title": "The Sun Also Rises",
-    "authorId": "HEMINGWAY_E",
+    "authorId": "hemingway-ernest",
     "isbn": "",
     "coverId": 78741,
     "workKey": "/works/OL62979W",
@@ -3280,15 +2755,12 @@
         "year": "1954",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "dune-herbert-1972",
     "title": "Dune",
-    "authorId": "HERBERT_F",
+    "authorId": "herbert-frank",
     "isbn": "",
     "coverId": 11481354,
     "workKey": "/works/OL893414W",
@@ -3314,15 +2786,12 @@
         "year": "1965",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-histories-herodotus-2003",
     "title": "The Histories",
-    "authorId": "HERODOTUS",
+    "authorId": "herodotus",
     "isbn": "",
     "coverId": 6909537,
     "workKey": "/works/OL15678067W",
@@ -3336,15 +2805,12 @@
       "AHIS"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "narziss-and-goldmund-hesse-1971",
     "title": "Narziss and Goldmund",
-    "authorId": "HESSE_H",
+    "authorId": "hesse-hermann",
     "isbn": "",
     "coverId": 6870449,
     "workKey": "/works/OL873015W",
@@ -3364,15 +2830,12 @@
         "year": "1946",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "peter-camenzind-hesse-1973",
     "title": "Peter Camenzind",
-    "authorId": "HESSE_H",
+    "authorId": "hesse-hermann",
     "isbn": "",
     "coverId": 1016495,
     "workKey": "/works/OL872903W",
@@ -3399,15 +2862,12 @@
         "year": "1905",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "siddhartha-hesse-1981",
     "title": "Siddhartha",
-    "authorId": "HESSE_H",
+    "authorId": "hesse-hermann",
     "isbn": "",
     "coverId": 6562535,
     "workKey": "/works/OL872932W",
@@ -3427,23 +2887,12 @@
         "year": "1946",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-07-13",
-        "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
-        "notes": ""
-      }
-    ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    ]
   },
   {
     "id": "steppenwolf-hesse-1965",
     "title": "Steppenwolf",
-    "authorId": "HESSE_H",
+    "authorId": "hesse-hermann",
     "isbn": "",
     "coverId": 3221083,
     "workKey": "/works/OL872773W",
@@ -3464,15 +2913,12 @@
         "year": "1946",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-journey-to-the-east-hesse-1972",
     "title": "The Journey to the East",
-    "authorId": "HESSE_H",
+    "authorId": "hesse-hermann",
     "isbn": "",
     "coverId": 13643770,
     "workKey": "/works/OL27785181W",
@@ -3493,15 +2939,12 @@
         "year": "1946",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-sockeye-mother-hetxw-ms-gyetxw-brett-d-huson-2017",
     "title": "The Sockeye Mother",
-    "authorId": "HUSON_B",
+    "authorId": "huson-brett",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -3522,15 +2965,12 @@
         "year": "2018",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-odyssey-homer-2003",
     "title": "The Odyssey",
-    "authorId": "HOMER",
+    "authorId": "homer",
     "isbn": "",
     "coverId": 12474938,
     "workKey": "/works/OL26446888W",
@@ -3544,15 +2984,12 @@
       "CLS"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-odyssey-homer-2016",
     "title": "The Odyssey",
-    "authorId": "HOMER",
+    "authorId": "homer",
     "isbn": "",
     "coverId": 12474938,
     "workKey": "/works/OL26446888W",
@@ -3567,23 +3004,12 @@
       "MYT"
     ],
     "publisher": "Oxford World's Classics",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-12-04",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": "Read Oxford World Classics edition new translation by Verity (chosen over the Shewring translation). A bit difficult to read but awe inspiring to consider that such a tale was written in 800 BC"
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    "awards": []
   },
   {
     "id": "a-thousand-splendid-suns-hosseini-2007",
     "title": "A Thousand Splendid Suns",
-    "authorId": "HOSSEINI_K",
+    "authorId": "hosseini-khaled",
     "isbn": "",
     "coverId": 8579790,
     "workKey": "/works/OL5782000W",
@@ -3603,15 +3029,12 @@
         "year": "2008",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "vlad-the-last-confession-humphreys-2009",
     "title": "Vlad: The Last Confession",
-    "authorId": "HUMPHREYS_C",
+    "authorId": "humphreys-c",
     "isbn": "",
     "coverId": 7966241,
     "workKey": "/works/OL16212362W",
@@ -3625,15 +3048,12 @@
       "GFIC"
     ],
     "publisher": "Orion Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "brave-new-world-huxley-2006",
     "title": "Brave New World",
-    "authorId": "HUXLEY_A",
+    "authorId": "huxley-aldous",
     "isbn": "",
     "coverId": 8231823,
     "workKey": "/works/OL64365W",
@@ -3647,15 +3067,12 @@
       "SF"
     ],
     "publisher": "Harper Perennial Modern Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "klara-and-the-sun-ishiguro-2021",
     "title": "Klara and the Sun",
-    "authorId": "ISHIGURO_K",
+    "authorId": "ishiguro-kazuo",
     "isbn": "",
     "coverId": 10648686,
     "workKey": "/works/OL20883297W",
@@ -3682,15 +3099,12 @@
         "year": "2021",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "never-let-me-go-ishiguro-2006",
     "title": "Never Let Me Go",
-    "authorId": "ISHIGURO_K",
+    "authorId": "ishiguro-kazuo",
     "isbn": "",
     "coverId": 1047334,
     "workKey": "/works/OL59038W",
@@ -3717,23 +3131,12 @@
         "year": "2005",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-10-24",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": "Very moving and emotional. Slow burn with big payoff at the end which makes everything else make sense. need to reread."
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "jesus-son-johnson-2009",
     "title": "Jesus' Son",
-    "authorId": "JOHNSON_D",
+    "authorId": "johnson-denis",
     "isbn": "",
     "coverId": 42596,
     "workKey": "/works/OL545418W",
@@ -3747,15 +3150,12 @@
       "LIT"
     ],
     "publisher": "Picador",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "train-dreams-johnson-2012",
     "title": "Train Dreams",
-    "authorId": "JOHNSON_D",
+    "authorId": "johnson-denis",
     "isbn": "",
     "coverId": 7079698,
     "workKey": "/works/OL15916948W",
@@ -3777,23 +3177,12 @@
         "year": "2012",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-11-27",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "tree-of-smoke-johnson-2008",
     "title": "Tree of Smoke",
-    "authorId": "JOHNSON_D",
+    "authorId": "johnson-denis",
     "isbn": "",
     "coverId": 1188480,
     "workKey": "/works/OL545415W",
@@ -3820,15 +3209,12 @@
         "year": "2008",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-portrait-of-the-artist-as-a-young-man-joyce-1964",
     "title": "A Portrait of the Artist as a Young Man",
-    "authorId": "JOYCE_J",
+    "authorId": "joyce-james",
     "isbn": "",
     "coverId": 9328410,
     "workKey": "/works/OL86343W",
@@ -3843,15 +3229,12 @@
       "COA"
     ],
     "publisher": "Viking",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "dubliners-joyce-1991",
     "title": "Dubliners",
-    "authorId": "JOYCE_J",
+    "authorId": "joyce-james",
     "isbn": "",
     "coverId": 8216412,
     "workKey": "/works/OL86320W",
@@ -3865,15 +3248,12 @@
       "MOD"
     ],
     "publisher": "Signet Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "dubliners-joyce-1969",
     "title": "Dubliners",
-    "authorId": "JOYCE_J",
+    "authorId": "joyce-james",
     "isbn": "",
     "coverId": 8216412,
     "workKey": "/works/OL86320W",
@@ -3888,15 +3268,12 @@
       "CLS"
     ],
     "publisher": "Viking",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "finnegans-wake-joyce-1976",
     "title": "Finnegans Wake",
-    "authorId": "JOYCE_J",
+    "authorId": "joyce-james",
     "isbn": "",
     "coverId": 6609259,
     "workKey": "/works/OL86319W",
@@ -3910,15 +3287,12 @@
       "CLS"
     ],
     "publisher": "Viking",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "ulysses-joyce-1986",
     "title": "Ulysses",
-    "authorId": "JOYCE_J",
+    "authorId": "joyce-james",
     "isbn": "",
     "coverId": 13136548,
     "workKey": "/works/OL86318W",
@@ -3932,15 +3306,12 @@
       "CLS"
     ],
     "publisher": "Random House",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "metamorphosis-and-other-stories-kafka-2005",
     "title": "Metamorphosis and Other Stories",
-    "authorId": "KAFKA_F",
+    "authorId": "kafka-franz",
     "isbn": "",
     "coverId": 6889547,
     "workKey": "/works/OL15176533W",
@@ -3954,23 +3325,12 @@
       "SS"
     ],
     "publisher": "Vintage Classics (Penguin)",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-10-30",
-        "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
-        "notes": "Metamorphosis (Reads like a fantasy book but gripping and deep commentary on alienation and isolation in society), In the Penal Settlement"
-      }
-    ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    "awards": []
   },
   {
     "id": "the-castle-kafka-2000",
     "title": "The Castle",
-    "authorId": "KAFKA_F",
+    "authorId": "kafka-franz",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL29274029W",
@@ -3984,15 +3344,12 @@
       "ABS"
     ],
     "publisher": "Penguin Modern Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-trial-kafka-1999",
     "title": "The Trial",
-    "authorId": "KAFKA_F",
+    "authorId": "kafka-franz",
     "isbn": "",
     "coverId": 14910748,
     "workKey": "/works/OL43043884W",
@@ -4006,15 +3363,12 @@
       "ABS"
     ],
     "publisher": "Vintage Classics (Penguin)",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "snow-country-kawabata-1996",
     "title": "Snow Country",
-    "authorId": "KAWABATA_Y",
+    "authorId": "kawabata-yasunari",
     "isbn": "9780679761044",
     "coverId": 15245369,
     "workKey": "/works/OL39085105W",
@@ -4035,15 +3389,12 @@
         "year": "1968",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "flowers-for-algernon-keyes-2005",
     "title": "Flowers for Algernon",
-    "authorId": "KEYES_D",
+    "authorId": "keyes-daniel",
     "isbn": "",
     "coverId": 12947700,
     "workKey": "/works/OL515754W",
@@ -4070,15 +3421,12 @@
         "year": "1960",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-minds-of-billy-milligan-keyes-1982",
     "title": "The Minds of Billy Milligan",
-    "authorId": "KEYES_D",
+    "authorId": "keyes-daniel",
     "isbn": "",
     "coverId": 368768,
     "workKey": "/works/OL515765W",
@@ -4106,15 +3454,12 @@
         "year": "1986",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-stand-king-1990",
     "title": "The Stand",
-    "authorId": "KING_S",
+    "authorId": "king-stephen",
     "isbn": "",
     "coverId": 9255992,
     "workKey": "/works/OL81618W",
@@ -4135,15 +3480,12 @@
         "year": "1979",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-poisonwood-bible-kingsolver-1999",
     "title": "The Poisonwood Bible",
-    "authorId": "KINGSOLVER_B",
+    "authorId": "kingsolver-barbara",
     "isbn": "",
     "coverId": 853663,
     "workKey": "/works/OL1846845W",
@@ -4170,23 +3512,12 @@
         "year": "1999",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-11-10",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": "\"illusions mistaken for truth are the pavement under our feet. they are what we call civilization.\" p532"
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    ]
   },
   {
     "id": "obasan-kogawa-1983",
     "title": "Obasan",
-    "authorId": "KOGAWA_J",
+    "authorId": "kogawa-joy",
     "isbn": "",
     "coverId": 93869,
     "workKey": "/works/OL3189372W",
@@ -4212,15 +3543,12 @@
         "year": "1983",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-unbearable-lightness-of-being-kundera-1999",
     "title": "The Unbearable Lightness of Being",
-    "authorId": "KUNDERA_M",
+    "authorId": "kundera-milan",
     "isbn": "9780571135394",
     "coverId": 15625540,
     "workKey": "/works/OL46989059W",
@@ -4242,15 +3570,12 @@
         "year": "1985",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "chin-p-ing-mei-the-golden-lotus-lanling-xiaoxiao-sheng-1972",
     "title": "Chin P'ing Mei (The Golden Lotus)",
-    "authorId": "LANLING_XIAOXIAO_SHENG",
+    "authorId": "lanling-xiaoxiao-sheng",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -4264,15 +3589,12 @@
       "FIC"
     ],
     "publisher": "Charles E. Tuttle Company",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-girl-with-the-dragon-tattoo-larsson-2008",
     "title": "The Girl with the Dragon Tattoo",
-    "authorId": "LARSSON_S",
+    "authorId": "larsson-stieg",
     "isbn": "",
     "coverId": 15479019,
     "workKey": "/works/OL44102866W",
@@ -4300,15 +3622,12 @@
         "year": "2006",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-spy-who-came-in-from-the-cold-le-carr-2010",
     "title": "The Spy Who Came in from the Cold",
-    "authorId": "LE_CARRE_J",
+    "authorId": "le-carre-john",
     "isbn": "",
     "coverId": 7013626,
     "workKey": "/works/OL15723140W",
@@ -4335,15 +3654,12 @@
         "year": "1965",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "tinker-tailor-soldier-spy-le-carr-2018",
     "title": "Tinker Tailor Soldier Spy",
-    "authorId": "LE_CARRE_J",
+    "authorId": "le-carre-john",
     "isbn": "",
     "coverId": 7021556,
     "workKey": "/works/OL15723131W",
@@ -4364,15 +3680,12 @@
         "year": "1974",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-lathe-of-heaven-le-guin-1973",
     "title": "The Lathe of Heaven",
-    "authorId": "LE_GUIN_U",
+    "authorId": "le-guin-ursula",
     "isbn": "",
     "coverId": 26458,
     "workKey": "/works/OL59858W",
@@ -4392,15 +3705,12 @@
         "year": "1972",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-left-hand-of-darkness-le-guin-1969",
     "title": "The Left Hand of Darkness",
-    "authorId": "LE_GUIN_U",
+    "authorId": "le-guin-ursula",
     "isbn": "",
     "coverId": 10618463,
     "workKey": "/works/OL59800W",
@@ -4426,15 +3736,12 @@
         "year": "1969",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "to-kill-a-mockingbird-lee-2006",
     "title": "To Kill a Mockingbird",
-    "authorId": "LEE_H",
+    "authorId": "lee-harper",
     "isbn": "",
     "coverId": 14351077,
     "workKey": "/works/OL3140822W",
@@ -4462,15 +3769,12 @@
         "year": "2007",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "solaris-lem-2002",
     "title": "Solaris",
-    "authorId": "LEM_S",
+    "authorId": "lem-stanis-aw",
     "isbn": "",
     "coverId": 12313764,
     "workKey": "/works/OL109524W",
@@ -4484,15 +3788,12 @@
       "PHF"
     ],
     "publisher": "Harper Voyager",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "lake-with-no-name-a-true-story-of-love-and-conflict-in-modern-china-liang-2004",
     "title": "Lake with No Name: A True Story of Love and Conflict in Modern China",
-    "authorId": "LIANG_D",
+    "authorId": "liang-diane",
     "isbn": "",
     "coverId": 7075107,
     "workKey": "/works/OL13610234W",
@@ -4506,15 +3807,12 @@
       "BIO"
     ],
     "publisher": "Washington Square Press",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-call-of-the-wild-london-1994",
     "title": "The Call of the Wild",
-    "authorId": "LONDON_J",
+    "authorId": "london-jack",
     "isbn": "",
     "coverId": 12393037,
     "workKey": "/works/OL14942956W",
@@ -4528,15 +3826,12 @@
       "CLS"
     ],
     "publisher": "Puffin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-prince-machiavelli-1992",
     "title": "The Prince",
-    "authorId": "MACHIAVELLI_N",
+    "authorId": "machiavelli-niccolo",
     "isbn": "",
     "coverId": 12726168,
     "workKey": "/works/OL1089297W",
@@ -4550,23 +3845,12 @@
       "NF"
     ],
     "publisher": "Dover Publications",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2008-10-20",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-autobiography-of-malcolm-x-malcolm-x-1992",
     "title": "The Autobiography of Malcolm X",
-    "authorId": "MALCOLM_X_HALEY_A",
+    "authorId": "malcolm-x-haley-alex",
     "isbn": "",
     "coverId": 14875135,
     "workKey": "/works/OL36522668W",
@@ -4586,23 +3870,12 @@
         "year": "1966",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2008-08-13",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": ""
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    ]
   },
   {
     "id": "the-torqued-man-mann-2023",
     "title": "The Torqued Man",
-    "authorId": "MANN_P",
+    "authorId": "mann-peter",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -4617,15 +3890,12 @@
       "LIT"
     ],
     "publisher": "Harper Perennial",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-penguin-book-of-classical-myths-march-2008",
     "title": "The Penguin Book of Classical Myths",
-    "authorId": "MARCH_J",
+    "authorId": "march-jenny",
     "isbn": "",
     "coverId": 6449923,
     "workKey": "/works/OL15192889W",
@@ -4639,15 +3909,12 @@
       "REF"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "a-clash-of-kings-martin-2011",
     "title": "A Clash of Kings",
-    "authorId": "MARTIN_G",
+    "authorId": "martin-george",
     "isbn": "",
     "coverId": 8231751,
     "workKey": "/works/OL257939W",
@@ -4674,15 +3941,12 @@
         "year": "1999",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-dance-with-dragons-martin-2013",
     "title": "A Dance with Dragons",
-    "authorId": "MARTIN_G",
+    "authorId": "martin-george",
     "isbn": "",
     "coverId": 11298743,
     "workKey": "/works/OL1955906W",
@@ -4715,15 +3979,12 @@
         "year": "2012",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-feast-for-crows-martin-2011",
     "title": "A Feast for Crows",
-    "authorId": "MARTIN_G",
+    "authorId": "martin-george",
     "isbn": "",
     "coverId": 6501256,
     "workKey": "/works/OL257948W",
@@ -4756,15 +4017,12 @@
         "year": "2006",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-game-of-thrones-martin-2011",
     "title": "A Game of Thrones",
-    "authorId": "MARTIN_G",
+    "authorId": "martin-george",
     "isbn": "",
     "coverId": 9269962,
     "workKey": "/works/OL257943W",
@@ -4797,15 +4055,12 @@
         "year": "1997",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-storm-of-swords-martin-2011",
     "title": "A Storm of Swords",
-    "authorId": "MARTIN_G",
+    "authorId": "martin-george",
     "isbn": "",
     "coverId": 15124196,
     "workKey": "/works/OL257914W",
@@ -4838,15 +4093,12 @@
         "year": "2001",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "blood-meridian-mccarthy-1992",
     "title": "Blood Meridian",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 419991,
     "workKey": "/works/OL40879W",
@@ -4860,23 +4112,12 @@
       "LIT"
     ],
     "publisher": "Vintage International",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2009-01-12",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "no-country-for-old-men-mccarthy-2006",
     "title": "No Country for Old Men",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 9296899,
     "workKey": "/works/OL40875W",
@@ -4891,15 +4132,12 @@
       "LIT"
     ],
     "publisher": "Vintage International",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "stella-maris-mccarthy-2023",
     "title": "Stella Maris",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 13011479,
     "workKey": "/works/OL28018177W",
@@ -4913,15 +4151,12 @@
       "PHF"
     ],
     "publisher": "Vintage International",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-border-trilogy-1-all-the-pretty-horses-mccarthy-1999",
     "title": "The Border Trilogy (1) - All the Pretty Horses",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 9296904,
     "workKey": "/works/OL40882W",
@@ -4954,23 +4189,12 @@
         "year": "1992",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-06-25",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "the-border-trilogy-2-the-crossing-mccarthy-1999",
     "title": "The Border Trilogy (2) - The Crossing",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 6999576,
     "workKey": "/works/OL40883W",
@@ -4991,15 +4215,12 @@
         "year": "2007",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-border-trilogy-3-cities-of-the-plain-mccarthy-1999",
     "title": "The Border Trilogy (3) - Cities of the Plain",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 9158767,
     "workKey": "/works/OL40869W",
@@ -5020,15 +4241,12 @@
         "year": "2007",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-passenger-mccarthy-2023",
     "title": "The Passenger",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 9354733,
     "workKey": "/works/OL20682827W",
@@ -5041,15 +4259,12 @@
       "LIT"
     ],
     "publisher": "Vintage International",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-road-mccarthy-2007",
     "title": "The Road",
-    "authorId": "MCCARTHY_C",
+    "authorId": "mccarthy-cormac",
     "isbn": "",
     "coverId": 198120,
     "workKey": "/works/OL40873W",
@@ -5076,23 +4291,12 @@
         "year": "2006",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2009-11-02",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "atonement-mcewan-2002",
     "title": "Atonement",
-    "authorId": "MCEWAN_I",
+    "authorId": "mcewan-ian",
     "isbn": "",
     "coverId": 8381043,
     "workKey": "/works/OL1855944W",
@@ -5119,15 +4323,12 @@
         "year": "2001",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "lonesome-dove-mcmurtry-1985",
     "title": "Lonesome Dove",
-    "authorId": "MCMURTRY_L",
+    "authorId": "mcmurtry-larry",
     "isbn": "",
     "coverId": 8376548,
     "workKey": "/works/OL134601W",
@@ -5155,15 +4356,12 @@
         "year": "1985",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "billy-budd-bartleby-and-other-stories-melville-2016",
     "title": "Billy Budd, Bartleby, and Other Stories",
-    "authorId": "MELVILLE_H",
+    "authorId": "melville-herman",
     "isbn": "",
     "coverId": 8866465,
     "workKey": "/works/OL20214989W",
@@ -5177,15 +4375,12 @@
       "SS"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "moby-dick-melville-1981",
     "title": "Moby-Dick",
-    "authorId": "MELVILLE_H",
+    "authorId": "melville-herman",
     "isbn": "",
     "coverId": 10544254,
     "workKey": "/works/OL102749W",
@@ -5199,15 +4394,12 @@
       "CLS"
     ],
     "publisher": "Bantam Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "circe-miller-2020",
     "title": "Circe",
-    "authorId": "MILLER_M",
+    "authorId": "miller-madeline",
     "isbn": "",
     "coverId": 8739376,
     "workKey": "/works/OL18012166W",
@@ -5234,15 +4426,12 @@
         "year": "2018",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-canticle-for-leibowitz-miller-1984",
     "title": "A Canticle for Leibowitz",
-    "authorId": "MILLER_W",
+    "authorId": "miller-walter",
     "isbn": "",
     "coverId": 10221348,
     "workKey": "/works/OL2626638W",
@@ -5263,15 +4452,12 @@
         "year": "1961",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "spring-snow-mishima-1990",
     "title": "Spring Snow",
-    "authorId": "MISHIMA_Y",
+    "authorId": "mishima-yukio",
     "isbn": "",
     "coverId": 6953677,
     "workKey": "/works/OL8260607W",
@@ -5285,15 +4471,12 @@
       "LIT"
     ],
     "publisher": "Vintage International",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-sailor-who-fell-from-grace-with-the-sea-mishima-1994",
     "title": "The Sailor Who Fell from Grace with the Sea",
-    "authorId": "MISHIMA_Y",
+    "authorId": "mishima-yukio",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL45262818W",
@@ -5307,23 +4490,12 @@
       "PSYF"
     ],
     "publisher": "Vintage International",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-11-14",
-        "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
-        "notes": ""
-      }
-    ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    "awards": []
   },
   {
     "id": "house-made-of-dawn-momaday-2010",
     "title": "House Made of Dawn",
-    "authorId": "MOMADAY_N",
+    "authorId": "momaday-n",
     "isbn": "",
     "coverId": 3854522,
     "workKey": "/works/OL25930W",
@@ -5344,15 +4516,12 @@
         "year": "1969",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-mercy-morrison-2008",
     "title": "A Mercy",
-    "authorId": "MORRISON_T",
+    "authorId": "morrison-toni",
     "isbn": "9780307397324",
     "coverId": 6753348,
     "workKey": "/works/OL50560W",
@@ -5373,15 +4542,12 @@
         "year": "1993",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "song-of-solomon-morrison-2004",
     "title": "Song of Solomon",
-    "authorId": "MORRISON_T",
+    "authorId": "morrison-toni",
     "isbn": "",
     "coverId": 9317262,
     "workKey": "/works/OL50564W",
@@ -5408,15 +4574,12 @@
         "year": "1977",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "sula-morrison-1982",
     "title": "Sula",
-    "authorId": "MORRISON_T",
+    "authorId": "morrison-toni",
     "isbn": "9780452263499",
     "coverId": 8384008,
     "workKey": "/works/OL50567W",
@@ -5443,15 +4606,12 @@
         "year": "1975",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "tar-baby-morrison-1982",
     "title": "Tar Baby",
-    "authorId": "MORRISON_T",
+    "authorId": "morrison-toni",
     "isbn": "9780452260122",
     "coverId": 6978061,
     "workKey": "/works/OL50557W",
@@ -5471,15 +4631,12 @@
         "year": "1993",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-bluest-eye-morrison-1993",
     "title": "The Bluest Eye",
-    "authorId": "MORRISON_T",
+    "authorId": "morrison-toni",
     "isbn": "9780679433736",
     "coverId": 15152696,
     "workKey": "/works/OL50565W",
@@ -5500,15 +4657,12 @@
         "year": "1993",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "a-whale-for-the-killing-mowat-1984",
     "title": "A Whale for the Killing",
-    "authorId": "MOWAT_F",
+    "authorId": "mowat-farley",
     "isbn": "",
     "coverId": 7969785,
     "workKey": "/works/OL479112W",
@@ -5522,15 +4676,12 @@
       "NAT"
     ],
     "publisher": "McClelland & Stewart / Seal Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "kafka-on-the-shore-murakami-2006",
     "title": "Kafka on the Shore",
-    "authorId": "MURAKAMI_H",
+    "authorId": "murakami-haruki",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -5557,23 +4708,12 @@
         "year": "2006",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-12-12",
-        "dnf": true,
-        "rating": 1,
-        "ratingLabel": "D - Weak",
-        "notes": "DNF 2/3 through. Overrated genre fiction. Reads like YA with pointless explicit sex. didn't even want to finish it. Murukami never again."
-      }
-    ],
-    "rating": 1,
-    "ratingLabel": "D - Weak"
+    ]
   },
   {
     "id": "the-bee-sting-murray-2023",
     "title": "The Bee Sting",
-    "authorId": "MURRAY_P",
+    "authorId": "murray-paul",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -5600,15 +4740,12 @@
         "year": "2023",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "lolita-nabokov-2011",
     "title": "Lolita",
-    "authorId": "NABOKOV_V",
+    "authorId": "nabokov-vladimir",
     "isbn": "",
     "coverId": 12984540,
     "workKey": "/works/OL627084W",
@@ -5621,23 +4758,12 @@
       "LIT"
     ],
     "publisher": "Penguin Essentials",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-12-08",
-        "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
-        "notes": ""
-      }
-    ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    "awards": []
   },
   {
     "id": "pnin-nabokov-1989",
     "title": "Pnin",
-    "authorId": "NABOKOV_V",
+    "authorId": "nabokov-vladimir",
     "isbn": "0679723412",
     "coverId": 11203724,
     "workKey": "/works/OL627082W",
@@ -5658,15 +4784,12 @@
         "year": "1958",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "animal-farm-1984-orwell-2003",
     "title": "Animal Farm / 1984",
-    "authorId": "ORWELL_G",
+    "authorId": "orwell-george",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL36142007W",
@@ -5693,23 +4816,12 @@
         "year": "1984",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2009-02-02",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": "Animal Farm"
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "bel-canto-patchett-2026",
     "title": "Bel Canto",
-    "authorId": "PATCHETT_A",
+    "authorId": "patchett-ann",
     "isbn": "",
     "coverId": 5253806,
     "workKey": "/works/OL2046427W",
@@ -5735,15 +4847,12 @@
         "year": "2002",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-portable-edgar-allan-poe-poe-2006",
     "title": "The Portable Edgar Allan Poe",
-    "authorId": "POE_E",
+    "authorId": "poe-edgar",
     "isbn": "",
     "coverId": 95945,
     "workKey": "/works/OL15215431W",
@@ -5758,15 +4867,12 @@
       "SS"
     ],
     "publisher": "Penguin Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-shipping-news-proulx-1994",
     "title": "The Shipping News",
-    "authorId": "PROULX_A",
+    "authorId": "proulx-annie",
     "isbn": "",
     "coverId": 10522593,
     "workKey": "/works/OL456089W",
@@ -5792,15 +4898,12 @@
         "year": "1993",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "novels-tales-journeys-the-complete-prose-of-alexander-pushkin-pushkin-2017",
     "title": "Novels, Tales, Journeys: The Complete Prose of Alexander Pushkin",
-    "authorId": "PUSHKIN_A",
+    "authorId": "pushkin-alexander",
     "isbn": "",
     "coverId": 12635338,
     "workKey": "/works/OL21137066W",
@@ -5814,15 +4917,12 @@
       "SS"
     ],
     "publisher": "Vintage Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "inherent-vice-pynchon-2014",
     "title": "Inherent Vice",
-    "authorId": "PYNCHON_T",
+    "authorId": "pynchon-thomas",
     "isbn": "9780143126850",
     "coverId": 7153487,
     "workKey": "/works/OL2636648W",
@@ -5837,15 +4937,12 @@
       "CRM"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-crying-of-lot-49-pynchon-1986",
     "title": "The Crying of Lot 49",
-    "authorId": "PYNCHON_T",
+    "authorId": "pynchon-thomas",
     "isbn": "",
     "coverId": 39754,
     "workKey": "/works/OL2636665W",
@@ -5866,15 +4963,12 @@
         "year": "1967",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "atlas-shrugged-rand-1992",
     "title": "Atlas Shrugged",
-    "authorId": "RAND_A",
+    "authorId": "rand-ayn",
     "isbn": "",
     "coverId": 362277,
     "workKey": "/works/OL731644W",
@@ -5888,15 +4982,12 @@
       "DYS"
     ],
     "publisher": "Signet / Plume",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "alive-the-story-of-the-andes-survivors-read-1975",
     "title": "Alive: The Story of the Andes Survivors",
-    "authorId": "READ_P",
+    "authorId": "read-piers",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL29354096W",
@@ -5910,23 +5001,12 @@
       "NF"
     ],
     "publisher": "Avon Books",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2013-12-31",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": ""
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    "awards": []
   },
   {
     "id": "gilead-robinson-2006",
     "title": "Gilead",
-    "authorId": "ROBINSON_M",
+    "authorId": "robinson-marilynne",
     "isbn": "",
     "coverId": 1472533,
     "workKey": "/works/OL1875009W",
@@ -5952,15 +5032,12 @@
         "year": "2004",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "housekeeping-robinson-2004",
     "title": "Housekeeping",
-    "authorId": "ROBINSON_M",
+    "authorId": "robinson-marilynne",
     "isbn": "",
     "coverId": 223038,
     "workKey": "/works/OL1875010W",
@@ -5986,15 +5063,12 @@
         "year": "1982",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "goodbye-columbus-roth-2012",
     "title": "Goodbye, Columbus",
-    "authorId": "ROTH_P",
+    "authorId": "roth-philip",
     "isbn": "9780063499676",
     "coverId": 8316923,
     "workKey": "/works/OL74657W",
@@ -6015,15 +5089,12 @@
         "year": "1960",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "portnoy-s-complaint-roth-2012",
     "title": "Portnoy's Complaint",
-    "authorId": "ROTH_P",
+    "authorId": "roth-philip",
     "isbn": "",
     "coverId": 6458427,
     "workKey": "/works/OL74676W",
@@ -6037,15 +5108,12 @@
       "SAT"
     ],
     "publisher": "Mariner Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "cosmos-sagan-1985",
     "title": "Cosmos",
-    "authorId": "SAGAN_C",
+    "authorId": "sagan-carl",
     "isbn": "",
     "coverId": 8283901,
     "workKey": "/works/OL15829966W",
@@ -6066,15 +5134,12 @@
         "year": "1981",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "nine-stories-salinger-1991",
     "title": "Nine Stories",
-    "authorId": "SALINGER_J",
+    "authorId": "salinger-j",
     "isbn": "",
     "coverId": 392623,
     "workKey": "/works/OL3335290W",
@@ -6088,15 +5153,12 @@
       "LIT"
     ],
     "publisher": "Little, Brown / Bantam",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "all-the-names-saramago-2021",
     "title": "All the Names",
-    "authorId": "SARAMAGO_J",
+    "authorId": "saramago-jose",
     "isbn": "",
     "coverId": 112112,
     "workKey": "/works/OL7922558W",
@@ -6124,15 +5186,12 @@
         "year": "1995",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "blindness-saramago-1999",
     "title": "Blindness",
-    "authorId": "SARAMAGO_J",
+    "authorId": "saramago-jose",
     "isbn": "",
     "coverId": 115428,
     "workKey": "/works/OL7922559W",
@@ -6153,15 +5212,12 @@
         "year": "1998",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-cave-saramago-2003",
     "title": "The Cave",
-    "authorId": "SARAMAGO_J",
+    "authorId": "saramago-jose",
     "isbn": "",
     "coverId": 9842573,
     "workKey": "/works/OL8968936W",
@@ -6189,15 +5245,12 @@
         "year": "1995",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-double-saramago-2005",
     "title": "The Double",
-    "authorId": "SARAMAGO_J",
+    "authorId": "saramago-jose",
     "isbn": "9780156031905",
     "coverId": 112339,
     "workKey": "/works/OL7922580W",
@@ -6225,15 +5278,12 @@
         "year": "1995",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-gospel-according-to-jesus-christ-saramago-1994",
     "title": "The Gospel According to Jesus Christ",
-    "authorId": "SARAMAGO_J",
+    "authorId": "saramago-jose",
     "isbn": "",
     "coverId": 5361795,
     "workKey": "/works/OL7922517W",
@@ -6254,23 +5304,12 @@
         "year": "1998",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-11-26",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": "p141 \"...since mankind seeks an explanation for everything, whether it be true or false, tales and legends will be invented, containing facts to begin with, then moving gradually away from the facts, until they become pure fantasy.\" p157 \"... if one waits long enough, the truth becomes a lie and a lie becomes the truth.\""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "the-rose-that-grew-from-concrete-shakur-1999",
     "title": "The Rose That Grew from Concrete",
-    "authorId": "SHAKUR_T",
+    "authorId": "shakur-tupac",
     "isbn": "",
     "coverId": 7897547,
     "workKey": "/works/OL5754917W",
@@ -6283,15 +5322,12 @@
       "POE"
     ],
     "publisher": "Pocket Books / MTV Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "frankenstein-shelley-1984",
     "title": "Frankenstein",
-    "authorId": "SHELLEY_M",
+    "authorId": "shelley-mary",
     "isbn": "",
     "coverId": 12356249,
     "workKey": "/works/OL450063W",
@@ -6305,15 +5341,12 @@
       "SF"
     ],
     "publisher": "Bantam Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-rise-and-fall-of-the-third-reich-shirer-1962",
     "title": "The Rise and Fall of the Third Reich",
-    "authorId": "SHIRER_W",
+    "authorId": "shirer-william",
     "isbn": "",
     "coverId": 6558536,
     "workKey": "/works/OL47181W",
@@ -6334,15 +5367,12 @@
         "year": "1961",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-gulag-archipelago-abridged-solzhenitsyn-2002",
     "title": "The Gulag Archipelago (Abridged)",
-    "authorId": "SOLZHENITSYN_A",
+    "authorId": "solzhenitsyn-aleksandr",
     "isbn": "",
     "coverId": 14974821,
     "workKey": "/works/OL35325460W",
@@ -6363,15 +5393,12 @@
         "year": "1970",
         "notes": "Author"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "paddle-to-the-amazon-starkell-1994",
     "title": "Paddle to the Amazon",
-    "authorId": "STARKELL_D",
+    "authorId": "starkell-don",
     "isbn": "",
     "coverId": 530862,
     "workKey": "/works/OL2354238W",
@@ -6386,15 +5413,12 @@
       "MEM"
     ],
     "publisher": "McClelland & Stewart",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-grapes-of-wrath-steinbeck-2000",
     "title": "The Grapes of Wrath",
-    "authorId": "STEINBECK_J",
+    "authorId": "steinbeck-john",
     "isbn": "",
     "coverId": 12715902,
     "workKey": "/works/OL23205W",
@@ -6427,15 +5451,12 @@
         "year": "1939",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-grapes-of-wrath-steinbeck-1939",
     "title": "The Grapes of Wrath",
-    "authorId": "STEINBECK_J",
+    "authorId": "steinbeck-john",
     "isbn": "",
     "coverId": 12715902,
     "workKey": "/works/OL23205W",
@@ -6468,15 +5489,12 @@
         "year": "1939",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-short-novels-of-john-steinbeck-steinbeck-1953",
     "title": "The Short Novels of John Steinbeck",
-    "authorId": "STEINBECK_J",
+    "authorId": "steinbeck-john",
     "isbn": "",
     "coverId": 9158353,
     "workKey": "/works/OL23169W",
@@ -6497,23 +5515,12 @@
         "year": "1962",
         "notes": "Author"
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-08-27",
-        "dnf": false,
-        "rating": 3,
-        "ratingLabel": "B - Solid",
-        "notes": "Tortilla Flat"
-      }
-    ],
-    "rating": 3,
-    "ratingLabel": "B - Solid"
+    ]
   },
   {
     "id": "dracula-stoker-2007",
     "title": "Dracula",
-    "authorId": "STOKER_B",
+    "authorId": "stoker-bram",
     "isbn": "",
     "coverId": 12216503,
     "workKey": "/works/OL85892W",
@@ -6526,15 +5533,12 @@
       "GHOR"
     ],
     "publisher": "Signet Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-art-of-war-sun-tzu-2002",
     "title": "The Art of War",
-    "authorId": "SUN_TZU",
+    "authorId": "sun-tzu",
     "isbn": "",
     "coverId": 4849549,
     "workKey": "/works/OL244537W",
@@ -6548,15 +5552,12 @@
       "PHL"
     ],
     "publisher": "Dover Publications",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-queen-s-gambit-tevis-2003",
     "title": "The Queen's Gambit",
-    "authorId": "TEVIS_W",
+    "authorId": "tevis-walter",
     "isbn": "",
     "coverId": 9319360,
     "workKey": "/works/OL83884W",
@@ -6570,15 +5571,12 @@
       "SPTF"
     ],
     "publisher": "Vintage",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "flights-tokarczuk-2018",
     "title": "Flights",
-    "authorId": "TOKARCZUK_O",
+    "authorId": "tokarczuk-olga",
     "isbn": "9780525534198",
     "coverId": null,
     "workKey": "",
@@ -6611,15 +5609,12 @@
         "year": "2008",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-books-of-jacob-tokarczuk-2022",
     "title": "The Books of Jacob",
-    "authorId": "TOKARCZUK_O",
+    "authorId": "tokarczuk-olga",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -6652,15 +5647,12 @@
         "year": "2022",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-fellowship-of-the-ring-tolkien-2005",
     "title": "The Fellowship of the Ring",
-    "authorId": "TOLKIEN_J",
+    "authorId": "tolkien-j",
     "isbn": "",
     "coverId": 14627060,
     "workKey": "/works/OL27513W",
@@ -6680,15 +5672,12 @@
         "year": "1957",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-hobbit-tolkien-2006",
     "title": "The Hobbit",
-    "authorId": "TOLKIEN_J",
+    "authorId": "tolkien-j",
     "isbn": "",
     "coverId": 14627509,
     "workKey": "/works/OL27482W",
@@ -6714,15 +5703,12 @@
         "year": "1937",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-hobbit-tolkien-1979",
     "title": "The Hobbit",
-    "authorId": "TOLKIEN_J",
+    "authorId": "tolkien-j",
     "isbn": "",
     "coverId": 14627509,
     "workKey": "/works/OL27482W",
@@ -6748,15 +5734,12 @@
         "year": "1937",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-return-of-the-king-tolkien-2005",
     "title": "The Return of the King",
-    "authorId": "TOLKIEN_J",
+    "authorId": "tolkien-j",
     "isbn": "",
     "coverId": 14627062,
     "workKey": "/works/OL27455W",
@@ -6776,15 +5759,12 @@
         "year": "1957",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-two-towers-tolkien-2005",
     "title": "The Two Towers",
-    "authorId": "TOLKIEN_J",
+    "authorId": "tolkien-j",
     "isbn": "",
     "coverId": 14627564,
     "workKey": "/works/OL27479W",
@@ -6804,15 +5784,12 @@
         "year": "1957",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "anna-karenina-tolstoy-1992",
     "title": "Anna Karenina",
-    "authorId": "TOLSTOY_L",
+    "authorId": "tolstoy-leo",
     "isbn": "",
     "coverId": 15310602,
     "workKey": "/works/OL44552713W",
@@ -6826,15 +5803,12 @@
       "CLS"
     ],
     "publisher": "Everyman's Library",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "anna-karenina-tolstoy-2000",
     "title": "Anna Karenina",
-    "authorId": "TOLSTOY_L",
+    "authorId": "tolstoy-leo",
     "isbn": "",
     "coverId": 15310602,
     "workKey": "/works/OL44552713W",
@@ -6848,15 +5822,12 @@
       "CLS"
     ],
     "publisher": "Wordsworth Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "war-and-peace-tolstoy-2010",
     "title": "War and Peace",
-    "authorId": "TOLSTOY_L",
+    "authorId": "tolstoy-leo",
     "isbn": "",
     "coverId": 12621906,
     "workKey": "/works/OL267171W",
@@ -6870,15 +5841,12 @@
       "CLS"
     ],
     "publisher": "Oxford World's Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "cat-s-cradle-vonnegut-1998",
     "title": "Cat's Cradle",
-    "authorId": "VONNEGUT_K",
+    "authorId": "vonnegut-kurt",
     "isbn": "",
     "coverId": 12709654,
     "workKey": "/works/OL98454W",
@@ -6899,15 +5867,12 @@
         "year": "1964",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "hocus-pocus-vonnegut-1991",
     "title": "Hocus Pocus",
-    "authorId": "VONNEGUT_K",
+    "authorId": "vonnegut-kurt",
     "isbn": "",
     "coverId": 4031960,
     "workKey": "/works/OL98458W",
@@ -6921,23 +5886,12 @@
       "SAT"
     ],
     "publisher": "Berkley Books",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2010-04-22",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "player-piano-vonnegut-2006",
     "title": "Player Piano",
-    "authorId": "VONNEGUT_K",
+    "authorId": "vonnegut-kurt",
     "isbn": "",
     "coverId": 280246,
     "workKey": "/works/OL98484W",
@@ -6951,15 +5905,12 @@
       "SF"
     ],
     "publisher": "Dial Press",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "slaughterhouse-five-vonnegut-1971",
     "title": "Slaughterhouse-Five",
-    "authorId": "VONNEGUT_K",
+    "authorId": "vonnegut-kurt",
     "isbn": "",
     "coverId": 12727001,
     "workKey": "/works/OL98459W",
@@ -6986,23 +5937,12 @@
         "year": "1969",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2008-06-19",
-        "dnf": false,
-        "rating": null,
-        "ratingLabel": "",
-        "notes": ""
-      }
-    ],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "welcome-to-the-monkey-house-vonnegut-1998",
     "title": "Welcome to the Monkey House",
-    "authorId": "VONNEGUT_K",
+    "authorId": "vonnegut-kurt",
     "isbn": "",
     "coverId": 239796,
     "workKey": "/works/OL98480W",
@@ -7016,15 +5956,12 @@
       "SS"
     ],
     "publisher": "Vintage Classics (Penguin)",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "infinite-jest-wallace-2006",
     "title": "Infinite Jest",
-    "authorId": "WALLACE_DF",
+    "authorId": "wallace-david",
     "isbn": "",
     "coverId": 8237639,
     "workKey": "/works/OL2943602W",
@@ -7045,15 +5982,12 @@
         "year": "2005",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "the-lure-of-the-labrador-wild-wallace-1983",
     "title": "The Lure of the Labrador Wild",
-    "authorId": "WALLACE_DI",
+    "authorId": "wallace-dillon",
     "isbn": "",
     "coverId": 11965163,
     "workKey": "/works/OL15377805W",
@@ -7067,23 +6001,12 @@
       "NF"
     ],
     "publisher": "Breakwater Books",
-    "awards": [],
-    "dateRead": [
-      {
-        "date": "2026-10-01",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": ""
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    "awards": []
   },
   {
     "id": "brideshead-revisited-waugh-1982",
     "title": "Brideshead Revisited",
-    "authorId": "WAUGH_E",
+    "authorId": "waugh-evelyn",
     "isbn": "9780140182415",
     "coverId": 2560441,
     "workKey": "/works/OL5721394W",
@@ -7097,15 +6020,12 @@
       "CLS"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-murderbot-diaries-vol-1-all-systems-red-artificial-condition-wells-2021",
     "title": "The Murderbot Diaries Vol. 1 (All Systems Red & Artificial Condition)",
-    "authorId": "WELLS_M",
+    "authorId": "wells-martha",
     "isbn": "",
     "coverId": 9157148,
     "workKey": "/works/OL17914663W",
@@ -7131,23 +6051,12 @@
         "year": "2018",
         "notes": ""
       }
-    ],
-    "dateRead": [
-      {
-        "date": "2026-11-12",
-        "dnf": false,
-        "rating": 4,
-        "ratingLabel": "A - Standout",
-        "notes": "East fun read but quite though provoking and relevant in this time of rapid AI advancement"
-      }
-    ],
-    "rating": 4,
-    "ratingLabel": "A - Standout"
+    ]
   },
   {
     "id": "catch-a-fire-the-life-of-bob-marley-white-1983",
     "title": "Catch a Fire: The Life of Bob Marley",
-    "authorId": "WHITE_T",
+    "authorId": "white-timothy",
     "isbn": "",
     "coverId": 8321755,
     "workKey": "/works/OL18154661W",
@@ -7161,15 +6070,12 @@
       "MUS"
     ],
     "publisher": "Owl Books / Henry Holt",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-picture-of-dorian-gray-wilde-2007",
     "title": "The Picture of Dorian Gray",
-    "authorId": "WILDE_O",
+    "authorId": "wilde-oscar",
     "isbn": "",
     "coverId": 14314858,
     "workKey": "/works/OL8193416W",
@@ -7183,15 +6089,12 @@
       "PHF"
     ],
     "publisher": "Signet Classics",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "butcher-s-crossing-williams-2013",
     "title": "Butcher's Crossing",
-    "authorId": "WILLIAMS_J",
+    "authorId": "williams-john",
     "isbn": "",
     "coverId": 8043198,
     "workKey": "/works/OL3511457W",
@@ -7205,15 +6108,12 @@
       "LIT"
     ],
     "publisher": "Vintage Classics (Penguin)",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "otherland-city-of-golden-shadow-williams-1997",
     "title": "Otherland: City of Golden Shadow",
-    "authorId": "WILLIAMS_T",
+    "authorId": "williams-tad",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL39126699W",
@@ -7227,15 +6127,12 @@
       "CYB"
     ],
     "publisher": "DAW Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-book-of-the-new-sun-vol-2-sword-citadel-wolfe-2001",
     "title": "The Book of the New Sun Vol. 2: Sword & Citadel",
-    "authorId": "WOLFE_G",
+    "authorId": "wolfe-gene",
     "isbn": "",
     "coverId": 183624,
     "workKey": "/works/OL14871968W",
@@ -7274,15 +6171,12 @@
         "year": "1984",
         "notes": "The Citadel of the Autarch"
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "to-the-lighthouse-woolf-2000",
     "title": "To the Lighthouse",
-    "authorId": "WOOLF_V",
+    "authorId": "woolf-virginia",
     "isbn": "",
     "coverId": 8231846,
     "workKey": "/works/OL39396W",
@@ -7295,15 +6189,12 @@
       "MOD"
     ],
     "publisher": "Vintage Classics (Penguin)",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "native-son-wright-2005",
     "title": "Native Son",
-    "authorId": "WRIGHT_R",
+    "authorId": "wright-richard",
     "isbn": "",
     "coverId": 10830375,
     "workKey": "/works/OL275128W",
@@ -7317,15 +6208,12 @@
       "CLS"
     ],
     "publisher": "Harper Perennial",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "the-chrysalids-wyndham-1958",
     "title": "The Chrysalids",
-    "authorId": "WYNDHAM_J",
+    "authorId": "wyndham-john",
     "isbn": "",
     "coverId": 6669244,
     "workKey": "/works/OL1911334W",
@@ -7339,15 +6227,12 @@
       "PA"
     ],
     "publisher": "Penguin Books",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "days-at-the-morisaki-bookshop-yagisawa-2023",
     "title": "Days at the Morisaki Bookshop",
-    "authorId": "YAGISAWA_S",
+    "authorId": "yagisawa-satoshi",
     "isbn": "",
     "coverId": 13482084,
     "workKey": "/works/OL29049148W",
@@ -7368,15 +6253,12 @@
         "year": "2009",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "red-a-haida-manga-yahgulanaas-2009",
     "title": "Red: A Haida Manga",
-    "authorId": "YAHGULANAAS_M",
+    "authorId": "yahgulanaas-michael",
     "isbn": "",
     "coverId": 8543479,
     "workKey": "/works/OL19635403W",
@@ -7403,15 +6285,12 @@
         "year": "2010",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "yangelanaas-yahgulanaas-2010",
     "title": "Yangelanaas",
-    "authorId": "YAHGULANAAS_M",
+    "authorId": "yahgulanaas-michael",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -7424,15 +6303,12 @@
       "IAC"
     ],
     "publisher": "Haida / Indigenous Press",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   },
   {
     "id": "shipwrecks-yoshimura-1996",
     "title": "Shipwrecks",
-    "authorId": "YOSHIMURA_A",
+    "authorId": "yoshimura-akira",
     "isbn": "9780156003834",
     "coverId": 14517415,
     "workKey": "/works/OL20992764W",
@@ -7453,15 +6329,12 @@
         "year": "1983",
         "notes": ""
       }
-    ],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    ]
   },
   {
     "id": "marching-powder-young-2003",
     "title": "Marching Powder",
-    "authorId": "YOUNG_R_MCFADDEN_T",
+    "authorId": "young-rusty-mcfadden-thomas",
     "isbn": "",
     "coverId": 2387947,
     "workKey": "/works/OL9196805W",
@@ -7475,9 +6348,6 @@
       "MEM"
     ],
     "publisher": "Pan Macmillan",
-    "awards": [],
-    "dateRead": [],
-    "rating": null,
-    "ratingLabel": ""
+    "awards": []
   }
 ]

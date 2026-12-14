@@ -1,586 +1,886 @@
 {
-  "Abdulrazak Gurnah": {
-    "countryCode": "TZ",
-    "country": "Tanzania"
-  },
-  "Adrienne Drobnies": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Agatha Christie": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Akira Yoshimura": {
-    "countryCode": "JP",
-    "country": "Japan"
-  },
-  "Albert Camus": {
-    "countryCode": "DZ",
-    "country": "Algeria"
-  },
-  "Aldous Huxley": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Aleksandr Solzhenitsyn": {
-    "countryCode": "RU",
-    "country": "Russia"
-  },
-  "Alex Garland": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Alexander Pushkin": {
-    "countryCode": "RU",
-    "country": "Russia"
-  },
-  "Ann Patchett": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Annie Proulx": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Anonymous": {
-    "countryCode": "",
-    "country": ""
-  },
-  "Anthony Boucher": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Anthony Bourdain": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Anthony Bourdain, Joel Rose & Langdon Foss": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Anthony Bourdain, Joel Rose, Alé Garza & José Villarrubia": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Anthony Bourdain, Joel Rose, et al.": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Anthony Doerr": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Arthur C. Clarke": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Arthur Conan Doyle": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Ayn Rand": {
-    "countryCode": "RU",
-    "country": "Russia"
-  },
-  "Barbara Kingsolver": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Bram Stoker": {
-    "countryCode": "IE",
-    "country": "Ireland"
-  },
-  "C. C. Humphreys": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Carl Sagan": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Charles Dickens": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Charlotte Brontë": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Chris Hadfield": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Cormac McCarthy": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Daniel Keyes": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "David Foster Wallace": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Denis Johnson": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Diane Wei Liang": {
-    "countryCode": "CN",
-    "country": "China"
-  },
-  "Dillon Wallace": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Don DeLillo": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Don Starkell": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Douglas Coupland": {
-    "countryCode": "DE",
-    "country": "Germany"
-  },
-  "Edgar Allan Poe": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Emily Brontë": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Ernest Hemingway": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Evelyn Waugh": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "F. Scott Fitzgerald": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Farley Mowat": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Frank Herbert": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Franz Kafka": {
-    "countryCode": "CZ",
-    "country": "Czechia"
-  },
-  "Fyodor Dostoevsky": {
-    "countryCode": "RU",
-    "country": "Russia"
-  },
-  "Gabriel García Márquez": {
-    "countryCode": "CO",
-    "country": "Colombia"
-  },
-  "Gene Wolfe": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "George Eliot": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "George Orwell": {
-    "countryCode": "IN",
-    "country": "India"
-  },
-  "George R. R. Martin": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Harper Lee": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Haruki Murakami": {
-    "countryCode": "JP",
-    "country": "Japan"
-  },
-  "Herman Melville": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Hermann Hesse": {
-    "countryCode": "DE",
-    "country": "Germany"
-  },
-  "Herodotus": {
-    "countryCode": "TR",
-    "country": "Turkey"
-  },
-  "Hetxw'ms Gyetxw (Brett D. Huson)": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Homer": {
-    "countryCode": "GR",
-    "country": "Greece"
-  },
-  "Ian Fleming": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Ian McEwan": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Isaac Asimov": {
-    "countryCode": "RU",
-    "country": "Russia"
-  },
-  "Ishmael Beah": {
-    "countryCode": "SL",
-    "country": "Sierra Leone"
-  },
-  "Italo Calvino": {
-    "countryCode": "CU",
-    "country": "Cuba"
-  },
-  "J. D. Salinger": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "J. R. R. Tolkien": {
-    "countryCode": "ZA",
-    "country": "South Africa"
-  },
-  "Jack London": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "James Clavell": {
-    "countryCode": "AU",
-    "country": "Australia"
-  },
-  "James Joyce": {
-    "countryCode": "IE",
-    "country": "Ireland"
-  },
-  "Jane Austen": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Jenny March": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "John Fowles": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "John Freeman (ed.)": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "John le Carré": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "John Steinbeck": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "John Williams": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "John Wyndham": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Jorge Luis Borges": {
-    "countryCode": "AR",
-    "country": "Argentina"
-  },
-  "José Saramago": {
-    "countryCode": "PT",
-    "country": "Portugal"
-  },
-  "Joseph Conrad": {
-    "countryCode": "UA",
-    "country": "Ukraine"
-  },
-  "Joy Kogawa": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Kazuo Ishiguro": {
-    "countryCode": "JP",
-    "country": "Japan"
-  },
-  "Ken Follett": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Khaled Hosseini": {
-    "countryCode": "AF",
-    "country": "Afghanistan"
-  },
-  "Kurt Vonnegut": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Lanling Xiaoxiao Sheng": {
-    "countryCode": "CN",
-    "country": "China"
-  },
-  "Larry McMurtry": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Leo Tolstoy": {
-    "countryCode": "RU",
-    "country": "Russia"
-  },
-  "Lorenzo Carcaterra": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Madeline Miller": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Malcolm X & Alex Haley": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Marcus Aurelius": {
-    "countryCode": "IT",
-    "country": "Italy"
-  },
-  "Margaret Atwood": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Marilynne Robinson": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Martha Wells": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Mary Shelley": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Max Hastings": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Michael Crichton": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Michael Cunningham": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Michael Nicoll Yahgulanaas": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Mikhail Bulgakov": {
-    "countryCode": "UA",
-    "country": "Ukraine"
-  },
-  "Milan Kundera": {
-    "countryCode": "CZ",
-    "country": "Czechia"
-  },
-  "N. Scott Momaday": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Niccolò Machiavelli": {
-    "countryCode": "IT",
-    "country": "Italy"
-  },
-  "Nien Cheng": {
-    "countryCode": "CN",
-    "country": "China"
-  },
-  "Octavia E. Butler": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Olga Tokarczuk": {
-    "countryCode": "PL",
-    "country": "Poland"
-  },
-  "Oscar Wilde": {
-    "countryCode": "IE",
-    "country": "Ireland"
-  },
-  "Patrick deWitt": {
-    "countryCode": "CA",
-    "country": "Canada"
-  },
-  "Paul Murray": {
-    "countryCode": "IE",
-    "country": "Ireland"
-  },
-  "Pearl S. Buck": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Peter Mann": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Philip K. Dick": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Philip Roth": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Piers Paul Read": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Ray Bradbury": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Richard Adams": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Richard E. Byrd": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Richard Wright": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Robert A. Heinlein": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Roberto Bolaño": {
-    "countryCode": "CL",
-    "country": "Chile"
-  },
-  "Rusty Young & Thomas McFadden": {
-    "countryCode": "AU",
-    "country": "Australia"
-  },
-  "Satoshi Yagisawa": {
-    "countryCode": "JP",
-    "country": "Japan"
-  },
-  "Shūsaku Endō": {
-    "countryCode": "JP",
-    "country": "Japan"
-  },
-  "Stanisław Lem": {
-    "countryCode": "UA",
-    "country": "Ukraine"
-  },
-  "Stephen Hawking": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Stephen King": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Stieg Larsson": {
-    "countryCode": "SE",
-    "country": "Sweden"
-  },
-  "Sun Tzu": {
-    "countryCode": "CN",
-    "country": "China"
-  },
-  "Tad Williams": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Thomas Pynchon": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Timothy White": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Toni Morrison": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Truman Capote": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Tupac Shakur": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Ursula K. Le Guin": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Viktor E. Frankl": {
-    "countryCode": "AT",
-    "country": "Austria"
-  },
-  "Virginia Woolf": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "Vladimir Nabokov": {
-    "countryCode": "RU",
-    "country": "Russia"
-  },
-  "Walter M. Miller, Jr.": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Walter Tevis": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "William Faulkner": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "William Finnegan": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "William Golding": {
-    "countryCode": "GB",
-    "country": "United Kingdom"
-  },
-  "William L. Shirer": {
-    "countryCode": "US",
-    "country": "United States"
-  },
-  "Yasunari Kawabata": {
-    "countryCode": "JP",
-    "country": "Japan"
-  },
-  "Yukio Mishima": {
-    "countryCode": "JP",
-    "country": "Japan"
+  "ADAMS_R": {
+    "firstName": "Richard",
+    "middleName": "",
+    "lastName": "Adams",
+    "countryCode": "GB"
+  },
+  "ANONYMOUS": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Anonymous",
+    "countryCode": ""
+  },
+  "ASIMOV_I": {
+    "firstName": "Isaac",
+    "middleName": "",
+    "lastName": "Asimov",
+    "countryCode": "RU"
+  },
+  "ATWOOD_M": {
+    "firstName": "Margaret",
+    "middleName": "",
+    "lastName": "Atwood",
+    "countryCode": "CA"
+  },
+  "AURELIUS_M": {
+    "firstName": "Marcus",
+    "middleName": "",
+    "lastName": "Aurelius",
+    "countryCode": "IT"
+  },
+  "AUSTEN_J": {
+    "firstName": "Jane",
+    "middleName": "",
+    "lastName": "Austen",
+    "countryCode": "GB"
+  },
+  "BEAH_I": {
+    "firstName": "Ishmael",
+    "middleName": "",
+    "lastName": "Beah",
+    "countryCode": "SL"
+  },
+  "BOLANO_R": {
+    "firstName": "Roberto",
+    "middleName": "",
+    "lastName": "Bolaño",
+    "countryCode": "CL"
+  },
+  "BORGES_J": {
+    "firstName": "Jorge",
+    "middleName": "Luis",
+    "lastName": "Borges",
+    "countryCode": "AR"
+  },
+  "BOUCHER_A": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Boucher",
+    "countryCode": "US"
+  },
+  "BOURDAIN_A": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Bourdain",
+    "countryCode": "US"
+  },
+  "BOURDAIN_A_ROSE_J_ET_AL": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Bourdain",
+    "displayName": "Anthony Bourdain, Joel Rose, et al.",
+    "countryCode": "US"
+  },
+  "BOURDAIN_A_ROSE_J_FOSS_L": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Bourdain",
+    "displayName": "Anthony Bourdain, Joel Rose & Langdon Foss",
+    "countryCode": "US"
+  },
+  "BOURDAIN_A_ROSE_J_GARZA_A_VILLARRUBIA_J": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Bourdain",
+    "displayName": "Anthony Bourdain, Joel Rose, Alé Garza & José Villarrubia",
+    "countryCode": "US"
+  },
+  "BRADBURY_R": {
+    "firstName": "Ray",
+    "middleName": "",
+    "lastName": "Bradbury",
+    "countryCode": "US"
+  },
+  "BRONTE_C": {
+    "firstName": "Charlotte",
+    "middleName": "",
+    "lastName": "Brontë",
+    "countryCode": "GB"
+  },
+  "BRONTE_E": {
+    "firstName": "Emily",
+    "middleName": "",
+    "lastName": "Brontë",
+    "countryCode": "GB"
+  },
+  "BUCK_P": {
+    "firstName": "Pearl",
+    "middleName": "S.",
+    "lastName": "Buck",
+    "countryCode": "US"
+  },
+  "BULGAKOV_M": {
+    "firstName": "Mikhail",
+    "middleName": "",
+    "lastName": "Bulgakov",
+    "countryCode": "UA"
+  },
+  "BUTLER_O": {
+    "firstName": "Octavia",
+    "middleName": "E.",
+    "lastName": "Butler",
+    "countryCode": "US"
+  },
+  "BYRD_R": {
+    "firstName": "Richard",
+    "middleName": "E.",
+    "lastName": "Byrd",
+    "countryCode": "US"
+  },
+  "CALVINO_I": {
+    "firstName": "Italo",
+    "middleName": "",
+    "lastName": "Calvino",
+    "countryCode": "CU"
+  },
+  "CAMUS_A": {
+    "firstName": "Albert",
+    "middleName": "",
+    "lastName": "Camus",
+    "countryCode": "DZ"
+  },
+  "CAPOTE_T": {
+    "firstName": "Truman",
+    "middleName": "",
+    "lastName": "Capote",
+    "countryCode": "US"
+  },
+  "CARCATERRA_L": {
+    "firstName": "Lorenzo",
+    "middleName": "",
+    "lastName": "Carcaterra",
+    "countryCode": "US"
+  },
+  "CHENG_N": {
+    "firstName": "Nien",
+    "middleName": "",
+    "lastName": "Cheng",
+    "countryCode": "CN"
+  },
+  "CHRISTIE_A": {
+    "firstName": "Agatha",
+    "middleName": "",
+    "lastName": "Christie",
+    "countryCode": "GB"
+  },
+  "CLARKE_A": {
+    "firstName": "Arthur",
+    "middleName": "C.",
+    "lastName": "Clarke",
+    "countryCode": "GB"
+  },
+  "CLAVELL_J": {
+    "firstName": "James",
+    "middleName": "",
+    "lastName": "Clavell",
+    "countryCode": "AU"
+  },
+  "CONRAD_J": {
+    "firstName": "Joseph",
+    "middleName": "",
+    "lastName": "Conrad",
+    "countryCode": "UA"
+  },
+  "COUPLAND_D": {
+    "firstName": "Douglas",
+    "middleName": "",
+    "lastName": "Coupland",
+    "countryCode": "DE"
+  },
+  "CRICHTON_M": {
+    "firstName": "Michael",
+    "middleName": "",
+    "lastName": "Crichton",
+    "countryCode": "US"
+  },
+  "CUNNINGHAM_M": {
+    "firstName": "Michael",
+    "middleName": "",
+    "lastName": "Cunningham",
+    "countryCode": "US"
+  },
+  "DELILLO_D": {
+    "firstName": "Don",
+    "middleName": "",
+    "lastName": "DeLillo",
+    "countryCode": "US"
+  },
+  "DEWITT_P": {
+    "firstName": "Patrick",
+    "middleName": "",
+    "lastName": "deWitt",
+    "countryCode": "CA"
+  },
+  "DICK_P": {
+    "firstName": "Philip",
+    "middleName": "K.",
+    "lastName": "Dick",
+    "countryCode": "US"
+  },
+  "DICKENS_C": {
+    "firstName": "Charles",
+    "middleName": "",
+    "lastName": "Dickens",
+    "countryCode": "GB"
+  },
+  "DOERR_A": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Doerr",
+    "countryCode": "US"
+  },
+  "DOSTOEVSKY_F": {
+    "firstName": "Fyodor",
+    "middleName": "",
+    "lastName": "Dostoevsky",
+    "countryCode": "RU"
+  },
+  "DOYLE_A": {
+    "firstName": "Arthur",
+    "middleName": "Conan",
+    "lastName": "Doyle",
+    "countryCode": "GB"
+  },
+  "DROBNIES_A": {
+    "firstName": "Adrienne",
+    "middleName": "",
+    "lastName": "Drobnies",
+    "countryCode": "US"
+  },
+  "ELIOT_G": {
+    "firstName": "George",
+    "middleName": "",
+    "lastName": "Eliot",
+    "countryCode": "GB"
+  },
+  "ENDO_S": {
+    "firstName": "Shūsaku",
+    "middleName": "",
+    "lastName": "Endō",
+    "countryCode": "JP"
+  },
+  "FAULKNER_W": {
+    "firstName": "William",
+    "middleName": "",
+    "lastName": "Faulkner",
+    "countryCode": "US"
+  },
+  "FINNEGAN_W": {
+    "firstName": "William",
+    "middleName": "",
+    "lastName": "Finnegan",
+    "countryCode": "US"
+  },
+  "FITZGERALD_F": {
+    "firstName": "F.",
+    "middleName": "Scott",
+    "lastName": "Fitzgerald",
+    "countryCode": "US"
+  },
+  "FLEMING_I": {
+    "firstName": "Ian",
+    "middleName": "",
+    "lastName": "Fleming",
+    "countryCode": "GB"
+  },
+  "FOLLETT_K": {
+    "firstName": "Ken",
+    "middleName": "",
+    "lastName": "Follett",
+    "countryCode": "GB"
+  },
+  "FOWLES_J": {
+    "firstName": "John",
+    "middleName": "",
+    "lastName": "Fowles",
+    "countryCode": "GB"
+  },
+  "FRANKL_V": {
+    "firstName": "Viktor",
+    "middleName": "E.",
+    "lastName": "Frankl",
+    "countryCode": "AT"
+  },
+  "FREEMAN_J": {
+    "firstName": "John",
+    "middleName": "",
+    "lastName": "Freeman",
+    "displayName": "John Freeman (ed.)",
+    "countryCode": "US"
+  },
+  "GARCIA_MARQUEZ_G": {
+    "firstName": "Gabriel",
+    "middleName": "",
+    "lastName": "García Márquez",
+    "countryCode": "CO"
+  },
+  "GARLAND_A": {
+    "firstName": "Alex",
+    "middleName": "",
+    "lastName": "Garland",
+    "countryCode": "GB"
+  },
+  "GOLDING_W": {
+    "firstName": "William",
+    "middleName": "",
+    "lastName": "Golding",
+    "countryCode": "GB"
+  },
+  "GURNAH_A": {
+    "firstName": "Abdulrazak",
+    "middleName": "",
+    "lastName": "Gurnah",
+    "countryCode": "TZ"
+  },
+  "HADFIELD_C": {
+    "firstName": "Chris",
+    "middleName": "",
+    "lastName": "Hadfield",
+    "countryCode": "CA"
+  },
+  "HASTINGS_M": {
+    "firstName": "Max",
+    "middleName": "",
+    "lastName": "Hastings",
+    "countryCode": "GB"
+  },
+  "HAWKING_S": {
+    "firstName": "Stephen",
+    "middleName": "",
+    "lastName": "Hawking",
+    "countryCode": "GB"
+  },
+  "HEINLEIN_R": {
+    "firstName": "Robert",
+    "middleName": "A.",
+    "lastName": "Heinlein",
+    "countryCode": "US"
+  },
+  "HEMINGWAY_E": {
+    "firstName": "Ernest",
+    "middleName": "",
+    "lastName": "Hemingway",
+    "countryCode": "US"
+  },
+  "HERBERT_F": {
+    "firstName": "Frank",
+    "middleName": "",
+    "lastName": "Herbert",
+    "countryCode": "US"
+  },
+  "HERODOTUS": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Herodotus",
+    "countryCode": "TR"
+  },
+  "HESSE_H": {
+    "firstName": "Hermann",
+    "middleName": "",
+    "lastName": "Hesse",
+    "countryCode": "DE"
+  },
+  "HOMER": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Homer",
+    "countryCode": "GR"
+  },
+  "HOSSEINI_K": {
+    "firstName": "Khaled",
+    "middleName": "",
+    "lastName": "Hosseini",
+    "countryCode": "AF"
+  },
+  "HUMPHREYS_C": {
+    "firstName": "C.",
+    "middleName": "C.",
+    "lastName": "Humphreys",
+    "countryCode": "CA"
+  },
+  "HUSON_B": {
+    "firstName": "Brett",
+    "middleName": "D.",
+    "lastName": "Huson",
+    "displayName": "Hetxw'ms Gyetxw (Brett D. Huson)",
+    "countryCode": "CA"
+  },
+  "HUXLEY_A": {
+    "firstName": "Aldous",
+    "middleName": "",
+    "lastName": "Huxley",
+    "countryCode": "GB"
+  },
+  "ISHIGURO_K": {
+    "firstName": "Kazuo",
+    "middleName": "",
+    "lastName": "Ishiguro",
+    "countryCode": "JP"
+  },
+  "JOHNSON_D": {
+    "firstName": "Denis",
+    "middleName": "",
+    "lastName": "Johnson",
+    "countryCode": "US"
+  },
+  "JOYCE_J": {
+    "firstName": "James",
+    "middleName": "",
+    "lastName": "Joyce",
+    "countryCode": "IE"
+  },
+  "KAFKA_F": {
+    "firstName": "Franz",
+    "middleName": "",
+    "lastName": "Kafka",
+    "countryCode": "CZ"
+  },
+  "KAWABATA_Y": {
+    "firstName": "Yasunari",
+    "middleName": "",
+    "lastName": "Kawabata",
+    "countryCode": "JP"
+  },
+  "KEYES_D": {
+    "firstName": "Daniel",
+    "middleName": "",
+    "lastName": "Keyes",
+    "countryCode": "US"
+  },
+  "KING_S": {
+    "firstName": "Stephen",
+    "middleName": "",
+    "lastName": "King",
+    "countryCode": "US"
+  },
+  "KINGSOLVER_B": {
+    "firstName": "Barbara",
+    "middleName": "",
+    "lastName": "Kingsolver",
+    "countryCode": "US"
+  },
+  "KOGAWA_J": {
+    "firstName": "Joy",
+    "middleName": "",
+    "lastName": "Kogawa",
+    "countryCode": "CA"
+  },
+  "KUNDERA_M": {
+    "firstName": "Milan",
+    "middleName": "",
+    "lastName": "Kundera",
+    "countryCode": "CZ"
+  },
+  "LANLING_XIAOXIAO_SHENG": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Lanling Xiaoxiao Sheng",
+    "countryCode": "CN"
+  },
+  "LARSSON_S": {
+    "firstName": "Stieg",
+    "middleName": "",
+    "lastName": "Larsson",
+    "countryCode": "SE"
+  },
+  "LE_CARRE_J": {
+    "firstName": "John",
+    "middleName": "",
+    "lastName": "le Carré",
+    "countryCode": "GB"
+  },
+  "LE_GUIN_U": {
+    "firstName": "Ursula",
+    "middleName": "K.",
+    "lastName": "Le Guin",
+    "countryCode": "US"
+  },
+  "LEE_H": {
+    "firstName": "Harper",
+    "middleName": "",
+    "lastName": "Lee",
+    "countryCode": "US"
+  },
+  "LEM_S": {
+    "firstName": "Stanisław",
+    "middleName": "",
+    "lastName": "Lem",
+    "countryCode": "UA"
+  },
+  "LIANG_D": {
+    "firstName": "Diane",
+    "middleName": "Wei",
+    "lastName": "Liang",
+    "countryCode": "CN"
+  },
+  "LONDON_J": {
+    "firstName": "Jack",
+    "middleName": "",
+    "lastName": "London",
+    "countryCode": "US"
+  },
+  "MACHIAVELLI_N": {
+    "firstName": "Niccolò",
+    "middleName": "",
+    "lastName": "Machiavelli",
+    "countryCode": "IT"
+  },
+  "MALCOLM_X_HALEY_A": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Malcolm X",
+    "displayName": "Malcolm X & Alex Haley",
+    "countryCode": "US"
+  },
+  "MANN_P": {
+    "firstName": "Peter",
+    "middleName": "",
+    "lastName": "Mann",
+    "countryCode": "US"
+  },
+  "MARCH_J": {
+    "firstName": "Jenny",
+    "middleName": "",
+    "lastName": "March",
+    "countryCode": "GB"
+  },
+  "MARTIN_G": {
+    "firstName": "George",
+    "middleName": "R. R.",
+    "lastName": "Martin",
+    "countryCode": "US"
+  },
+  "MCCARTHY_C": {
+    "firstName": "Cormac",
+    "middleName": "",
+    "lastName": "McCarthy",
+    "countryCode": "US"
+  },
+  "MCEWAN_I": {
+    "firstName": "Ian",
+    "middleName": "",
+    "lastName": "McEwan",
+    "countryCode": "GB"
+  },
+  "MCMURTRY_L": {
+    "firstName": "Larry",
+    "middleName": "",
+    "lastName": "McMurtry",
+    "countryCode": "US"
+  },
+  "MELVILLE_H": {
+    "firstName": "Herman",
+    "middleName": "",
+    "lastName": "Melville",
+    "countryCode": "US"
+  },
+  "MILLER_M": {
+    "firstName": "Madeline",
+    "middleName": "",
+    "lastName": "Miller",
+    "countryCode": "US"
+  },
+  "MILLER_W": {
+    "firstName": "Walter",
+    "middleName": "M.",
+    "lastName": "Miller",
+    "displayName": "Walter M. Miller, Jr.",
+    "countryCode": "US"
+  },
+  "MISHIMA_Y": {
+    "firstName": "Yukio",
+    "middleName": "",
+    "lastName": "Mishima",
+    "countryCode": "JP"
+  },
+  "MOMADAY_N": {
+    "firstName": "N.",
+    "middleName": "Scott",
+    "lastName": "Momaday",
+    "countryCode": "US"
+  },
+  "MORRISON_T": {
+    "firstName": "Toni",
+    "middleName": "",
+    "lastName": "Morrison",
+    "countryCode": "US"
+  },
+  "MOWAT_F": {
+    "firstName": "Farley",
+    "middleName": "",
+    "lastName": "Mowat",
+    "countryCode": "CA"
+  },
+  "MURAKAMI_H": {
+    "firstName": "Haruki",
+    "middleName": "",
+    "lastName": "Murakami",
+    "countryCode": "JP"
+  },
+  "MURRAY_P": {
+    "firstName": "Paul",
+    "middleName": "",
+    "lastName": "Murray",
+    "countryCode": "IE"
+  },
+  "NABOKOV_V": {
+    "firstName": "Vladimir",
+    "middleName": "",
+    "lastName": "Nabokov",
+    "countryCode": "RU"
+  },
+  "ORWELL_G": {
+    "firstName": "George",
+    "middleName": "",
+    "lastName": "Orwell",
+    "countryCode": "IN"
+  },
+  "PATCHETT_A": {
+    "firstName": "Ann",
+    "middleName": "",
+    "lastName": "Patchett",
+    "countryCode": "US"
+  },
+  "POE_E": {
+    "firstName": "Edgar",
+    "middleName": "Allan",
+    "lastName": "Poe",
+    "countryCode": "US"
+  },
+  "PROULX_A": {
+    "firstName": "Annie",
+    "middleName": "",
+    "lastName": "Proulx",
+    "countryCode": "US"
+  },
+  "PUSHKIN_A": {
+    "firstName": "Alexander",
+    "middleName": "",
+    "lastName": "Pushkin",
+    "countryCode": "RU"
+  },
+  "PYNCHON_T": {
+    "firstName": "Thomas",
+    "middleName": "",
+    "lastName": "Pynchon",
+    "countryCode": "US"
+  },
+  "RAND_A": {
+    "firstName": "Ayn",
+    "middleName": "",
+    "lastName": "Rand",
+    "countryCode": "RU"
+  },
+  "READ_P": {
+    "firstName": "Piers",
+    "middleName": "Paul",
+    "lastName": "Read",
+    "countryCode": "GB"
+  },
+  "ROBINSON_M": {
+    "firstName": "Marilynne",
+    "middleName": "",
+    "lastName": "Robinson",
+    "countryCode": "US"
+  },
+  "ROTH_P": {
+    "firstName": "Philip",
+    "middleName": "",
+    "lastName": "Roth",
+    "countryCode": "US"
+  },
+  "SAGAN_C": {
+    "firstName": "Carl",
+    "middleName": "",
+    "lastName": "Sagan",
+    "countryCode": "US"
+  },
+  "SALINGER_J": {
+    "firstName": "J.",
+    "middleName": "D.",
+    "lastName": "Salinger",
+    "countryCode": "US"
+  },
+  "SARAMAGO_J": {
+    "firstName": "José",
+    "middleName": "",
+    "lastName": "Saramago",
+    "countryCode": "PT"
+  },
+  "SHAKUR_T": {
+    "firstName": "Tupac",
+    "middleName": "",
+    "lastName": "Shakur",
+    "countryCode": "US"
+  },
+  "SHELLEY_M": {
+    "firstName": "Mary",
+    "middleName": "",
+    "lastName": "Shelley",
+    "countryCode": "GB"
+  },
+  "SHIRER_W": {
+    "firstName": "William",
+    "middleName": "L.",
+    "lastName": "Shirer",
+    "countryCode": "US"
+  },
+  "SOLZHENITSYN_A": {
+    "firstName": "Aleksandr",
+    "middleName": "",
+    "lastName": "Solzhenitsyn",
+    "countryCode": "RU"
+  },
+  "STARKELL_D": {
+    "firstName": "Don",
+    "middleName": "",
+    "lastName": "Starkell",
+    "countryCode": "CA"
+  },
+  "STEINBECK_J": {
+    "firstName": "John",
+    "middleName": "",
+    "lastName": "Steinbeck",
+    "countryCode": "US"
+  },
+  "STOKER_B": {
+    "firstName": "Bram",
+    "middleName": "",
+    "lastName": "Stoker",
+    "countryCode": "IE"
+  },
+  "SUN_TZU": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Sun Tzu",
+    "countryCode": "CN"
+  },
+  "TEVIS_W": {
+    "firstName": "Walter",
+    "middleName": "",
+    "lastName": "Tevis",
+    "countryCode": "US"
+  },
+  "TOKARCZUK_O": {
+    "firstName": "Olga",
+    "middleName": "",
+    "lastName": "Tokarczuk",
+    "countryCode": "PL"
+  },
+  "TOLKIEN_J": {
+    "firstName": "J.",
+    "middleName": "R. R.",
+    "lastName": "Tolkien",
+    "countryCode": "ZA"
+  },
+  "TOLSTOY_L": {
+    "firstName": "Leo",
+    "middleName": "",
+    "lastName": "Tolstoy",
+    "countryCode": "RU"
+  },
+  "VONNEGUT_K": {
+    "firstName": "Kurt",
+    "middleName": "",
+    "lastName": "Vonnegut",
+    "countryCode": "US"
+  },
+  "WALLACE_DF": {
+    "firstName": "David",
+    "middleName": "Foster",
+    "lastName": "Wallace",
+    "countryCode": "US"
+  },
+  "WALLACE_DI": {
+    "firstName": "Dillon",
+    "middleName": "",
+    "lastName": "Wallace",
+    "countryCode": "US"
+  },
+  "WAUGH_E": {
+    "firstName": "Evelyn",
+    "middleName": "",
+    "lastName": "Waugh",
+    "countryCode": "GB"
+  },
+  "WELLS_M": {
+    "firstName": "Martha",
+    "middleName": "",
+    "lastName": "Wells",
+    "countryCode": "US"
+  },
+  "WHITE_T": {
+    "firstName": "Timothy",
+    "middleName": "",
+    "lastName": "White",
+    "countryCode": "US"
+  },
+  "WILDE_O": {
+    "firstName": "Oscar",
+    "middleName": "",
+    "lastName": "Wilde",
+    "countryCode": "IE"
+  },
+  "WILLIAMS_J": {
+    "firstName": "John",
+    "middleName": "",
+    "lastName": "Williams",
+    "countryCode": "US"
+  },
+  "WILLIAMS_T": {
+    "firstName": "Tad",
+    "middleName": "",
+    "lastName": "Williams",
+    "countryCode": "US"
+  },
+  "WOLFE_G": {
+    "firstName": "Gene",
+    "middleName": "",
+    "lastName": "Wolfe",
+    "countryCode": "US"
+  },
+  "WOOLF_V": {
+    "firstName": "Virginia",
+    "middleName": "",
+    "lastName": "Woolf",
+    "countryCode": "GB"
+  },
+  "WRIGHT_R": {
+    "firstName": "Richard",
+    "middleName": "",
+    "lastName": "Wright",
+    "countryCode": "US"
+  },
+  "WYNDHAM_J": {
+    "firstName": "John",
+    "middleName": "",
+    "lastName": "Wyndham",
+    "countryCode": "GB"
+  },
+  "YAGISAWA_S": {
+    "firstName": "Satoshi",
+    "middleName": "",
+    "lastName": "Yagisawa",
+    "countryCode": "JP"
+  },
+  "YAHGULANAAS_M": {
+    "firstName": "Michael",
+    "middleName": "Nicoll",
+    "lastName": "Yahgulanaas",
+    "countryCode": "CA"
+  },
+  "YOSHIMURA_A": {
+    "firstName": "Akira",
+    "middleName": "",
+    "lastName": "Yoshimura",
+    "countryCode": "JP"
+  },
+  "YOUNG_R_MCFADDEN_T": {
+    "firstName": "Rusty",
+    "middleName": "",
+    "lastName": "Young",
+    "displayName": "Rusty Young & Thomas McFadden",
+    "countryCode": "AU"
   }
 }

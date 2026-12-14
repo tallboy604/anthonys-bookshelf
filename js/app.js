@@ -23,8 +23,7 @@ const DEFAULT_FILTERS = {
 const SHEET_SCHEMA_SAMPLE = `[
   {
     "title": "Watership Down",
-    "author": "Richard Adams",
-    "authorLastName": "Adams",
+    "authorId": "ADAMS_R",
     "isbn": "",
     "coverId": 6450196,
     "workKey": "/works/OL2096536W",
@@ -331,10 +330,11 @@ function createBookshelfApp() {
       this.loading = true;
       this.loadError = '';
       try {
-        const [booksResponse, authorsResponse, genresResponse] = await Promise.all([
+        const [booksResponse, authorsResponse, genresResponse, countriesResponse] = await Promise.all([
           fetch('./books.json', { cache: 'no-cache' }),
           fetch('./authors.json', { cache: 'no-cache' }).catch(() => null),
-          fetch('./genres.json', { cache: 'no-cache' }).catch(() => null)
+          fetch('./genres.json', { cache: 'no-cache' }).catch(() => null),
+          fetch('./countries.json', { cache: 'no-cache' }).catch(() => null)
         ]);
         if (!booksResponse.ok) {
           throw new Error(`HTTP ${booksResponse.status} while loading books.json`);
@@ -357,7 +357,14 @@ function createBookshelfApp() {
             genresMap = parsedGenres;
           }
         }
-        const normalized = data.map((item, idx) => normalizeBook(item, idx, authorsMap, genresMap));
+        let countriesMap = {};
+        if (countriesResponse && countriesResponse.ok) {
+          const parsedCountries = await countriesResponse.json();
+          if (parsedCountries && typeof parsedCountries === 'object' && !Array.isArray(parsedCountries)) {
+            countriesMap = parsedCountries;
+          }
+        }
+        const normalized = data.map((item, idx) => normalizeBook(item, idx, authorsMap, genresMap, countriesMap));
         const sorted = sortBooksByAuthorAndTitle(normalized);
         this.books = sorted;
         this.enqueueAllCovers(sorted);

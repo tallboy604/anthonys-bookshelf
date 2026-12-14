@@ -2,8 +2,7 @@
   {
     "id": "watership-down-adams-1973",
     "title": "Watership Down",
-    "author": "Richard Adams",
-    "authorLastName": "Adams",
+    "authorId": "ADAMS_R",
     "isbn": "",
     "coverId": 6450196,
     "workKey": "/works/OL2096536W",
@@ -46,8 +45,7 @@
   {
     "id": "watership-down-adams-2010",
     "title": "Watership Down",
-    "author": "Richard Adams",
-    "authorLastName": "Adams",
+    "authorId": "ADAMS_R",
     "isbn": "",
     "coverId": 6450196,
     "workKey": "/works/OL2096536W",
@@ -90,8 +88,7 @@
   {
     "id": "the-epic-of-gilgamesh-anonymous-1960",
     "title": "The Epic of Gilgamesh",
-    "author": "Anonymous",
-    "authorLastName": "Anonymous",
+    "authorId": "ANONYMOUS",
     "isbn": "",
     "coverId": 7383773,
     "workKey": "/works/OL17296922W",
@@ -113,8 +110,7 @@
   {
     "id": "foundation-asimov-1986",
     "title": "Foundation",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 14612610,
     "workKey": "/works/OL46125W",
@@ -142,8 +138,7 @@
   {
     "id": "foundation-and-empire-asimov-1983",
     "title": "Foundation and Empire",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 9300695,
     "workKey": "/works/OL46224W",
@@ -171,8 +166,7 @@
   {
     "id": "foundation-s-edge-asimov-1983",
     "title": "Foundation's Edge",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 6700720,
     "workKey": "/works/OL46302W",
@@ -206,8 +200,7 @@
   {
     "id": "prelude-to-foundation-asimov-1989",
     "title": "Prelude to Foundation",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 12816973,
     "workKey": "/works/OL46172W",
@@ -243,8 +236,7 @@
   {
     "id": "robots-and-empire-asimov-1985",
     "title": "Robots and Empire",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 9302088,
     "workKey": "/works/OL46178W",
@@ -272,8 +264,7 @@
   {
     "id": "second-foundation-asimov-1986",
     "title": "Second Foundation",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 9261324,
     "workKey": "/works/OL46309W",
@@ -301,8 +292,7 @@
   {
     "id": "the-gods-themselves-asimov-1984",
     "title": "The Gods Themselves",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 15138118,
     "workKey": "/works/OL46395W",
@@ -342,8 +332,7 @@
   {
     "id": "the-robots-of-dawn-asimov-1984",
     "title": "The Robots of Dawn",
-    "author": "Isaac Asimov",
-    "authorLastName": "Asimov",
+    "authorId": "ASIMOV_I",
     "isbn": "",
     "coverId": 14372309,
     "workKey": "/works/OL46377W",
@@ -377,8 +366,7 @@
   {
     "id": "the-blind-assassin-atwood-2000",
     "title": "The Blind Assassin",
-    "author": "Margaret Atwood",
-    "authorLastName": "Atwood",
+    "authorId": "ATWOOD_M",
     "isbn": "",
     "coverId": 11041760,
     "workKey": "/works/OL675698W",
@@ -413,8 +401,7 @@
   {
     "id": "meditations-aurelius-2004",
     "title": "Meditations",
-    "author": "Marcus Aurelius",
-    "authorLastName": "Aurelius",
+    "authorId": "AURELIUS_M",
     "isbn": "",
     "coverId": 211529,
     "workKey": "/works/OL1317211W",
@@ -435,8 +422,7 @@
   {
     "id": "emma-austen-2003",
     "title": "Emma",
-    "author": "Jane Austen",
-    "authorLastName": "Austen",
+    "authorId": "AUSTEN_J",
     "isbn": "9780141439587",
     "coverId": 9278312,
     "workKey": "/works/OL66513W",
@@ -457,8 +443,7 @@
   {
     "id": "a-long-way-gone-memoirs-of-a-boy-soldier-beah-2007",
     "title": "A Long Way Gone: Memoirs of a Boy Soldier",
-    "author": "Ishmael Beah",
-    "authorLastName": "Beah",
+    "authorId": "BEAH_I",
     "isbn": "",
     "coverId": 11592698,
     "workKey": "/works/OL8034119W",
@@ -480,8 +465,7 @@
   {
     "id": "2666-bola-o-2009",
     "title": "2666",
-    "author": "Roberto Bolaño",
-    "authorLastName": "Bolaño",
+    "authorId": "BOLANO_R",
     "isbn": "",
     "coverId": 1047310,
     "workKey": "/works/OL712025W",
@@ -515,8 +499,7 @@
   {
     "id": "the-return-bola-o-2010",
     "title": "The Return",
-    "author": "Roberto Bolaño",
-    "authorLastName": "Bolaño",
+    "authorId": "BOLANO_R",
     "isbn": "",
     "coverId": 8241988,
     "workKey": "/works/OL15316413W",
@@ -538,8 +521,7 @@
   {
     "id": "the-savage-detectives-bola-o-2008",
     "title": "The Savage Detectives",
-    "author": "Roberto Bolaño",
-    "authorLastName": "Bolaño",
+    "authorId": "BOLANO_R",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -573,8 +555,7 @@
   {
     "id": "ficciones-borges-1993",
     "title": "Ficciones",
-    "author": "Jorge Luis Borges",
-    "authorLastName": "Borges",
+    "authorId": "BORGES_J",
     "isbn": "",
     "coverId": 10832290,
     "workKey": "/works/OL110971W",
@@ -603,8 +584,7 @@
   {
     "id": "the-case-of-the-baker-street-irregulars-boucher-1986",
     "title": "The Case of the Baker Street Irregulars",
-    "author": "Anthony Boucher",
-    "authorLastName": "Boucher",
+    "authorId": "BOUCHER_A",
     "isbn": "",
     "coverId": 6805320,
     "workKey": "/works/OL15841966W",
@@ -626,8 +606,7 @@
   {
     "id": "a-cook-s-tour-in-search-of-the-perfect-meal-bourdain-2002",
     "title": "A Cook's Tour: In Search of the Perfect Meal",
-    "author": "Anthony Bourdain",
-    "authorLastName": "Bourdain",
+    "authorId": "BOURDAIN_A",
     "isbn": "",
     "coverId": 6805529,
     "workKey": "/works/OL3347993W",
@@ -649,8 +628,7 @@
   {
     "id": "kitchen-confidential-adventures-in-the-culinary-underbelly-bourdain-2007",
     "title": "Kitchen Confidential: Adventures in the Culinary Underbelly",
-    "author": "Anthony Bourdain",
-    "authorLastName": "Bourdain",
+    "authorId": "BOURDAIN_A",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL39182979W",
@@ -680,8 +658,7 @@
   {
     "id": "medium-raw-a-bloody-valentine-to-the-world-of-food-and-the-people-who-cook-bourdain-2010",
     "title": "Medium Raw: A Bloody Valentine to the World of Food and the People Who Cook",
-    "author": "Anthony Bourdain",
-    "authorLastName": "Bourdain",
+    "authorId": "BOURDAIN_A",
     "isbn": "",
     "coverId": 7644738,
     "workKey": "/works/OL17471274W",
@@ -703,8 +680,7 @@
   {
     "id": "get-jiro-bourdain-2012",
     "title": "Get Jiro!",
-    "author": "Anthony Bourdain, Joel Rose & Langdon Foss",
-    "authorLastName": "Bourdain",
+    "authorId": "BOURDAIN_A_ROSE_J_FOSS_L",
     "isbn": "",
     "coverId": 12847381,
     "workKey": "/works/OL16416602W",
@@ -734,8 +710,7 @@
   {
     "id": "anthony-bourdain-s-hungry-ghosts-bourdain-2018",
     "title": "Anthony Bourdain's Hungry Ghosts",
-    "author": "Anthony Bourdain, Joel Rose, et al.",
-    "authorLastName": "Bourdain",
+    "authorId": "BOURDAIN_A_ROSE_J_ET_AL",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL19761184W",
@@ -758,8 +733,7 @@
   {
     "id": "get-jiro-blood-and-sushi-bourdain-2015",
     "title": "Get Jiro! Blood and Sushi",
-    "author": "Anthony Bourdain, Joel Rose, Alé Garza & José Villarrubia",
-    "authorLastName": "Bourdain",
+    "authorId": "BOURDAIN_A_ROSE_J_GARZA_A_VILLARRUBIA_J",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -781,8 +755,7 @@
   {
     "id": "the-martian-chronicles-bradbury-1984",
     "title": "The Martian Chronicles",
-    "author": "Ray Bradbury",
-    "authorLastName": "Bradbury",
+    "authorId": "BRADBURY_R",
     "isbn": "",
     "coverId": 9346537,
     "workKey": "/works/OL103134W",
@@ -811,8 +784,7 @@
   {
     "id": "jane-eyre-bront-2006",
     "title": "Jane Eyre",
-    "author": "Charlotte Brontë",
-    "authorLastName": "Brontë",
+    "authorId": "BRONTE_C",
     "isbn": "",
     "coverId": 8235363,
     "workKey": "/works/OL1095427W",
@@ -834,8 +806,7 @@
   {
     "id": "wuthering-heights-bront-2003",
     "title": "Wuthering Heights",
-    "author": "Emily Brontë",
-    "authorLastName": "Brontë",
+    "authorId": "BRONTE_E",
     "isbn": "",
     "coverId": 12818862,
     "workKey": "/works/OL21177W",
@@ -857,8 +828,7 @@
   {
     "id": "the-good-earth-buck-1994",
     "title": "The Good Earth",
-    "author": "Pearl S. Buck",
-    "authorLastName": "Buck",
+    "authorId": "BUCK_P",
     "isbn": "",
     "coverId": 2626823,
     "workKey": "/works/OL1140109W",
@@ -892,8 +862,7 @@
   {
     "id": "the-master-and-margarita-bulgakov-1996",
     "title": "The Master and Margarita",
-    "author": "Mikhail Bulgakov",
-    "authorLastName": "Bulgakov",
+    "authorId": "BULGAKOV_M",
     "isbn": "",
     "coverId": 15013644,
     "workKey": "/works/OL36999384W",
@@ -916,8 +885,7 @@
   {
     "id": "parable-of-the-sower-butler-2019",
     "title": "Parable of the Sower",
-    "author": "Octavia E. Butler",
-    "authorLastName": "Butler",
+    "authorId": "BUTLER_O",
     "isbn": "",
     "coverId": 10466266,
     "workKey": "/works/OL35623W",
@@ -946,8 +914,7 @@
   {
     "id": "alone-byrd-1938",
     "title": "Alone",
-    "author": "Richard E. Byrd",
-    "authorLastName": "Byrd",
+    "authorId": "BYRD_R",
     "isbn": "",
     "coverId": 811212,
     "workKey": "/works/OL2744599W",
@@ -969,8 +936,7 @@
   {
     "id": "invisible-cities-calvino-1997",
     "title": "Invisible Cities",
-    "author": "Italo Calvino",
-    "authorLastName": "Calvino",
+    "authorId": "CALVINO_I",
     "isbn": "",
     "coverId": 15566011,
     "workKey": "/works/OL39113026W",
@@ -992,8 +958,7 @@
   {
     "id": "the-outsider-camus-2000",
     "title": "The Outsider",
-    "author": "Albert Camus",
-    "authorLastName": "Camus",
+    "authorId": "CAMUS_A",
     "isbn": "",
     "coverId": 15335300,
     "workKey": "/works/OL46723111W",
@@ -1030,8 +995,7 @@
   {
     "id": "the-plague-camus-2000",
     "title": "The Plague",
-    "author": "Albert Camus",
-    "authorLastName": "Camus",
+    "authorId": "CAMUS_A",
     "isbn": "",
     "coverId": 745331,
     "workKey": "/works/OL1230720W",
@@ -1068,8 +1032,7 @@
   {
     "id": "the-plague-the-fall-exile-and-the-kingdom-and-selected-essays-camus-2004",
     "title": "The Plague, The Fall, Exile and the Kingdom, and Selected Essays",
-    "author": "Albert Camus",
-    "authorLastName": "Camus",
+    "authorId": "CAMUS_A",
     "isbn": "",
     "coverId": 745331,
     "workKey": "/works/OL1230720W",
@@ -1106,8 +1069,7 @@
   {
     "id": "in-cold-blood-capote-1994",
     "title": "In Cold Blood",
-    "author": "Truman Capote",
-    "authorLastName": "Capote",
+    "authorId": "CAPOTE_T",
     "isbn": "",
     "coverId": 228066,
     "workKey": "/works/OL1992198W",
@@ -1136,8 +1098,7 @@
   {
     "id": "gangster-carcaterra-2001",
     "title": "Gangster",
-    "author": "Lorenzo Carcaterra",
-    "authorLastName": "Carcaterra",
+    "authorId": "CARCATERRA_L",
     "isbn": "",
     "coverId": 209334,
     "workKey": "/works/OL1748420W",
@@ -1167,8 +1128,7 @@
   {
     "id": "life-and-death-in-shanghai-cheng-1987",
     "title": "Life and Death in Shanghai",
-    "author": "Nien Cheng",
-    "authorLastName": "Cheng",
+    "authorId": "CHENG_N",
     "isbn": "",
     "coverId": 94533,
     "workKey": "/works/OL2139457W",
@@ -1190,8 +1150,7 @@
   {
     "id": "and-then-there-were-none-christie-2011",
     "title": "And Then There Were None",
-    "author": "Agatha Christie",
-    "authorLastName": "Christie",
+    "authorId": "CHRISTIE_A",
     "isbn": "",
     "coverId": 11172296,
     "workKey": "/works/OL471565W",
@@ -1213,8 +1172,7 @@
   {
     "id": "rendezvous-with-rama-clarke-1974",
     "title": "Rendezvous with Rama",
-    "author": "Arthur C. Clarke",
-    "authorLastName": "Clarke",
+    "authorId": "CLARKE_A",
     "isbn": "",
     "coverId": 13472608,
     "workKey": "/works/OL17417W",
@@ -1266,8 +1224,7 @@
   {
     "id": "gai-jin-clavell-1994",
     "title": "Gai-Jin",
-    "author": "James Clavell",
-    "authorLastName": "Clavell",
+    "authorId": "CLAVELL_J",
     "isbn": "",
     "coverId": 280532,
     "workKey": "/works/OL2918757W",
@@ -1289,8 +1246,7 @@
   {
     "id": "king-rat-clavell-1983",
     "title": "King Rat",
-    "author": "James Clavell",
-    "authorLastName": "Clavell",
+    "authorId": "CLAVELL_J",
     "isbn": "",
     "coverId": 13268339,
     "workKey": "/works/OL2918736W",
@@ -1312,8 +1268,7 @@
   {
     "id": "noble-house-clavell-1981",
     "title": "Noble House",
-    "author": "James Clavell",
-    "authorLastName": "Clavell",
+    "authorId": "CLAVELL_J",
     "isbn": "",
     "coverId": 4364176,
     "workKey": "/works/OL15649560W",
@@ -1335,8 +1290,7 @@
   {
     "id": "sh-gun-clavell-1986",
     "title": "Shōgun",
-    "author": "James Clavell",
-    "authorLastName": "Clavell",
+    "authorId": "CLAVELL_J",
     "isbn": "",
     "coverId": 2394441,
     "workKey": "/works/OL2918756W",
@@ -1358,8 +1312,7 @@
   {
     "id": "tai-pan-clavell-1986",
     "title": "Tai-Pan",
-    "author": "James Clavell",
-    "authorLastName": "Clavell",
+    "authorId": "CLAVELL_J",
     "isbn": "",
     "coverId": 1004316,
     "workKey": "/works/OL2918760W",
@@ -1381,8 +1334,7 @@
   {
     "id": "whirlwind-clavell-1987",
     "title": "Whirlwind",
-    "author": "James Clavell",
-    "authorLastName": "Clavell",
+    "authorId": "CLAVELL_J",
     "isbn": "",
     "coverId": 6657272,
     "workKey": "/works/OL2918754W",
@@ -1404,8 +1356,7 @@
   {
     "id": "the-portable-conrad-conrad-1976",
     "title": "The Portable Conrad",
-    "author": "Joseph Conrad",
-    "authorLastName": "Conrad",
+    "authorId": "CONRAD_J",
     "isbn": "",
     "coverId": 95958,
     "workKey": "/works/OL39021W",
@@ -1435,8 +1386,7 @@
   {
     "id": "jpod-coupland-2006",
     "title": "jPod",
-    "author": "Douglas Coupland",
-    "authorLastName": "Coupland",
+    "authorId": "COUPLAND_D",
     "isbn": "",
     "coverId": 877209,
     "workKey": "/works/OL14854122W",
@@ -1458,8 +1408,7 @@
   {
     "id": "life-after-god-coupland-1994",
     "title": "Life After God",
-    "author": "Douglas Coupland",
-    "authorLastName": "Coupland",
+    "authorId": "COUPLAND_D",
     "isbn": "",
     "coverId": 409389,
     "workKey": "/works/OL14854129W",
@@ -1481,8 +1430,7 @@
   {
     "id": "microserfs-coupland-1995",
     "title": "Microserfs",
-    "author": "Douglas Coupland",
-    "authorLastName": "Coupland",
+    "authorId": "COUPLAND_D",
     "isbn": "",
     "coverId": 7446224,
     "workKey": "/works/OL14854130W",
@@ -1504,8 +1452,7 @@
   {
     "id": "a-case-of-need-crichton-1969",
     "title": "A Case of Need",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 12369402,
     "workKey": "/works/OL46903W",
@@ -1534,8 +1481,7 @@
   {
     "id": "airframe-crichton-1997",
     "title": "Airframe",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 9253423,
     "workKey": "/works/OL46900W",
@@ -1556,8 +1502,7 @@
   {
     "id": "congo-crichton-1981",
     "title": "Congo",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 10653144,
     "workKey": "/works/OL46913W",
@@ -1579,8 +1524,7 @@
   {
     "id": "eaters-of-the-dead-crichton-1988",
     "title": "Eaters of the Dead",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 12640575,
     "workKey": "/works/OL46873W",
@@ -1602,8 +1546,7 @@
   {
     "id": "jurassic-park-crichton-1991",
     "title": "Jurassic Park",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 12882940,
     "workKey": "/works/OL46881W",
@@ -1625,8 +1568,7 @@
   {
     "id": "next-crichton-2007",
     "title": "Next",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 10657368,
     "workKey": "/works/OL46904W",
@@ -1648,8 +1590,7 @@
   {
     "id": "prey-crichton-2003",
     "title": "Prey",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 10984324,
     "workKey": "/works/OL46883W",
@@ -1671,8 +1612,7 @@
   {
     "id": "rising-sun-crichton-1992",
     "title": "Rising Sun",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 10657212,
     "workKey": "/works/OL46887W",
@@ -1702,8 +1642,7 @@
   {
     "id": "sphere-crichton-1993",
     "title": "Sphere",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 9254423,
     "workKey": "/works/OL46917W",
@@ -1725,8 +1664,7 @@
   {
     "id": "state-of-fear-crichton-2005",
     "title": "State of Fear",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 8393255,
     "workKey": "/works/OL46914W",
@@ -1747,8 +1685,7 @@
   {
     "id": "the-andromeda-strain-crichton-1970",
     "title": "The Andromeda Strain",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 9330577,
     "workKey": "/works/OL46909W",
@@ -1770,8 +1707,7 @@
   {
     "id": "the-great-train-robbery-crichton-1976",
     "title": "The Great Train Robbery",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 9311829,
     "workKey": "/works/OL46905W",
@@ -1793,8 +1729,7 @@
   {
     "id": "the-lost-world-crichton-1996",
     "title": "The Lost World",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 10656102,
     "workKey": "/works/OL46876W",
@@ -1816,8 +1751,7 @@
   {
     "id": "the-terminal-man-crichton-1973",
     "title": "The Terminal Man",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 9311837,
     "workKey": "/works/OL46875W",
@@ -1839,8 +1773,7 @@
   {
     "id": "timeline-crichton-2000",
     "title": "Timeline",
-    "author": "Michael Crichton",
-    "authorLastName": "Crichton",
+    "authorId": "CRICHTON_M",
     "isbn": "",
     "coverId": 12451613,
     "workKey": "/works/OL46884W",
@@ -1862,8 +1795,7 @@
   {
     "id": "the-hours-cunningham-2000",
     "title": "The Hours",
-    "author": "Michael Cunningham",
-    "authorLastName": "Cunningham",
+    "authorId": "CUNNINGHAM_M",
     "isbn": "",
     "coverId": 223032,
     "workKey": "/works/OL30838W",
@@ -1897,8 +1829,7 @@
   {
     "id": "cosmopolis-delillo-2004",
     "title": "Cosmopolis",
-    "author": "Don DeLillo",
-    "authorLastName": "DeLillo",
+    "authorId": "DELILLO_D",
     "isbn": "",
     "coverId": 473372,
     "workKey": "/works/OL1921194W",
@@ -1920,8 +1851,7 @@
   {
     "id": "libra-delillo-1989",
     "title": "Libra",
-    "author": "Don DeLillo",
-    "authorLastName": "DeLillo",
+    "authorId": "DELILLO_D",
     "isbn": "",
     "coverId": 4081765,
     "workKey": "/works/OL1921198W",
@@ -1956,8 +1886,7 @@
   {
     "id": "white-noise-delillo-2009",
     "title": "White Noise",
-    "author": "Don DeLillo",
-    "authorLastName": "DeLillo",
+    "authorId": "DELILLO_D",
     "isbn": "",
     "coverId": 94015,
     "workKey": "/works/OL1921196W",
@@ -1986,8 +1915,7 @@
   {
     "id": "the-sisters-brothers-dewitt-2011",
     "title": "The Sisters Brothers",
-    "author": "Patrick deWitt",
-    "authorLastName": "deWitt",
+    "authorId": "DEWITT_P",
     "isbn": "",
     "coverId": 7438807,
     "workKey": "/works/OL16190670W",
@@ -2028,8 +1956,7 @@
   {
     "id": "ubik-dick-2012",
     "title": "Ubik",
-    "author": "Philip K. Dick",
-    "authorLastName": "Dick",
+    "authorId": "DICK_P",
     "isbn": "",
     "coverId": 5018327,
     "workKey": "/works/OL2172454W",
@@ -2050,8 +1977,7 @@
   {
     "id": "great-expectations-dickens-2003",
     "title": "Great Expectations",
-    "author": "Charles Dickens",
-    "authorLastName": "Dickens",
+    "authorId": "DICKENS_C",
     "isbn": "",
     "coverId": 13322313,
     "workKey": "/works/OL8721462W",
@@ -2073,8 +1999,7 @@
   {
     "id": "all-the-light-we-cannot-see-doerr-2014",
     "title": "All the Light We Cannot See",
-    "author": "Anthony Doerr",
-    "authorLastName": "Doerr",
+    "authorId": "DOERR_A",
     "isbn": "",
     "coverId": 14559680,
     "workKey": "/works/OL16821606W",
@@ -2108,8 +2033,7 @@
   {
     "id": "cloud-cuckoo-land-doerr-2021",
     "title": "Cloud Cuckoo Land",
-    "author": "Anthony Doerr",
-    "authorLastName": "Doerr",
+    "authorId": "DOERR_A",
     "isbn": "",
     "coverId": 13253465,
     "workKey": "/works/OL24164954W",
@@ -2138,8 +2062,7 @@
   {
     "id": "crime-and-punishment-dostoevsky-2000",
     "title": "Crime and Punishment",
-    "author": "Fyodor Dostoevsky",
-    "authorLastName": "Dostoevsky",
+    "authorId": "DOSTOEVSKY_F",
     "isbn": "",
     "coverId": 15183762,
     "workKey": "/works/OL45018229W",
@@ -2169,8 +2092,7 @@
   {
     "id": "devils-demons-the-possessed-dostoevsky-2008",
     "title": "Devils (Demons / The Possessed)",
-    "author": "Fyodor Dostoevsky",
-    "authorLastName": "Dostoevsky",
+    "authorId": "DOSTOEVSKY_F",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL25829976W",
@@ -2192,8 +2114,7 @@
   {
     "id": "notes-from-underground-dostoevsky-2015",
     "title": "Notes from Underground",
-    "author": "Fyodor Dostoevsky",
-    "authorLastName": "Dostoevsky",
+    "authorId": "DOSTOEVSKY_F",
     "isbn": "",
     "coverId": 6908257,
     "workKey": "/works/OL166934W",
@@ -2215,8 +2136,7 @@
   {
     "id": "the-brothers-karamazov-dostoevsky-2007",
     "title": "The Brothers Karamazov",
-    "author": "Fyodor Dostoevsky",
-    "authorLastName": "Dostoevsky",
+    "authorId": "DOSTOEVSKY_F",
     "isbn": "",
     "coverId": 11263774,
     "workKey": "/works/OL24600223W",
@@ -2238,8 +2158,7 @@
   {
     "id": "the-house-of-the-dead-the-gambler-dostoevsky-2010",
     "title": "The House of the Dead / The Gambler",
-    "author": "Fyodor Dostoevsky",
-    "authorLastName": "Dostoevsky",
+    "authorId": "DOSTOEVSKY_F",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -2261,8 +2180,7 @@
   {
     "id": "the-idiot-dostoevsky-2004",
     "title": "The Idiot",
-    "author": "Fyodor Dostoevsky",
-    "authorLastName": "Dostoevsky",
+    "authorId": "DOSTOEVSKY_F",
     "isbn": "",
     "coverId": 10249475,
     "workKey": "/works/OL20906897W",
@@ -2284,8 +2202,7 @@
   {
     "id": "the-complete-sherlock-holmes-doyle-2003",
     "title": "The Complete Sherlock Holmes",
-    "author": "Arthur Conan Doyle",
-    "authorLastName": "Doyle",
+    "authorId": "DOYLE_A",
     "isbn": "",
     "coverId": 12501284,
     "workKey": "/works/OL262554W",
@@ -2307,8 +2224,7 @@
   {
     "id": "the-hound-of-the-baskervilles-doyle-1998",
     "title": "The Hound of the Baskervilles",
-    "author": "Arthur Conan Doyle",
-    "authorLastName": "Doyle",
+    "authorId": "DOYLE_A",
     "isbn": "",
     "coverId": 8063264,
     "workKey": "/works/OL262454W",
@@ -2330,8 +2246,7 @@
   {
     "id": "salt-and-ashes-drobnies-2019",
     "title": "Salt and Ashes",
-    "author": "Adrienne Drobnies",
-    "authorLastName": "Drobnies",
+    "authorId": "DROBNIES_A",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -2359,8 +2274,7 @@
   {
     "id": "middlemarch-eliot-1998",
     "title": "Middlemarch",
-    "author": "George Eliot",
-    "authorLastName": "Eliot",
+    "authorId": "ELIOT_G",
     "isbn": "",
     "coverId": 252882,
     "workKey": "/works/OL20867W",
@@ -2382,8 +2296,7 @@
   {
     "id": "silence-end-2016",
     "title": "Silence",
-    "author": "Shūsaku Endō",
-    "authorLastName": "Endō",
+    "authorId": "ENDO_S",
     "isbn": "",
     "coverId": 6601656,
     "workKey": "/works/OL15391655W",
@@ -2412,8 +2325,7 @@
   {
     "id": "as-i-lay-dying-faulkner-1990",
     "title": "As I Lay Dying",
-    "author": "William Faulkner",
-    "authorLastName": "Faulkner",
+    "authorId": "FAULKNER_W",
     "isbn": "",
     "coverId": 9327716,
     "workKey": "/works/OL82929W",
@@ -2450,8 +2362,7 @@
   {
     "id": "the-sound-and-the-fury-faulkner-2014",
     "title": "The Sound and the Fury",
-    "author": "William Faulkner",
-    "authorLastName": "Faulkner",
+    "authorId": "FAULKNER_W",
     "isbn": "",
     "coverId": 8292212,
     "workKey": "/works/OL82870W",
@@ -2480,8 +2391,7 @@
   {
     "id": "barbarian-days-a-surfing-life-finnegan-2016",
     "title": "Barbarian Days: A Surfing Life",
-    "author": "William Finnegan",
-    "authorLastName": "Finnegan",
+    "authorId": "FINNEGAN_W",
     "isbn": "",
     "coverId": 7901808,
     "workKey": "/works/OL17625868W",
@@ -2519,8 +2429,7 @@
   {
     "id": "the-great-gatsby-fitzgerald-2000",
     "title": "The Great Gatsby",
-    "author": "F. Scott Fitzgerald",
-    "authorLastName": "Fitzgerald",
+    "authorId": "FITZGERALD_F",
     "isbn": "",
     "coverId": 10590366,
     "workKey": "/works/OL468431W",
@@ -2550,8 +2459,7 @@
   {
     "id": "casino-royale-fleming-2012",
     "title": "Casino Royale",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 5540820,
     "workKey": "/works/OL85753W",
@@ -2573,8 +2481,7 @@
   {
     "id": "diamonds-are-forever-fleming-2012",
     "title": "Diamonds Are Forever",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 5540817,
     "workKey": "/works/OL85747W",
@@ -2596,8 +2503,7 @@
   {
     "id": "doctor-no-fleming-2012",
     "title": "Doctor No",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 6491664,
     "workKey": "/works/OL85736W",
@@ -2619,8 +2525,7 @@
   {
     "id": "for-your-eyes-only-fleming-2012",
     "title": "For Your Eyes Only",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109569,
     "workKey": "/works/OL85748W",
@@ -2642,8 +2547,7 @@
   {
     "id": "from-russia-with-love-fleming-2012",
     "title": "From Russia, with Love",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109458,
     "workKey": "/works/OL85732W",
@@ -2665,8 +2569,7 @@
   {
     "id": "goldfinger-fleming-2012",
     "title": "Goldfinger",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109454,
     "workKey": "/works/OL85750W",
@@ -2688,8 +2591,7 @@
   {
     "id": "live-and-let-die-fleming-2012",
     "title": "Live and Let Die",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109570,
     "workKey": "/works/OL85746W",
@@ -2711,8 +2613,7 @@
   {
     "id": "moonraker-fleming-2012",
     "title": "Moonraker",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 6593911,
     "workKey": "/works/OL85743W",
@@ -2734,8 +2635,7 @@
   {
     "id": "octopussy-and-the-living-daylights-fleming-2012",
     "title": "Octopussy and The Living Daylights",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 7911833,
     "workKey": "/works/OL85739W",
@@ -2757,8 +2657,7 @@
   {
     "id": "on-her-majesty-s-secret-service-fleming-2012",
     "title": "On Her Majesty's Secret Service",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109572,
     "workKey": "/works/OL85744W",
@@ -2780,8 +2679,7 @@
   {
     "id": "the-man-with-the-golden-gun-fleming-2012",
     "title": "The Man with the Golden Gun",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109575,
     "workKey": "/works/OL85741W",
@@ -2803,8 +2701,7 @@
   {
     "id": "the-spy-who-loved-me-fleming-2012",
     "title": "The Spy Who Loved Me",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109573,
     "workKey": "/works/OL85742W",
@@ -2826,8 +2723,7 @@
   {
     "id": "thunderball-fleming-2012",
     "title": "Thunderball",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 109571,
     "workKey": "/works/OL85745W",
@@ -2849,8 +2745,7 @@
   {
     "id": "you-only-live-twice-fleming-2012",
     "title": "You Only Live Twice",
-    "author": "Ian Fleming",
-    "authorLastName": "Fleming",
+    "authorId": "FLEMING_I",
     "isbn": "",
     "coverId": 14076122,
     "workKey": "/works/OL267791W",
@@ -2872,8 +2767,7 @@
   {
     "id": "the-pillars-of-the-earth-follett-1990",
     "title": "The Pillars of the Earth",
-    "author": "Ken Follett",
-    "authorLastName": "Follett",
+    "authorId": "FOLLETT_K",
     "isbn": "",
     "coverId": 9269909,
     "workKey": "/works/OL1914022W",
@@ -2894,8 +2788,7 @@
   {
     "id": "the-magus-fowles-2004",
     "title": "The Magus",
-    "author": "John Fowles",
-    "authorLastName": "Fowles",
+    "authorId": "FOWLES_J",
     "isbn": "",
     "coverId": 5424278,
     "workKey": "/works/OL15028W",
@@ -2917,8 +2810,7 @@
   {
     "id": "man-s-search-for-meaning-frankl-2006",
     "title": "Man's Search for Meaning",
-    "author": "Viktor E. Frankl",
-    "authorLastName": "Frankl",
+    "authorId": "FRANKL_V",
     "isbn": "",
     "coverId": 11203708,
     "workKey": "/works/OL24557376W",
@@ -2948,8 +2840,7 @@
   {
     "id": "the-penguin-book-of-the-modern-american-short-story-freeman-2021",
     "title": "The Penguin Book of the Modern American Short Story",
-    "author": "John Freeman (ed.)",
-    "authorLastName": "Freeman",
+    "authorId": "FREEMAN_J",
     "isbn": "",
     "coverId": 13195993,
     "workKey": "/works/OL25764501W",
@@ -2971,8 +2862,7 @@
   {
     "id": "one-hundred-years-of-solitude-garc-a-m-rquez-2006",
     "title": "One Hundred Years of Solitude",
-    "author": "Gabriel García Márquez",
-    "authorLastName": "García Márquez",
+    "authorId": "GARCIA_MARQUEZ_G",
     "isbn": "",
     "coverId": 15332241,
     "workKey": "/works/OL43108828W",
@@ -3006,8 +2896,7 @@
   {
     "id": "the-autumn-of-the-patriarch-garc-a-m-rquez-2006",
     "title": "The Autumn of the Patriarch",
-    "author": "Gabriel García Márquez",
-    "authorLastName": "García Márquez",
+    "authorId": "GARCIA_MARQUEZ_G",
     "isbn": "",
     "coverId": 15114341,
     "workKey": "/works/OL34652146W",
@@ -3037,8 +2926,7 @@
   {
     "id": "the-beach-garland-1998",
     "title": "The Beach",
-    "author": "Alex Garland",
-    "authorLastName": "Garland",
+    "authorId": "GARLAND_A",
     "isbn": "",
     "coverId": 2912802,
     "workKey": "/works/OL1925478W",
@@ -3067,8 +2955,7 @@
   {
     "id": "lord-of-the-flies-golding-1999",
     "title": "Lord of the Flies",
-    "author": "William Golding",
-    "authorLastName": "Golding",
+    "authorId": "GOLDING_W",
     "isbn": "",
     "coverId": 8684447,
     "workKey": "/works/OL455327W",
@@ -3097,8 +2984,7 @@
   {
     "id": "desertion-gurnah-2022",
     "title": "Desertion",
-    "author": "Abdulrazak Gurnah",
-    "authorLastName": "Gurnah",
+    "authorId": "GURNAH_A",
     "isbn": "",
     "coverId": 226965,
     "workKey": "/works/OL3958402W",
@@ -3127,8 +3013,7 @@
   {
     "id": "the-darkest-dark-hadfield-2016",
     "title": "The Darkest Dark",
-    "author": "Chris Hadfield",
-    "authorLastName": "Hadfield",
+    "authorId": "HADFIELD_C",
     "isbn": "",
     "coverId": 8784072,
     "workKey": "/works/OL20132773W",
@@ -3156,8 +3041,7 @@
   {
     "id": "abyss-the-cuban-missile-crisis-1962-hastings-2022",
     "title": "Abyss: The Cuban Missile Crisis 1962",
-    "author": "Max Hastings",
-    "authorLastName": "Hastings",
+    "authorId": "HASTINGS_M",
     "isbn": "",
     "coverId": 12993546,
     "workKey": "/works/OL27642539W",
@@ -3179,8 +3063,7 @@
   {
     "id": "brief-answers-to-the-big-questions-hawking-2018",
     "title": "Brief Answers to the Big Questions",
-    "author": "Stephen Hawking",
-    "authorLastName": "Hawking",
+    "authorId": "HAWKING_S",
     "isbn": "",
     "coverId": 8815165,
     "workKey": "/works/OL19552275W",
@@ -3202,8 +3085,7 @@
   {
     "id": "stranger-in-a-strange-land-heinlein-1991",
     "title": "Stranger in a Strange Land",
-    "author": "Robert A. Heinlein",
-    "authorLastName": "Heinlein",
+    "authorId": "HEINLEIN_R",
     "isbn": "",
     "coverId": 14630668,
     "workKey": "/works/OL59688W",
@@ -3231,8 +3113,7 @@
   {
     "id": "a-farewell-to-arms-hemingway-2014",
     "title": "A Farewell to Arms",
-    "author": "Ernest Hemingway",
-    "authorLastName": "Hemingway",
+    "authorId": "HEMINGWAY_E",
     "isbn": "",
     "coverId": 7226599,
     "workKey": "/works/OL63072W",
@@ -3261,8 +3142,7 @@
   {
     "id": "a-moveable-feast-hemingway-2000",
     "title": "A Moveable Feast",
-    "author": "Ernest Hemingway",
-    "authorLastName": "Hemingway",
+    "authorId": "HEMINGWAY_E",
     "isbn": "",
     "coverId": 7268728,
     "workKey": "/works/OL63064W",
@@ -3292,8 +3172,7 @@
   {
     "id": "the-complete-short-stories-of-ernest-hemingway-hemingway-1998",
     "title": "The Complete Short Stories of Ernest Hemingway",
-    "author": "Ernest Hemingway",
-    "authorLastName": "Hemingway",
+    "authorId": "HEMINGWAY_E",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -3330,8 +3209,7 @@
   {
     "id": "the-old-man-and-the-sea-hemingway-1995",
     "title": "The Old Man and the Sea",
-    "author": "Ernest Hemingway",
-    "authorLastName": "Hemingway",
+    "authorId": "HEMINGWAY_E",
     "isbn": "",
     "coverId": 463307,
     "workKey": "/works/OL63073W",
@@ -3381,8 +3259,7 @@
   {
     "id": "the-sun-also-rises-hemingway-2006",
     "title": "The Sun Also Rises",
-    "author": "Ernest Hemingway",
-    "authorLastName": "Hemingway",
+    "authorId": "HEMINGWAY_E",
     "isbn": "",
     "coverId": 78741,
     "workKey": "/works/OL62979W",
@@ -3411,8 +3288,7 @@
   {
     "id": "dune-herbert-1972",
     "title": "Dune",
-    "author": "Frank Herbert",
-    "authorLastName": "Herbert",
+    "authorId": "HERBERT_F",
     "isbn": "",
     "coverId": 11481354,
     "workKey": "/works/OL893414W",
@@ -3446,8 +3322,7 @@
   {
     "id": "the-histories-herodotus-2003",
     "title": "The Histories",
-    "author": "Herodotus",
-    "authorLastName": "Herodotus",
+    "authorId": "HERODOTUS",
     "isbn": "",
     "coverId": 6909537,
     "workKey": "/works/OL15678067W",
@@ -3469,8 +3344,7 @@
   {
     "id": "narziss-and-goldmund-hesse-1971",
     "title": "Narziss and Goldmund",
-    "author": "Hermann Hesse",
-    "authorLastName": "Hesse",
+    "authorId": "HESSE_H",
     "isbn": "",
     "coverId": 6870449,
     "workKey": "/works/OL873015W",
@@ -3498,8 +3372,7 @@
   {
     "id": "peter-camenzind-hesse-1973",
     "title": "Peter Camenzind",
-    "author": "Hermann Hesse",
-    "authorLastName": "Hesse",
+    "authorId": "HESSE_H",
     "isbn": "",
     "coverId": 1016495,
     "workKey": "/works/OL872903W",
@@ -3534,8 +3407,7 @@
   {
     "id": "siddhartha-hesse-1981",
     "title": "Siddhartha",
-    "author": "Hermann Hesse",
-    "authorLastName": "Hesse",
+    "authorId": "HESSE_H",
     "isbn": "",
     "coverId": 6562535,
     "workKey": "/works/OL872932W",
@@ -3571,8 +3443,7 @@
   {
     "id": "steppenwolf-hesse-1965",
     "title": "Steppenwolf",
-    "author": "Hermann Hesse",
-    "authorLastName": "Hesse",
+    "authorId": "HESSE_H",
     "isbn": "",
     "coverId": 3221083,
     "workKey": "/works/OL872773W",
@@ -3601,8 +3472,7 @@
   {
     "id": "the-journey-to-the-east-hesse-1972",
     "title": "The Journey to the East",
-    "author": "Hermann Hesse",
-    "authorLastName": "Hesse",
+    "authorId": "HESSE_H",
     "isbn": "",
     "coverId": 13643770,
     "workKey": "/works/OL27785181W",
@@ -3631,8 +3501,7 @@
   {
     "id": "the-sockeye-mother-hetxw-ms-gyetxw-brett-d-huson-2017",
     "title": "The Sockeye Mother",
-    "author": "Hetxw'ms Gyetxw (Brett D. Huson)",
-    "authorLastName": "Hetxw'ms Gyetxw (Brett D. Huson)",
+    "authorId": "HUSON_B",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -3661,8 +3530,7 @@
   {
     "id": "the-odyssey-homer-2003",
     "title": "The Odyssey",
-    "author": "Homer",
-    "authorLastName": "Homer",
+    "authorId": "HOMER",
     "isbn": "",
     "coverId": 12474938,
     "workKey": "/works/OL26446888W",
@@ -3684,8 +3552,7 @@
   {
     "id": "the-odyssey-homer-2016",
     "title": "The Odyssey",
-    "author": "Homer",
-    "authorLastName": "Homer",
+    "authorId": "HOMER",
     "isbn": "",
     "coverId": 12474938,
     "workKey": "/works/OL26446888W",
@@ -3716,8 +3583,7 @@
   {
     "id": "a-thousand-splendid-suns-hosseini-2007",
     "title": "A Thousand Splendid Suns",
-    "author": "Khaled Hosseini",
-    "authorLastName": "Hosseini",
+    "authorId": "HOSSEINI_K",
     "isbn": "",
     "coverId": 8579790,
     "workKey": "/works/OL5782000W",
@@ -3745,8 +3611,7 @@
   {
     "id": "vlad-the-last-confession-humphreys-2009",
     "title": "Vlad: The Last Confession",
-    "author": "C. C. Humphreys",
-    "authorLastName": "Humphreys",
+    "authorId": "HUMPHREYS_C",
     "isbn": "",
     "coverId": 7966241,
     "workKey": "/works/OL16212362W",
@@ -3768,8 +3633,7 @@
   {
     "id": "brave-new-world-huxley-2006",
     "title": "Brave New World",
-    "author": "Aldous Huxley",
-    "authorLastName": "Huxley",
+    "authorId": "HUXLEY_A",
     "isbn": "",
     "coverId": 8231823,
     "workKey": "/works/OL64365W",
@@ -3791,8 +3655,7 @@
   {
     "id": "klara-and-the-sun-ishiguro-2021",
     "title": "Klara and the Sun",
-    "author": "Kazuo Ishiguro",
-    "authorLastName": "Ishiguro",
+    "authorId": "ISHIGURO_K",
     "isbn": "",
     "coverId": 10648686,
     "workKey": "/works/OL20883297W",
@@ -3827,8 +3690,7 @@
   {
     "id": "never-let-me-go-ishiguro-2006",
     "title": "Never Let Me Go",
-    "author": "Kazuo Ishiguro",
-    "authorLastName": "Ishiguro",
+    "authorId": "ISHIGURO_K",
     "isbn": "",
     "coverId": 1047334,
     "workKey": "/works/OL59038W",
@@ -3871,8 +3733,7 @@
   {
     "id": "jesus-son-johnson-2009",
     "title": "Jesus' Son",
-    "author": "Denis Johnson",
-    "authorLastName": "Johnson",
+    "authorId": "JOHNSON_D",
     "isbn": "",
     "coverId": 42596,
     "workKey": "/works/OL545418W",
@@ -3894,8 +3755,7 @@
   {
     "id": "train-dreams-johnson-2012",
     "title": "Train Dreams",
-    "author": "Denis Johnson",
-    "authorLastName": "Johnson",
+    "authorId": "JOHNSON_D",
     "isbn": "",
     "coverId": 7079698,
     "workKey": "/works/OL15916948W",
@@ -3933,8 +3793,7 @@
   {
     "id": "tree-of-smoke-johnson-2008",
     "title": "Tree of Smoke",
-    "author": "Denis Johnson",
-    "authorLastName": "Johnson",
+    "authorId": "JOHNSON_D",
     "isbn": "",
     "coverId": 1188480,
     "workKey": "/works/OL545415W",
@@ -3969,8 +3828,7 @@
   {
     "id": "a-portrait-of-the-artist-as-a-young-man-joyce-1964",
     "title": "A Portrait of the Artist as a Young Man",
-    "author": "James Joyce",
-    "authorLastName": "Joyce",
+    "authorId": "JOYCE_J",
     "isbn": "",
     "coverId": 9328410,
     "workKey": "/works/OL86343W",
@@ -3993,8 +3851,7 @@
   {
     "id": "dubliners-joyce-1991",
     "title": "Dubliners",
-    "author": "James Joyce",
-    "authorLastName": "Joyce",
+    "authorId": "JOYCE_J",
     "isbn": "",
     "coverId": 8216412,
     "workKey": "/works/OL86320W",
@@ -4016,8 +3873,7 @@
   {
     "id": "dubliners-joyce-1969",
     "title": "Dubliners",
-    "author": "James Joyce",
-    "authorLastName": "Joyce",
+    "authorId": "JOYCE_J",
     "isbn": "",
     "coverId": 8216412,
     "workKey": "/works/OL86320W",
@@ -4040,8 +3896,7 @@
   {
     "id": "finnegans-wake-joyce-1976",
     "title": "Finnegans Wake",
-    "author": "James Joyce",
-    "authorLastName": "Joyce",
+    "authorId": "JOYCE_J",
     "isbn": "",
     "coverId": 6609259,
     "workKey": "/works/OL86319W",
@@ -4063,8 +3918,7 @@
   {
     "id": "ulysses-joyce-1986",
     "title": "Ulysses",
-    "author": "James Joyce",
-    "authorLastName": "Joyce",
+    "authorId": "JOYCE_J",
     "isbn": "",
     "coverId": 13136548,
     "workKey": "/works/OL86318W",
@@ -4086,8 +3940,7 @@
   {
     "id": "metamorphosis-and-other-stories-kafka-2005",
     "title": "Metamorphosis and Other Stories",
-    "author": "Franz Kafka",
-    "authorLastName": "Kafka",
+    "authorId": "KAFKA_F",
     "isbn": "",
     "coverId": 6889547,
     "workKey": "/works/OL15176533W",
@@ -4117,8 +3970,7 @@
   {
     "id": "the-castle-kafka-2000",
     "title": "The Castle",
-    "author": "Franz Kafka",
-    "authorLastName": "Kafka",
+    "authorId": "KAFKA_F",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL29274029W",
@@ -4140,8 +3992,7 @@
   {
     "id": "the-trial-kafka-1999",
     "title": "The Trial",
-    "author": "Franz Kafka",
-    "authorLastName": "Kafka",
+    "authorId": "KAFKA_F",
     "isbn": "",
     "coverId": 14910748,
     "workKey": "/works/OL43043884W",
@@ -4163,8 +4014,7 @@
   {
     "id": "snow-country-kawabata-1996",
     "title": "Snow Country",
-    "author": "Yasunari Kawabata",
-    "authorLastName": "Kawabata",
+    "authorId": "KAWABATA_Y",
     "isbn": "9780679761044",
     "coverId": 15245369,
     "workKey": "/works/OL39085105W",
@@ -4193,8 +4043,7 @@
   {
     "id": "flowers-for-algernon-keyes-2005",
     "title": "Flowers for Algernon",
-    "author": "Daniel Keyes",
-    "authorLastName": "Keyes",
+    "authorId": "KEYES_D",
     "isbn": "",
     "coverId": 12947700,
     "workKey": "/works/OL515754W",
@@ -4229,8 +4078,7 @@
   {
     "id": "the-minds-of-billy-milligan-keyes-1982",
     "title": "The Minds of Billy Milligan",
-    "author": "Daniel Keyes",
-    "authorLastName": "Keyes",
+    "authorId": "KEYES_D",
     "isbn": "",
     "coverId": 368768,
     "workKey": "/works/OL515765W",
@@ -4266,8 +4114,7 @@
   {
     "id": "the-stand-king-1990",
     "title": "The Stand",
-    "author": "Stephen King",
-    "authorLastName": "King",
+    "authorId": "KING_S",
     "isbn": "",
     "coverId": 9255992,
     "workKey": "/works/OL81618W",
@@ -4296,8 +4143,7 @@
   {
     "id": "the-poisonwood-bible-kingsolver-1999",
     "title": "The Poisonwood Bible",
-    "author": "Barbara Kingsolver",
-    "authorLastName": "Kingsolver",
+    "authorId": "KINGSOLVER_B",
     "isbn": "",
     "coverId": 853663,
     "workKey": "/works/OL1846845W",
@@ -4340,8 +4186,7 @@
   {
     "id": "obasan-kogawa-1983",
     "title": "Obasan",
-    "author": "Joy Kogawa",
-    "authorLastName": "Kogawa",
+    "authorId": "KOGAWA_J",
     "isbn": "",
     "coverId": 93869,
     "workKey": "/works/OL3189372W",
@@ -4375,8 +4220,7 @@
   {
     "id": "the-unbearable-lightness-of-being-kundera-1999",
     "title": "The Unbearable Lightness of Being",
-    "author": "Milan Kundera",
-    "authorLastName": "Kundera",
+    "authorId": "KUNDERA_M",
     "isbn": "9780571135394",
     "coverId": 15625540,
     "workKey": "/works/OL46989059W",
@@ -4406,8 +4250,7 @@
   {
     "id": "chin-p-ing-mei-the-golden-lotus-lanling-xiaoxiao-sheng-1972",
     "title": "Chin P'ing Mei (The Golden Lotus)",
-    "author": "Lanling Xiaoxiao Sheng",
-    "authorLastName": "Lanling Xiaoxiao Sheng",
+    "authorId": "LANLING_XIAOXIAO_SHENG",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -4429,8 +4272,7 @@
   {
     "id": "the-girl-with-the-dragon-tattoo-larsson-2008",
     "title": "The Girl with the Dragon Tattoo",
-    "author": "Stieg Larsson",
-    "authorLastName": "Larsson",
+    "authorId": "LARSSON_S",
     "isbn": "",
     "coverId": 15479019,
     "workKey": "/works/OL44102866W",
@@ -4466,8 +4308,7 @@
   {
     "id": "the-spy-who-came-in-from-the-cold-le-carr-2010",
     "title": "The Spy Who Came in from the Cold",
-    "author": "John le Carré",
-    "authorLastName": "le Carré",
+    "authorId": "LE_CARRE_J",
     "isbn": "",
     "coverId": 7013626,
     "workKey": "/works/OL15723140W",
@@ -4502,8 +4343,7 @@
   {
     "id": "tinker-tailor-soldier-spy-le-carr-2018",
     "title": "Tinker Tailor Soldier Spy",
-    "author": "John le Carré",
-    "authorLastName": "le Carré",
+    "authorId": "LE_CARRE_J",
     "isbn": "",
     "coverId": 7021556,
     "workKey": "/works/OL15723131W",
@@ -4532,8 +4372,7 @@
   {
     "id": "the-lathe-of-heaven-le-guin-1973",
     "title": "The Lathe of Heaven",
-    "author": "Ursula K. Le Guin",
-    "authorLastName": "Le Guin",
+    "authorId": "LE_GUIN_U",
     "isbn": "",
     "coverId": 26458,
     "workKey": "/works/OL59858W",
@@ -4561,8 +4400,7 @@
   {
     "id": "the-left-hand-of-darkness-le-guin-1969",
     "title": "The Left Hand of Darkness",
-    "author": "Ursula K. Le Guin",
-    "authorLastName": "Le Guin",
+    "authorId": "LE_GUIN_U",
     "isbn": "",
     "coverId": 10618463,
     "workKey": "/works/OL59800W",
@@ -4596,8 +4434,7 @@
   {
     "id": "to-kill-a-mockingbird-lee-2006",
     "title": "To Kill a Mockingbird",
-    "author": "Harper Lee",
-    "authorLastName": "Lee",
+    "authorId": "LEE_H",
     "isbn": "",
     "coverId": 14351077,
     "workKey": "/works/OL3140822W",
@@ -4633,8 +4470,7 @@
   {
     "id": "solaris-lem-2002",
     "title": "Solaris",
-    "author": "Stanisław Lem",
-    "authorLastName": "Lem",
+    "authorId": "LEM_S",
     "isbn": "",
     "coverId": 12313764,
     "workKey": "/works/OL109524W",
@@ -4656,8 +4492,7 @@
   {
     "id": "lake-with-no-name-a-true-story-of-love-and-conflict-in-modern-china-liang-2004",
     "title": "Lake with No Name: A True Story of Love and Conflict in Modern China",
-    "author": "Diane Wei Liang",
-    "authorLastName": "Liang",
+    "authorId": "LIANG_D",
     "isbn": "",
     "coverId": 7075107,
     "workKey": "/works/OL13610234W",
@@ -4679,8 +4514,7 @@
   {
     "id": "the-call-of-the-wild-london-1994",
     "title": "The Call of the Wild",
-    "author": "Jack London",
-    "authorLastName": "London",
+    "authorId": "LONDON_J",
     "isbn": "",
     "coverId": 12393037,
     "workKey": "/works/OL14942956W",
@@ -4702,8 +4536,7 @@
   {
     "id": "the-prince-machiavelli-1992",
     "title": "The Prince",
-    "author": "Niccolò Machiavelli",
-    "authorLastName": "Machiavelli",
+    "authorId": "MACHIAVELLI_N",
     "isbn": "",
     "coverId": 12726168,
     "workKey": "/works/OL1089297W",
@@ -4733,8 +4566,7 @@
   {
     "id": "the-autobiography-of-malcolm-x-malcolm-x-1992",
     "title": "The Autobiography of Malcolm X",
-    "author": "Malcolm X & Alex Haley",
-    "authorLastName": "Malcolm X",
+    "authorId": "MALCOLM_X_HALEY_A",
     "isbn": "",
     "coverId": 14875135,
     "workKey": "/works/OL36522668W",
@@ -4770,8 +4602,7 @@
   {
     "id": "the-torqued-man-mann-2023",
     "title": "The Torqued Man",
-    "author": "Peter Mann",
-    "authorLastName": "Mann",
+    "authorId": "MANN_P",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -4794,8 +4625,7 @@
   {
     "id": "the-penguin-book-of-classical-myths-march-2008",
     "title": "The Penguin Book of Classical Myths",
-    "author": "Jenny March",
-    "authorLastName": "March",
+    "authorId": "MARCH_J",
     "isbn": "",
     "coverId": 6449923,
     "workKey": "/works/OL15192889W",
@@ -4817,8 +4647,7 @@
   {
     "id": "a-clash-of-kings-martin-2011",
     "title": "A Clash of Kings",
-    "author": "George R. R. Martin",
-    "authorLastName": "Martin",
+    "authorId": "MARTIN_G",
     "isbn": "",
     "coverId": 8231751,
     "workKey": "/works/OL257939W",
@@ -4853,8 +4682,7 @@
   {
     "id": "a-dance-with-dragons-martin-2013",
     "title": "A Dance with Dragons",
-    "author": "George R. R. Martin",
-    "authorLastName": "Martin",
+    "authorId": "MARTIN_G",
     "isbn": "",
     "coverId": 11298743,
     "workKey": "/works/OL1955906W",
@@ -4895,8 +4723,7 @@
   {
     "id": "a-feast-for-crows-martin-2011",
     "title": "A Feast for Crows",
-    "author": "George R. R. Martin",
-    "authorLastName": "Martin",
+    "authorId": "MARTIN_G",
     "isbn": "",
     "coverId": 6501256,
     "workKey": "/works/OL257948W",
@@ -4937,8 +4764,7 @@
   {
     "id": "a-game-of-thrones-martin-2011",
     "title": "A Game of Thrones",
-    "author": "George R. R. Martin",
-    "authorLastName": "Martin",
+    "authorId": "MARTIN_G",
     "isbn": "",
     "coverId": 9269962,
     "workKey": "/works/OL257943W",
@@ -4979,8 +4805,7 @@
   {
     "id": "a-storm-of-swords-martin-2011",
     "title": "A Storm of Swords",
-    "author": "George R. R. Martin",
-    "authorLastName": "Martin",
+    "authorId": "MARTIN_G",
     "isbn": "",
     "coverId": 15124196,
     "workKey": "/works/OL257914W",
@@ -5021,8 +4846,7 @@
   {
     "id": "blood-meridian-mccarthy-1992",
     "title": "Blood Meridian",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 419991,
     "workKey": "/works/OL40879W",
@@ -5052,8 +4876,7 @@
   {
     "id": "no-country-for-old-men-mccarthy-2006",
     "title": "No Country for Old Men",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 9296899,
     "workKey": "/works/OL40875W",
@@ -5076,8 +4899,7 @@
   {
     "id": "stella-maris-mccarthy-2023",
     "title": "Stella Maris",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 13011479,
     "workKey": "/works/OL28018177W",
@@ -5099,8 +4921,7 @@
   {
     "id": "the-border-trilogy-1-all-the-pretty-horses-mccarthy-1999",
     "title": "The Border Trilogy (1) - All the Pretty Horses",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 9296904,
     "workKey": "/works/OL40882W",
@@ -5149,8 +4970,7 @@
   {
     "id": "the-border-trilogy-2-the-crossing-mccarthy-1999",
     "title": "The Border Trilogy (2) - The Crossing",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 6999576,
     "workKey": "/works/OL40883W",
@@ -5179,8 +4999,7 @@
   {
     "id": "the-border-trilogy-3-cities-of-the-plain-mccarthy-1999",
     "title": "The Border Trilogy (3) - Cities of the Plain",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 9158767,
     "workKey": "/works/OL40869W",
@@ -5209,8 +5028,7 @@
   {
     "id": "the-passenger-mccarthy-2023",
     "title": "The Passenger",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 9354733,
     "workKey": "/works/OL20682827W",
@@ -5231,8 +5049,7 @@
   {
     "id": "the-road-mccarthy-2007",
     "title": "The Road",
-    "author": "Cormac McCarthy",
-    "authorLastName": "McCarthy",
+    "authorId": "MCCARTHY_C",
     "isbn": "",
     "coverId": 198120,
     "workKey": "/works/OL40873W",
@@ -5275,8 +5092,7 @@
   {
     "id": "atonement-mcewan-2002",
     "title": "Atonement",
-    "author": "Ian McEwan",
-    "authorLastName": "McEwan",
+    "authorId": "MCEWAN_I",
     "isbn": "",
     "coverId": 8381043,
     "workKey": "/works/OL1855944W",
@@ -5311,8 +5127,7 @@
   {
     "id": "lonesome-dove-mcmurtry-1985",
     "title": "Lonesome Dove",
-    "author": "Larry McMurtry",
-    "authorLastName": "McMurtry",
+    "authorId": "MCMURTRY_L",
     "isbn": "",
     "coverId": 8376548,
     "workKey": "/works/OL134601W",
@@ -5348,8 +5163,7 @@
   {
     "id": "billy-budd-bartleby-and-other-stories-melville-2016",
     "title": "Billy Budd, Bartleby, and Other Stories",
-    "author": "Herman Melville",
-    "authorLastName": "Melville",
+    "authorId": "MELVILLE_H",
     "isbn": "",
     "coverId": 8866465,
     "workKey": "/works/OL20214989W",
@@ -5371,8 +5185,7 @@
   {
     "id": "moby-dick-melville-1981",
     "title": "Moby-Dick",
-    "author": "Herman Melville",
-    "authorLastName": "Melville",
+    "authorId": "MELVILLE_H",
     "isbn": "",
     "coverId": 10544254,
     "workKey": "/works/OL102749W",
@@ -5394,8 +5207,7 @@
   {
     "id": "circe-miller-2020",
     "title": "Circe",
-    "author": "Madeline Miller",
-    "authorLastName": "Miller",
+    "authorId": "MILLER_M",
     "isbn": "",
     "coverId": 8739376,
     "workKey": "/works/OL18012166W",
@@ -5430,8 +5242,7 @@
   {
     "id": "a-canticle-for-leibowitz-miller-1984",
     "title": "A Canticle for Leibowitz",
-    "author": "Walter M. Miller, Jr.",
-    "authorLastName": "Miller",
+    "authorId": "MILLER_W",
     "isbn": "",
     "coverId": 10221348,
     "workKey": "/works/OL2626638W",
@@ -5460,8 +5271,7 @@
   {
     "id": "spring-snow-mishima-1990",
     "title": "Spring Snow",
-    "author": "Yukio Mishima",
-    "authorLastName": "Mishima",
+    "authorId": "MISHIMA_Y",
     "isbn": "",
     "coverId": 6953677,
     "workKey": "/works/OL8260607W",
@@ -5483,8 +5293,7 @@
   {
     "id": "the-sailor-who-fell-from-grace-with-the-sea-mishima-1994",
     "title": "The Sailor Who Fell from Grace with the Sea",
-    "author": "Yukio Mishima",
-    "authorLastName": "Mishima",
+    "authorId": "MISHIMA_Y",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL45262818W",
@@ -5514,8 +5323,7 @@
   {
     "id": "house-made-of-dawn-momaday-2010",
     "title": "House Made of Dawn",
-    "author": "N. Scott Momaday",
-    "authorLastName": "Momaday",
+    "authorId": "MOMADAY_N",
     "isbn": "",
     "coverId": 3854522,
     "workKey": "/works/OL25930W",
@@ -5544,8 +5352,7 @@
   {
     "id": "a-mercy-morrison-2008",
     "title": "A Mercy",
-    "author": "Toni Morrison",
-    "authorLastName": "Morrison",
+    "authorId": "MORRISON_T",
     "isbn": "9780307397324",
     "coverId": 6753348,
     "workKey": "/works/OL50560W",
@@ -5574,8 +5381,7 @@
   {
     "id": "song-of-solomon-morrison-2004",
     "title": "Song of Solomon",
-    "author": "Toni Morrison",
-    "authorLastName": "Morrison",
+    "authorId": "MORRISON_T",
     "isbn": "",
     "coverId": 9317262,
     "workKey": "/works/OL50564W",
@@ -5610,8 +5416,7 @@
   {
     "id": "sula-morrison-1982",
     "title": "Sula",
-    "author": "Toni Morrison",
-    "authorLastName": "Morrison",
+    "authorId": "MORRISON_T",
     "isbn": "9780452263499",
     "coverId": 8384008,
     "workKey": "/works/OL50567W",
@@ -5646,8 +5451,7 @@
   {
     "id": "tar-baby-morrison-1982",
     "title": "Tar Baby",
-    "author": "Toni Morrison",
-    "authorLastName": "Morrison",
+    "authorId": "MORRISON_T",
     "isbn": "9780452260122",
     "coverId": 6978061,
     "workKey": "/works/OL50557W",
@@ -5675,8 +5479,7 @@
   {
     "id": "the-bluest-eye-morrison-1993",
     "title": "The Bluest Eye",
-    "author": "Toni Morrison",
-    "authorLastName": "Morrison",
+    "authorId": "MORRISON_T",
     "isbn": "9780679433736",
     "coverId": 15152696,
     "workKey": "/works/OL50565W",
@@ -5705,8 +5508,7 @@
   {
     "id": "a-whale-for-the-killing-mowat-1984",
     "title": "A Whale for the Killing",
-    "author": "Farley Mowat",
-    "authorLastName": "Mowat",
+    "authorId": "MOWAT_F",
     "isbn": "",
     "coverId": 7969785,
     "workKey": "/works/OL479112W",
@@ -5728,8 +5530,7 @@
   {
     "id": "kafka-on-the-shore-murakami-2006",
     "title": "Kafka on the Shore",
-    "author": "Haruki Murakami",
-    "authorLastName": "Murakami",
+    "authorId": "MURAKAMI_H",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -5772,8 +5573,7 @@
   {
     "id": "the-bee-sting-murray-2023",
     "title": "The Bee Sting",
-    "author": "Paul Murray",
-    "authorLastName": "Murray",
+    "authorId": "MURRAY_P",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -5808,8 +5608,7 @@
   {
     "id": "lolita-nabokov-2011",
     "title": "Lolita",
-    "author": "Vladimir Nabokov",
-    "authorLastName": "Nabokov",
+    "authorId": "NABOKOV_V",
     "isbn": "",
     "coverId": 12984540,
     "workKey": "/works/OL627084W",
@@ -5838,8 +5637,7 @@
   {
     "id": "pnin-nabokov-1989",
     "title": "Pnin",
-    "author": "Vladimir Nabokov",
-    "authorLastName": "Nabokov",
+    "authorId": "NABOKOV_V",
     "isbn": "0679723412",
     "coverId": 11203724,
     "workKey": "/works/OL627082W",
@@ -5868,8 +5666,7 @@
   {
     "id": "animal-farm-1984-orwell-2003",
     "title": "Animal Farm / 1984",
-    "author": "George Orwell",
-    "authorLastName": "Orwell",
+    "authorId": "ORWELL_G",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL36142007W",
@@ -5912,8 +5709,7 @@
   {
     "id": "bel-canto-patchett-2026",
     "title": "Bel Canto",
-    "author": "Ann Patchett",
-    "authorLastName": "Patchett",
+    "authorId": "PATCHETT_A",
     "isbn": "",
     "coverId": 5253806,
     "workKey": "/works/OL2046427W",
@@ -5947,8 +5743,7 @@
   {
     "id": "the-portable-edgar-allan-poe-poe-2006",
     "title": "The Portable Edgar Allan Poe",
-    "author": "Edgar Allan Poe",
-    "authorLastName": "Poe",
+    "authorId": "POE_E",
     "isbn": "",
     "coverId": 95945,
     "workKey": "/works/OL15215431W",
@@ -5971,8 +5766,7 @@
   {
     "id": "the-shipping-news-proulx-1994",
     "title": "The Shipping News",
-    "author": "Annie Proulx",
-    "authorLastName": "Proulx",
+    "authorId": "PROULX_A",
     "isbn": "",
     "coverId": 10522593,
     "workKey": "/works/OL456089W",
@@ -6006,8 +5800,7 @@
   {
     "id": "novels-tales-journeys-the-complete-prose-of-alexander-pushkin-pushkin-2017",
     "title": "Novels, Tales, Journeys: The Complete Prose of Alexander Pushkin",
-    "author": "Alexander Pushkin",
-    "authorLastName": "Pushkin",
+    "authorId": "PUSHKIN_A",
     "isbn": "",
     "coverId": 12635338,
     "workKey": "/works/OL21137066W",
@@ -6029,8 +5822,7 @@
   {
     "id": "inherent-vice-pynchon-2014",
     "title": "Inherent Vice",
-    "author": "Thomas Pynchon",
-    "authorLastName": "Pynchon",
+    "authorId": "PYNCHON_T",
     "isbn": "9780143126850",
     "coverId": 7153487,
     "workKey": "/works/OL2636648W",
@@ -6053,8 +5845,7 @@
   {
     "id": "the-crying-of-lot-49-pynchon-1986",
     "title": "The Crying of Lot 49",
-    "author": "Thomas Pynchon",
-    "authorLastName": "Pynchon",
+    "authorId": "PYNCHON_T",
     "isbn": "",
     "coverId": 39754,
     "workKey": "/works/OL2636665W",
@@ -6083,8 +5874,7 @@
   {
     "id": "atlas-shrugged-rand-1992",
     "title": "Atlas Shrugged",
-    "author": "Ayn Rand",
-    "authorLastName": "Rand",
+    "authorId": "RAND_A",
     "isbn": "",
     "coverId": 362277,
     "workKey": "/works/OL731644W",
@@ -6106,8 +5896,7 @@
   {
     "id": "alive-the-story-of-the-andes-survivors-read-1975",
     "title": "Alive: The Story of the Andes Survivors",
-    "author": "Piers Paul Read",
-    "authorLastName": "Read",
+    "authorId": "READ_P",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL29354096W",
@@ -6137,8 +5926,7 @@
   {
     "id": "gilead-robinson-2006",
     "title": "Gilead",
-    "author": "Marilynne Robinson",
-    "authorLastName": "Robinson",
+    "authorId": "ROBINSON_M",
     "isbn": "",
     "coverId": 1472533,
     "workKey": "/works/OL1875009W",
@@ -6172,8 +5960,7 @@
   {
     "id": "housekeeping-robinson-2004",
     "title": "Housekeeping",
-    "author": "Marilynne Robinson",
-    "authorLastName": "Robinson",
+    "authorId": "ROBINSON_M",
     "isbn": "",
     "coverId": 223038,
     "workKey": "/works/OL1875010W",
@@ -6207,8 +5994,7 @@
   {
     "id": "goodbye-columbus-roth-2012",
     "title": "Goodbye, Columbus",
-    "author": "Philip Roth",
-    "authorLastName": "Roth",
+    "authorId": "ROTH_P",
     "isbn": "9780063499676",
     "coverId": 8316923,
     "workKey": "/works/OL74657W",
@@ -6237,8 +6023,7 @@
   {
     "id": "portnoy-s-complaint-roth-2012",
     "title": "Portnoy's Complaint",
-    "author": "Philip Roth",
-    "authorLastName": "Roth",
+    "authorId": "ROTH_P",
     "isbn": "",
     "coverId": 6458427,
     "workKey": "/works/OL74676W",
@@ -6260,8 +6045,7 @@
   {
     "id": "cosmos-sagan-1985",
     "title": "Cosmos",
-    "author": "Carl Sagan",
-    "authorLastName": "Sagan",
+    "authorId": "SAGAN_C",
     "isbn": "",
     "coverId": 8283901,
     "workKey": "/works/OL15829966W",
@@ -6290,8 +6074,7 @@
   {
     "id": "nine-stories-salinger-1991",
     "title": "Nine Stories",
-    "author": "J. D. Salinger",
-    "authorLastName": "Salinger",
+    "authorId": "SALINGER_J",
     "isbn": "",
     "coverId": 392623,
     "workKey": "/works/OL3335290W",
@@ -6313,8 +6096,7 @@
   {
     "id": "all-the-names-saramago-2021",
     "title": "All the Names",
-    "author": "José Saramago",
-    "authorLastName": "Saramago",
+    "authorId": "SARAMAGO_J",
     "isbn": "",
     "coverId": 112112,
     "workKey": "/works/OL7922558W",
@@ -6350,8 +6132,7 @@
   {
     "id": "blindness-saramago-1999",
     "title": "Blindness",
-    "author": "José Saramago",
-    "authorLastName": "Saramago",
+    "authorId": "SARAMAGO_J",
     "isbn": "",
     "coverId": 115428,
     "workKey": "/works/OL7922559W",
@@ -6380,8 +6161,7 @@
   {
     "id": "the-cave-saramago-2003",
     "title": "The Cave",
-    "author": "José Saramago",
-    "authorLastName": "Saramago",
+    "authorId": "SARAMAGO_J",
     "isbn": "",
     "coverId": 9842573,
     "workKey": "/works/OL8968936W",
@@ -6417,8 +6197,7 @@
   {
     "id": "the-double-saramago-2005",
     "title": "The Double",
-    "author": "José Saramago",
-    "authorLastName": "Saramago",
+    "authorId": "SARAMAGO_J",
     "isbn": "9780156031905",
     "coverId": 112339,
     "workKey": "/works/OL7922580W",
@@ -6454,8 +6233,7 @@
   {
     "id": "the-gospel-according-to-jesus-christ-saramago-1994",
     "title": "The Gospel According to Jesus Christ",
-    "author": "José Saramago",
-    "authorLastName": "Saramago",
+    "authorId": "SARAMAGO_J",
     "isbn": "",
     "coverId": 5361795,
     "workKey": "/works/OL7922517W",
@@ -6492,8 +6270,7 @@
   {
     "id": "the-rose-that-grew-from-concrete-shakur-1999",
     "title": "The Rose That Grew from Concrete",
-    "author": "Tupac Shakur",
-    "authorLastName": "Shakur",
+    "authorId": "SHAKUR_T",
     "isbn": "",
     "coverId": 7897547,
     "workKey": "/works/OL5754917W",
@@ -6514,8 +6291,7 @@
   {
     "id": "frankenstein-shelley-1984",
     "title": "Frankenstein",
-    "author": "Mary Shelley",
-    "authorLastName": "Shelley",
+    "authorId": "SHELLEY_M",
     "isbn": "",
     "coverId": 12356249,
     "workKey": "/works/OL450063W",
@@ -6537,8 +6313,7 @@
   {
     "id": "the-rise-and-fall-of-the-third-reich-shirer-1962",
     "title": "The Rise and Fall of the Third Reich",
-    "author": "William L. Shirer",
-    "authorLastName": "Shirer",
+    "authorId": "SHIRER_W",
     "isbn": "",
     "coverId": 6558536,
     "workKey": "/works/OL47181W",
@@ -6567,8 +6342,7 @@
   {
     "id": "the-gulag-archipelago-abridged-solzhenitsyn-2002",
     "title": "The Gulag Archipelago (Abridged)",
-    "author": "Aleksandr Solzhenitsyn",
-    "authorLastName": "Solzhenitsyn",
+    "authorId": "SOLZHENITSYN_A",
     "isbn": "",
     "coverId": 14974821,
     "workKey": "/works/OL35325460W",
@@ -6597,8 +6371,7 @@
   {
     "id": "paddle-to-the-amazon-starkell-1994",
     "title": "Paddle to the Amazon",
-    "author": "Don Starkell",
-    "authorLastName": "Starkell",
+    "authorId": "STARKELL_D",
     "isbn": "",
     "coverId": 530862,
     "workKey": "/works/OL2354238W",
@@ -6621,8 +6394,7 @@
   {
     "id": "the-grapes-of-wrath-steinbeck-2000",
     "title": "The Grapes of Wrath",
-    "author": "John Steinbeck",
-    "authorLastName": "Steinbeck",
+    "authorId": "STEINBECK_J",
     "isbn": "",
     "coverId": 12715902,
     "workKey": "/works/OL23205W",
@@ -6663,8 +6435,7 @@
   {
     "id": "the-grapes-of-wrath-steinbeck-1939",
     "title": "The Grapes of Wrath",
-    "author": "John Steinbeck",
-    "authorLastName": "Steinbeck",
+    "authorId": "STEINBECK_J",
     "isbn": "",
     "coverId": 12715902,
     "workKey": "/works/OL23205W",
@@ -6705,8 +6476,7 @@
   {
     "id": "the-short-novels-of-john-steinbeck-steinbeck-1953",
     "title": "The Short Novels of John Steinbeck",
-    "author": "John Steinbeck",
-    "authorLastName": "Steinbeck",
+    "authorId": "STEINBECK_J",
     "isbn": "",
     "coverId": 9158353,
     "workKey": "/works/OL23169W",
@@ -6743,8 +6513,7 @@
   {
     "id": "dracula-stoker-2007",
     "title": "Dracula",
-    "author": "Bram Stoker",
-    "authorLastName": "Stoker",
+    "authorId": "STOKER_B",
     "isbn": "",
     "coverId": 12216503,
     "workKey": "/works/OL85892W",
@@ -6765,8 +6534,7 @@
   {
     "id": "the-art-of-war-sun-tzu-2002",
     "title": "The Art of War",
-    "author": "Sun Tzu",
-    "authorLastName": "Sun Tzu",
+    "authorId": "SUN_TZU",
     "isbn": "",
     "coverId": 4849549,
     "workKey": "/works/OL244537W",
@@ -6788,8 +6556,7 @@
   {
     "id": "the-queen-s-gambit-tevis-2003",
     "title": "The Queen's Gambit",
-    "author": "Walter Tevis",
-    "authorLastName": "Tevis",
+    "authorId": "TEVIS_W",
     "isbn": "",
     "coverId": 9319360,
     "workKey": "/works/OL83884W",
@@ -6811,8 +6578,7 @@
   {
     "id": "flights-tokarczuk-2018",
     "title": "Flights",
-    "author": "Olga Tokarczuk",
-    "authorLastName": "Tokarczuk",
+    "authorId": "TOKARCZUK_O",
     "isbn": "9780525534198",
     "coverId": null,
     "workKey": "",
@@ -6853,8 +6619,7 @@
   {
     "id": "the-books-of-jacob-tokarczuk-2022",
     "title": "The Books of Jacob",
-    "author": "Olga Tokarczuk",
-    "authorLastName": "Tokarczuk",
+    "authorId": "TOKARCZUK_O",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -6895,8 +6660,7 @@
   {
     "id": "the-fellowship-of-the-ring-tolkien-2005",
     "title": "The Fellowship of the Ring",
-    "author": "J. R. R. Tolkien",
-    "authorLastName": "Tolkien",
+    "authorId": "TOLKIEN_J",
     "isbn": "",
     "coverId": 14627060,
     "workKey": "/works/OL27513W",
@@ -6924,8 +6688,7 @@
   {
     "id": "the-hobbit-tolkien-2006",
     "title": "The Hobbit",
-    "author": "J. R. R. Tolkien",
-    "authorLastName": "Tolkien",
+    "authorId": "TOLKIEN_J",
     "isbn": "",
     "coverId": 14627509,
     "workKey": "/works/OL27482W",
@@ -6959,8 +6722,7 @@
   {
     "id": "the-hobbit-tolkien-1979",
     "title": "The Hobbit",
-    "author": "J. R. R. Tolkien",
-    "authorLastName": "Tolkien",
+    "authorId": "TOLKIEN_J",
     "isbn": "",
     "coverId": 14627509,
     "workKey": "/works/OL27482W",
@@ -6994,8 +6756,7 @@
   {
     "id": "the-return-of-the-king-tolkien-2005",
     "title": "The Return of the King",
-    "author": "J. R. R. Tolkien",
-    "authorLastName": "Tolkien",
+    "authorId": "TOLKIEN_J",
     "isbn": "",
     "coverId": 14627062,
     "workKey": "/works/OL27455W",
@@ -7023,8 +6784,7 @@
   {
     "id": "the-two-towers-tolkien-2005",
     "title": "The Two Towers",
-    "author": "J. R. R. Tolkien",
-    "authorLastName": "Tolkien",
+    "authorId": "TOLKIEN_J",
     "isbn": "",
     "coverId": 14627564,
     "workKey": "/works/OL27479W",
@@ -7052,8 +6812,7 @@
   {
     "id": "anna-karenina-tolstoy-1992",
     "title": "Anna Karenina",
-    "author": "Leo Tolstoy",
-    "authorLastName": "Tolstoy",
+    "authorId": "TOLSTOY_L",
     "isbn": "",
     "coverId": 15310602,
     "workKey": "/works/OL44552713W",
@@ -7075,8 +6834,7 @@
   {
     "id": "anna-karenina-tolstoy-2000",
     "title": "Anna Karenina",
-    "author": "Leo Tolstoy",
-    "authorLastName": "Tolstoy",
+    "authorId": "TOLSTOY_L",
     "isbn": "",
     "coverId": 15310602,
     "workKey": "/works/OL44552713W",
@@ -7098,8 +6856,7 @@
   {
     "id": "war-and-peace-tolstoy-2010",
     "title": "War and Peace",
-    "author": "Leo Tolstoy",
-    "authorLastName": "Tolstoy",
+    "authorId": "TOLSTOY_L",
     "isbn": "",
     "coverId": 12621906,
     "workKey": "/works/OL267171W",
@@ -7121,8 +6878,7 @@
   {
     "id": "cat-s-cradle-vonnegut-1998",
     "title": "Cat's Cradle",
-    "author": "Kurt Vonnegut",
-    "authorLastName": "Vonnegut",
+    "authorId": "VONNEGUT_K",
     "isbn": "",
     "coverId": 12709654,
     "workKey": "/works/OL98454W",
@@ -7151,8 +6907,7 @@
   {
     "id": "hocus-pocus-vonnegut-1991",
     "title": "Hocus Pocus",
-    "author": "Kurt Vonnegut",
-    "authorLastName": "Vonnegut",
+    "authorId": "VONNEGUT_K",
     "isbn": "",
     "coverId": 4031960,
     "workKey": "/works/OL98458W",
@@ -7182,8 +6937,7 @@
   {
     "id": "player-piano-vonnegut-2006",
     "title": "Player Piano",
-    "author": "Kurt Vonnegut",
-    "authorLastName": "Vonnegut",
+    "authorId": "VONNEGUT_K",
     "isbn": "",
     "coverId": 280246,
     "workKey": "/works/OL98484W",
@@ -7205,8 +6959,7 @@
   {
     "id": "slaughterhouse-five-vonnegut-1971",
     "title": "Slaughterhouse-Five",
-    "author": "Kurt Vonnegut",
-    "authorLastName": "Vonnegut",
+    "authorId": "VONNEGUT_K",
     "isbn": "",
     "coverId": 12727001,
     "workKey": "/works/OL98459W",
@@ -7249,8 +7002,7 @@
   {
     "id": "welcome-to-the-monkey-house-vonnegut-1998",
     "title": "Welcome to the Monkey House",
-    "author": "Kurt Vonnegut",
-    "authorLastName": "Vonnegut",
+    "authorId": "VONNEGUT_K",
     "isbn": "",
     "coverId": 239796,
     "workKey": "/works/OL98480W",
@@ -7272,8 +7024,7 @@
   {
     "id": "infinite-jest-wallace-2006",
     "title": "Infinite Jest",
-    "author": "David Foster Wallace",
-    "authorLastName": "Wallace",
+    "authorId": "WALLACE_DF",
     "isbn": "",
     "coverId": 8237639,
     "workKey": "/works/OL2943602W",
@@ -7302,8 +7053,7 @@
   {
     "id": "the-lure-of-the-labrador-wild-wallace-1983",
     "title": "The Lure of the Labrador Wild",
-    "author": "Dillon Wallace",
-    "authorLastName": "Wallace",
+    "authorId": "WALLACE_DI",
     "isbn": "",
     "coverId": 11965163,
     "workKey": "/works/OL15377805W",
@@ -7333,8 +7083,7 @@
   {
     "id": "brideshead-revisited-waugh-1982",
     "title": "Brideshead Revisited",
-    "author": "Evelyn Waugh",
-    "authorLastName": "Waugh",
+    "authorId": "WAUGH_E",
     "isbn": "9780140182415",
     "coverId": 2560441,
     "workKey": "/works/OL5721394W",
@@ -7356,8 +7105,7 @@
   {
     "id": "the-murderbot-diaries-vol-1-all-systems-red-artificial-condition-wells-2021",
     "title": "The Murderbot Diaries Vol. 1 (All Systems Red & Artificial Condition)",
-    "author": "Martha Wells",
-    "authorLastName": "Wells",
+    "authorId": "WELLS_M",
     "isbn": "",
     "coverId": 9157148,
     "workKey": "/works/OL17914663W",
@@ -7399,8 +7147,7 @@
   {
     "id": "catch-a-fire-the-life-of-bob-marley-white-1983",
     "title": "Catch a Fire: The Life of Bob Marley",
-    "author": "Timothy White",
-    "authorLastName": "White",
+    "authorId": "WHITE_T",
     "isbn": "",
     "coverId": 8321755,
     "workKey": "/works/OL18154661W",
@@ -7422,8 +7169,7 @@
   {
     "id": "the-picture-of-dorian-gray-wilde-2007",
     "title": "The Picture of Dorian Gray",
-    "author": "Oscar Wilde",
-    "authorLastName": "Wilde",
+    "authorId": "WILDE_O",
     "isbn": "",
     "coverId": 14314858,
     "workKey": "/works/OL8193416W",
@@ -7445,8 +7191,7 @@
   {
     "id": "butcher-s-crossing-williams-2013",
     "title": "Butcher's Crossing",
-    "author": "John Williams",
-    "authorLastName": "Williams",
+    "authorId": "WILLIAMS_J",
     "isbn": "",
     "coverId": 8043198,
     "workKey": "/works/OL3511457W",
@@ -7468,8 +7213,7 @@
   {
     "id": "otherland-city-of-golden-shadow-williams-1997",
     "title": "Otherland: City of Golden Shadow",
-    "author": "Tad Williams",
-    "authorLastName": "Williams",
+    "authorId": "WILLIAMS_T",
     "isbn": "",
     "coverId": null,
     "workKey": "/works/OL39126699W",
@@ -7491,8 +7235,7 @@
   {
     "id": "the-book-of-the-new-sun-vol-2-sword-citadel-wolfe-2001",
     "title": "The Book of the New Sun Vol. 2: Sword & Citadel",
-    "author": "Gene Wolfe",
-    "authorLastName": "Wolfe",
+    "authorId": "WOLFE_G",
     "isbn": "",
     "coverId": 183624,
     "workKey": "/works/OL14871968W",
@@ -7539,8 +7282,7 @@
   {
     "id": "to-the-lighthouse-woolf-2000",
     "title": "To the Lighthouse",
-    "author": "Virginia Woolf",
-    "authorLastName": "Woolf",
+    "authorId": "WOOLF_V",
     "isbn": "",
     "coverId": 8231846,
     "workKey": "/works/OL39396W",
@@ -7561,8 +7303,7 @@
   {
     "id": "native-son-wright-2005",
     "title": "Native Son",
-    "author": "Richard Wright",
-    "authorLastName": "Wright",
+    "authorId": "WRIGHT_R",
     "isbn": "",
     "coverId": 10830375,
     "workKey": "/works/OL275128W",
@@ -7584,8 +7325,7 @@
   {
     "id": "the-chrysalids-wyndham-1958",
     "title": "The Chrysalids",
-    "author": "John Wyndham",
-    "authorLastName": "Wyndham",
+    "authorId": "WYNDHAM_J",
     "isbn": "",
     "coverId": 6669244,
     "workKey": "/works/OL1911334W",
@@ -7607,8 +7347,7 @@
   {
     "id": "days-at-the-morisaki-bookshop-yagisawa-2023",
     "title": "Days at the Morisaki Bookshop",
-    "author": "Satoshi Yagisawa",
-    "authorLastName": "Yagisawa",
+    "authorId": "YAGISAWA_S",
     "isbn": "",
     "coverId": 13482084,
     "workKey": "/works/OL29049148W",
@@ -7637,8 +7376,7 @@
   {
     "id": "red-a-haida-manga-yahgulanaas-2009",
     "title": "Red: A Haida Manga",
-    "author": "Michael Nicoll Yahgulanaas",
-    "authorLastName": "Yahgulanaas",
+    "authorId": "YAHGULANAAS_M",
     "isbn": "",
     "coverId": 8543479,
     "workKey": "/works/OL19635403W",
@@ -7673,8 +7411,7 @@
   {
     "id": "yangelanaas-yahgulanaas-2010",
     "title": "Yangelanaas",
-    "author": "Michael Nicoll Yahgulanaas",
-    "authorLastName": "Yahgulanaas",
+    "authorId": "YAHGULANAAS_M",
     "isbn": "",
     "coverId": null,
     "workKey": "",
@@ -7695,8 +7432,7 @@
   {
     "id": "shipwrecks-yoshimura-1996",
     "title": "Shipwrecks",
-    "author": "Akira Yoshimura",
-    "authorLastName": "Yoshimura",
+    "authorId": "YOSHIMURA_A",
     "isbn": "9780156003834",
     "coverId": 14517415,
     "workKey": "/works/OL20992764W",
@@ -7725,8 +7461,7 @@
   {
     "id": "marching-powder-young-2003",
     "title": "Marching Powder",
-    "author": "Rusty Young & Thomas McFadden",
-    "authorLastName": "Young",
+    "authorId": "YOUNG_R_MCFADDEN_T",
     "isbn": "",
     "coverId": 2387947,
     "workKey": "/works/OL9196805W",

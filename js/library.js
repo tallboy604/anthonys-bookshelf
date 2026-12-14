@@ -10,23 +10,74 @@ const regionDisplayNames =
     ? new Intl.DisplayNames(['en'], { type: 'region' })
     : null;
 
-function resolveAuthorCountry(author, authorsMap = {}) {
-  const rawEntry = authorsMap && typeof authorsMap === 'object' ? authorsMap[author] : null;
-  const codeRaw =
-    typeof rawEntry === 'string'
-      ? rawEntry
-      : rawEntry && typeof rawEntry === 'object'
-        ? rawEntry.countryCode || rawEntry.country_code || ''
-        : '';
-  const countryCode = String(codeRaw || '').trim().toUpperCase();
-  if (!countryCode) {
-    return { countryCode: '', countryName: '', flagSvg: '' };
+function formatAuthorDisplayName(entry) {
+  if (!entry || typeof entry !== 'object') return '';
+  if (entry.displayName && String(entry.displayName).trim()) {
+    return String(entry.displayName).trim();
+  }
+  return [entry.firstName, entry.middleName, entry.lastName]
+    .map((part) => String(part || '').trim())
+    .filter(Boolean)
+    .join(' ');
+}
+
+function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
+  const authorId = raw.authorId ? String(raw.authorId).trim() : '';
+  const rawAuthor = raw.author ? String(raw.author).trim() : '';
+
+  let authorEntry = null;
+  if (authorsMap && typeof authorsMap === 'object') {
+    if (authorId && authorsMap[authorId]) {
+      authorEntry = authorsMap[authorId];
+    } else if (rawAuthor && authorsMap[rawAuthor]) {
+      authorEntry = authorsMap[rawAuthor];
+    } else if (rawAuthor) {
+      for (const candidate of Object.values(authorsMap)) {
+        if (candidate && typeof candidate === 'object' && formatAuthorDisplayName(candidate) === rawAuthor) {
+          authorEntry = candidate;
+          break;
+        }
+      }
+    }
   }
 
+  const author = formatAuthorDisplayName(authorEntry) || rawAuthor || 'Unknown Author';
+  const authorLastName =
+    authorEntry && typeof authorEntry === 'object' && authorEntry.lastName
+      ? String(authorEntry.lastName).trim()
+      : getAuthorLastName({ author, authorLastName: raw.authorLastName });
+
+  const codeRaw =
+    typeof authorEntry === 'string'
+      ? authorEntry
+      : authorEntry && typeof authorEntry === 'object'
+        ? authorEntry.countryCode || authorEntry.country_code || ''
+        : '';
+  const countryCode = String(codeRaw || '').trim().toUpperCase();
+
+  if (!countryCode) {
+    return {
+      authorId,
+      author,
+      authorLastName,
+      countryCode: '',
+      countryName: '',
+      flagSvg: ''
+    };
+  }
+
+  const countryFromMap =
+    countriesMap && typeof countriesMap === 'object' ? countriesMap[countryCode] : '';
   let countryName =
-    rawEntry && typeof rawEntry === 'object' && rawEntry.country
-      ? String(rawEntry.country).trim()
-      : '';
+    typeof countryFromMap === 'string'
+      ? countryFromMap.trim()
+      : countryFromMap && typeof countryFromMap === 'object' && countryFromMap.name
+        ? String(countryFromMap.name).trim()
+        : '';
+
+  if (!countryName && authorEntry && typeof authorEntry === 'object' && authorEntry.country) {
+    countryName = String(authorEntry.country).trim();
+  }
   if (!countryName && regionDisplayNames) {
     try {
       countryName = regionDisplayNames.of(countryCode) || countryCode;
@@ -37,6 +88,9 @@ function resolveAuthorCountry(author, authorsMap = {}) {
   if (!countryName) countryName = countryCode;
 
   return {
+    authorId,
+    author,
+    authorLastName,
     countryCode,
     countryName,
     flagSvg: getCountryFlagSvg(countryCode)
@@ -562,10 +616,12 @@ function resolveBookGenres(rawGenres, rawGenre, genresMap = {}) {
  * @param {number} index
  * @param {Record<string, any>} [authorsMap={}]
  * @param {Record<string, any>} [genresMap={}]
+ * @param {Record<string, any>} [countriesMap={}]
  */
-export function normalizeBook(raw, index, authorsMap = {}, genresMap = {}) {
+export function normalizeBook(raw, index, authorsMap = {}, genresMap = {}, countriesMap = {}) {
   const title = String(raw.title || 'Untitled Volume').trim();
-  const author = String(raw.author || 'Unknown Author').trim();
+  const authorInfo = resolveAuthorInfo(raw, authorsMap, countriesMap);
+  const { author, authorLastName, authorId } = authorInfo;
   const id = String(raw.id || `${title}-${author}-${index}`)
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
@@ -579,7 +635,6 @@ export function normalizeBook(raw, index, authorsMap = {}, genresMap = {}) {
 
   const cleanIsbn = String(raw.isbn || '').replace(/[^0-9Xx]/g, '');
   const coverId = raw.coverId || null;
-  const authorLastName = getAuthorLastName({ author, authorLastName: raw.authorLastName });
 
   const publishedYear = extractYear(raw.publishedDate);
   const originalYear = extractYear(raw.originalPublishedDate);
@@ -643,16 +698,15 @@ export function normalizeBook(raw, index, authorsMap = {}, genresMap = {}) {
     .filter(Boolean)
     .join(', ');
 
-  const authorCountry = resolveAuthorCountry(author, authorsMap);
-
   return {
     id,
     title,
+    authorId,
     author,
     authorLastName,
-    authorCountryCode: authorCountry.countryCode,
-    authorCountryName: authorCountry.countryName,
-    authorFlagSvg: authorCountry.flagSvg,
+    authorCountryCode: authorInfo.countryCode,
+    authorCountryName: authorInfo.countryName,
+    authorFlagSvg: authorInfo.flagSvg,
     isbn: cleanIsbn,
     coverId,
     workKey,

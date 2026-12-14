@@ -956,6 +956,7 @@ export function sortBooksByAuthorAndTitle(books) {
  *   search: string,
  *   author: string,
  *   genre: string,
+ *   publisher: string,
  *   era: string,
  *   country: string,
  *   readStatus: string,
@@ -990,6 +991,10 @@ export function matchesFilters(book, filters) {
   }
 
   if (filters.genre !== 'all' && !book.genres.includes(filters.genre)) {
+    return false;
+  }
+
+  if (filters.publisher && filters.publisher !== 'all' && book.publisher !== filters.publisher) {
     return false;
   }
 

@@ -244,9 +244,13 @@ body {
 
 .filter-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 10px 12px;
   align-items: end;
+}
+
+.filter-search-desktop {
+  grid-column: span 2;
 }
 
 .filter-field {
@@ -344,7 +348,8 @@ body {
 }
 
 .segmented-control {
-  display: inline-flex;
+  display: flex;
+  width: 100%;
   align-items: center;
   height: 36px;
   padding: 3px;
@@ -354,8 +359,9 @@ body {
 }
 
 .seg-btn {
+  flex: 1;
   height: 28px;
-  padding: 0 11px;
+  padding: 0 8px;
   border: none;
   border-radius: 4px;
   background: transparent;
@@ -1422,7 +1428,33 @@ body {
 .modal-author-row {
   margin: 0 0 12px;
   font-size: 0.96rem;
+  line-height: 1.45;
   color: var(--ink-secondary);
+}
+
+.modal-author-country {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 3px;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+}
+
+.modal-country-flag {
+  display: inline-flex;
+  width: 16px;
+  height: 11px;
+  margin: 0 5px 0 2px;
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14);
+  flex-shrink: 0;
+}
+
+.modal-country-flag svg {
+  width: 100%;
+  height: 100%;
+  display: block;
 }
 
 .author-filter-link {
@@ -1548,28 +1580,6 @@ body {
 
 .accession-row dd.is-muted-value {
   color: var(--ink-muted);
-}
-
-.modal-author-country {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.modal-country-flag {
-  display: inline-flex;
-  width: 18px;
-  height: 12px;
-  border-radius: 2px;
-  overflow: hidden;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14);
-  flex-shrink: 0;
-}
-
-.modal-country-flag svg {
-  width: 100%;
-  height: 100%;
-  display: block;
 }
 
 .modal-awards-list {
@@ -1813,13 +1823,13 @@ body {
    Responsive Breakpoints (Mobile Density: ~12 Books Visible at Once)
    ========================================================================== */
 
-@media (max-width: 1024px) {
+@media (max-width: 1080px) {
   .filter-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 
   .filter-search-desktop {
-    grid-column: span 2;
+    grid-column: span 1;
   }
 }
 

@@ -207,13 +207,12 @@
           </label>
 
           <label class="filter-field">
-            <span class="filter-label">Published</span>
-            <select class="filter-select" x-model="filters.era" aria-label="Filter by published date">
-              <option value="all">All Dates</option>
-              <option value="pre-1950">Before 1950</option>
-              <option value="1950-1989">1950 – 1989</option>
-              <option value="1990-2009">1990 – 2009</option>
-              <option value="2010-plus">2010 – Present</option>
+            <span class="filter-label">Publisher</span>
+            <select class="filter-select" x-model="filters.publisher" aria-label="Filter by publisher">
+              <option value="all">All Publishers</option>
+              <template x-for="publisher in uniquePublishers" :key="publisher">
+                <option :value="publisher" x-text="publisher"></option>
+              </template>
             </select>
           </label>
 
@@ -224,6 +223,17 @@
               <template x-for="country in uniqueCountries" :key="country.code">
                 <option :value="country.code" x-text="`${country.name} (${country.code})`"></option>
               </template>
+            </select>
+          </label>
+
+          <label class="filter-field">
+            <span class="filter-label">Published</span>
+            <select class="filter-select" x-model="filters.era" aria-label="Filter by published date">
+              <option value="all">All Dates</option>
+              <option value="pre-1950">Before 1950</option>
+              <option value="1950-1989">1950 – 1989</option>
+              <option value="1990-2009">1990 – 2009</option>
+              <option value="2010-plus">2010 – Present</option>
             </select>
           </label>
 
@@ -681,6 +691,15 @@
                 >
                   <span x-text="selectedBook.author"></span>
                 </button>
+                <span
+                  class="modal-author-country"
+                  x-show="selectedBook.authorCountryName"
+                >(<span
+                    class="modal-country-flag"
+                    x-show="selectedBook.authorFlagSvg"
+                    x-html="selectedBook.authorFlagSvg"
+                    aria-hidden="true"
+                  ></span><span x-text="selectedBook.authorCountryName"></span>)</span>
               </p>
 
               <!-- Read Status & Rating Summary -->
@@ -764,19 +783,6 @@
                 <div class="accession-row">
                   <dt>Length</dt>
                   <dd class="tabular-nums" x-text="selectedBook.lengthDisplay"></dd>
-                </div>
-
-                <div class="accession-row" x-show="selectedBook.authorCountryName">
-                  <dt>Author Country</dt>
-                  <dd class="modal-author-country">
-                    <span
-                      class="modal-country-flag"
-                      x-show="selectedBook.authorFlagSvg"
-                      x-html="selectedBook.authorFlagSvg"
-                      aria-hidden="true"
-                    ></span>
-                    <span x-text="selectedBook.authorCountryName"></span>
-                  </dd>
                 </div>
 
                 <div class="accession-row" x-show="selectedBook.publishedDate || !selectedBook.originalPublishedDate">

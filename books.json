@@ -3328,13 +3328,13 @@
       {
         "date": "2026-12-04",
         "dnf": false,
-        "rating": 5,
-        "ratingLabel": "S - Masterpiece",
+        "rating": 3,
+        "ratingLabel": "B - Solid",
         "notes": "Read Oxford World Classics edition new translation by Verity (chosen over the Shewring translation). A bit difficult to read but awe inspiring to consider that such a tale was written in 800 BC"
       }
     ],
-    "rating": 5,
-    "ratingLabel": "S - Masterpiece"
+    "rating": 3,
+    "ratingLabel": "B - Solid"
   },
   {
     "id": "a-thousand-splendid-suns-hosseini-2007",
@@ -5545,16 +5545,16 @@
     "title": "Goodbye, Columbus",
     "author": "Philip Roth",
     "authorLastName": "Roth",
-    "isbn": "",
+    "isbn": "9780063499676",
     "coverId": 8316923,
     "workKey": "/works/OL74657W",
     "pages": 304,
     "words": "88,000",
-    "publishedDate": "2012",
+    "publishedDate": "2026",
     "originalPublishedDate": "1959",
     "translator": "",
     "genre": "Short Stories, Literary Fiction",
-    "publisher": "Mariner Books",
+    "publisher": "Mariner Classics",
     "awards": [
       {
         "award": "National Book Award for Fiction",

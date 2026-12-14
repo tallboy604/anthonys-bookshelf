@@ -12,6 +12,7 @@ const DEFAULT_FILTERS = {
   search: '',
   author: 'all',
   genre: 'all',
+  publisher: 'all',
   era: 'all',
   country: 'all',
   readStatus: 'all',
@@ -405,10 +406,21 @@ function createBookshelfApp() {
         .sort((a, b) => a.name.localeCompare(b.name));
     },
 
+    get uniquePublishers() {
+      const set = new Set();
+      for (const book of this.books) {
+        if (book.publisher) {
+          set.add(book.publisher);
+        }
+      }
+      return [...set].sort((a, b) => a.localeCompare(b));
+    },
+
     get activeFilterCount() {
       let count = 0;
       if (this.filters.author !== 'all') count += 1;
       if (this.filters.genre !== 'all') count += 1;
+      if (this.filters.publisher !== 'all') count += 1;
       if (this.filters.era !== 'all') count += 1;
       if (this.filters.country !== 'all') count += 1;
       if (this.activeView === 'shelf' && this.filters.readStatus !== 'all') count += 1;

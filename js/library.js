@@ -97,6 +97,99 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
   };
 }
 
+/**
+ * Resolves translator name and ID from authors.json lookup map.
+ * Supports string ID, array of IDs, comma-separated IDs, and backwards-compatible raw string.
+ * @param {Record<string, any>} raw
+ * @param {Record<string, any>} [authorsMap={}]
+ * @returns {{ translator: string, translatorId: string, translatorIds: string[] }}
+ */
+export function resolveTranslatorInfo(raw, authorsMap = {}) {
+  const ref =
+    raw.translatorId !== undefined && raw.translatorId !== null && raw.translatorId !== ''
+      ? raw.translatorId
+      : raw.translator !== undefined && raw.translator !== null
+        ? raw.translator
+        : '';
+
+  if (!ref) {
+    return { translator: '', translatorId: '', translatorIds: [] };
+  }
+
+  if (Array.isArray(ref)) {
+    const ids = [];
+    const names = [];
+    for (const item of ref) {
+      const id = String(item || '').trim();
+      if (!id) continue;
+      ids.push(id);
+      const entry =
+        authorsMap && typeof authorsMap === 'object'
+          ? authorsMap[id] || authorsMap[id.toLowerCase()]
+          : null;
+      names.push(formatAuthorDisplayName(entry) || id);
+    }
+    const translator =
+      names.length <= 2 ? names.join(' & ') : `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
+    return {
+      translator,
+      translatorId: ids.join('-'),
+      translatorIds: ids
+    };
+  }
+
+  const rawStr = String(ref).trim();
+  if (!rawStr) {
+    return { translator: '', translatorId: '', translatorIds: [] };
+  }
+
+  if (rawStr.includes(',')) {
+    const parts = rawStr.split(',').map((p) => p.trim()).filter(Boolean);
+    const ids = [];
+    const names = [];
+    for (const part of parts) {
+      ids.push(part);
+      const entry =
+        authorsMap && typeof authorsMap === 'object'
+          ? authorsMap[part] || authorsMap[part.toLowerCase()]
+          : null;
+      names.push(formatAuthorDisplayName(entry) || part);
+    }
+    const translator =
+      names.length <= 2 ? names.join(' & ') : `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
+    return {
+      translator,
+      translatorId: rawStr,
+      translatorIds: ids
+    };
+  }
+
+  let entry =
+    authorsMap && typeof authorsMap === 'object'
+      ? authorsMap[rawStr] || authorsMap[rawStr.toLowerCase()]
+      : null;
+
+  if (!entry && authorsMap && typeof authorsMap === 'object') {
+    for (const candidate of Object.values(authorsMap)) {
+      if (
+        candidate &&
+        typeof candidate === 'object' &&
+        (candidate.displayName === rawStr || formatAuthorDisplayName(candidate) === rawStr)
+      ) {
+        entry = candidate;
+        break;
+      }
+    }
+  }
+
+  const translator = formatAuthorDisplayName(entry) || rawStr;
+  return {
+    translator,
+    translatorId: rawStr,
+    translatorIds: [rawStr]
+  };
+}
+
 const CURATED_COVER_PALETTE = [
   { spineColor: '#8E3B2E', textColor: '#F6EDE0' },
   { spineColor: '#2C3E4C', textColor: '#F3EFE6' },
@@ -670,6 +763,8 @@ export function normalizeBook(
   const title = String(raw.title || 'Untitled Volume').trim();
   const authorInfo = resolveAuthorInfo(raw, authorsMap, countriesMap);
   const { author, authorLastName, authorId } = authorInfo;
+  const translatorInfo = resolveTranslatorInfo(raw, authorsMap);
+  const { translator, translatorId, translatorIds } = translatorInfo;
   const id = String(raw.id || `${title}-${author}-${index}`)
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
@@ -783,7 +878,9 @@ export function normalizeBook(
     publishedDate: raw.publishedDate ? String(raw.publishedDate).trim() : '',
     originalPublishedDate: raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : '',
     effectiveYear,
-    translator: raw.translator ? String(raw.translator).trim() : '',
+    translator,
+    translatorId,
+    translatorIds,
     genre: resolvedGenres.genreDisplay,
     genres: resolvedGenres.genres,
     genreIds: resolvedGenres.genreIds,

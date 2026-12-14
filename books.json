@@ -10,7 +10,7 @@
     "words": "156,000",
     "publishedDate": "1973",
     "originalPublishedDate": "1972",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "FAN",
       "CLS"
@@ -42,7 +42,7 @@
     "words": "156,000",
     "publishedDate": "2010",
     "originalPublishedDate": "1972",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "FAN",
       "CLS"
@@ -74,7 +74,7 @@
     "words": "25,000",
     "publishedDate": "1960",
     "originalPublishedDate": "c. 2100 BC",
-    "translator": "N. K. Sandars",
+    "translatorId": "sandars-n",
     "genres": [
       "EPP",
       "CLS"
@@ -93,7 +93,7 @@
     "words": "70,000",
     "publishedDate": "1986",
     "originalPublishedDate": "1951",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -118,7 +118,7 @@
     "words": "75,000",
     "publishedDate": "1983",
     "originalPublishedDate": "1952",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -143,7 +143,7 @@
     "words": "140,000",
     "publishedDate": "1983",
     "originalPublishedDate": "1982",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -174,7 +174,7 @@
     "words": "135,000",
     "publishedDate": "1989",
     "originalPublishedDate": "1988",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -199,7 +199,7 @@
     "words": "155,000",
     "publishedDate": "1985",
     "originalPublishedDate": "1985",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -224,7 +224,7 @@
     "words": "75,000",
     "publishedDate": "1986",
     "originalPublishedDate": "1953",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -249,7 +249,7 @@
     "words": "95,000",
     "publishedDate": "1984",
     "originalPublishedDate": "1972",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -286,7 +286,7 @@
     "words": "145,000",
     "publishedDate": "1984",
     "originalPublishedDate": "1983",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -317,7 +317,7 @@
     "words": "180,000",
     "publishedDate": "2000",
     "originalPublishedDate": "2000",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "SPF"
@@ -349,7 +349,7 @@
     "words": "55,000",
     "publishedDate": "2004",
     "originalPublishedDate": "c. 180 AD",
-    "translator": "Maxwell Staniforth",
+    "translatorId": "staniforth-maxwell",
     "genres": [
       "PHL"
     ],
@@ -367,7 +367,7 @@
     "words": "161,000",
     "publishedDate": "2003",
     "originalPublishedDate": "1815",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "CLS"
     ],
@@ -385,7 +385,7 @@
     "words": "65,000",
     "publishedDate": "2007",
     "originalPublishedDate": "2007",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "BIO"
@@ -404,7 +404,7 @@
     "words": "360,000",
     "publishedDate": "2009",
     "originalPublishedDate": "2004",
-    "translator": "Natasha Wimmer",
+    "translatorId": "wimmer-natasha",
     "genres": [
       "LIT"
     ],
@@ -435,7 +435,7 @@
     "words": "45,000",
     "publishedDate": "2010",
     "originalPublishedDate": "2000",
-    "translator": "Chris Andrews",
+    "translatorId": "andrews-chris",
     "genres": [
       "SS",
       "LIT"
@@ -454,7 +454,7 @@
     "words": "230,000",
     "publishedDate": "2008",
     "originalPublishedDate": "1998",
-    "translator": "Natasha Wimmer",
+    "translatorId": "wimmer-natasha",
     "genres": [
       "LIT"
     ],
@@ -485,7 +485,7 @@
     "words": "50,000",
     "publishedDate": "1993",
     "originalPublishedDate": "1944",
-    "translator": "Anthony Kerrigan",
+    "translatorId": "kerrigan-anthony",
     "genres": [
       "MGR",
       "SS"
@@ -511,7 +511,7 @@
     "words": "75,000",
     "publishedDate": "1986",
     "originalPublishedDate": "1940",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MYS",
       "DET"
@@ -530,7 +530,7 @@
     "words": "80,000",
     "publishedDate": "2002",
     "originalPublishedDate": "2001",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "TRV",
       "FOD"
@@ -549,7 +549,7 @@
     "words": "95,000",
     "publishedDate": "2007",
     "originalPublishedDate": "2000",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "FOD"
@@ -568,7 +568,7 @@
     "words": "85,000",
     "publishedDate": "2010",
     "originalPublishedDate": "2010",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "FOD"
@@ -587,7 +587,7 @@
     "words": "12,000",
     "publishedDate": "2012",
     "originalPublishedDate": "2012",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GNOV",
       "ACT"
@@ -606,7 +606,7 @@
     "words": "10,000",
     "publishedDate": "2018",
     "originalPublishedDate": "2018",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GNOV",
       "HOR",
@@ -626,7 +626,7 @@
     "words": "12,000",
     "publishedDate": "2015",
     "originalPublishedDate": "2015",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GNOV",
       "ACT"
@@ -645,7 +645,7 @@
     "words": "68,000",
     "publishedDate": "1984",
     "originalPublishedDate": "1950",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -663,7 +663,7 @@
     "words": "185,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1847",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GROM",
       "VIC"
@@ -682,7 +682,7 @@
     "words": "115,000",
     "publishedDate": "2003",
     "originalPublishedDate": "1847",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GFIC",
       "VIC"
@@ -701,7 +701,7 @@
     "words": "110,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1931",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC"
     ],
@@ -732,7 +732,7 @@
     "words": "135,000",
     "publishedDate": "1996",
     "originalPublishedDate": "1967",
-    "translator": "Mirra Ginsburg",
+    "translatorId": "ginsburg-mirra",
     "genres": [
       "MGR",
       "SAT",
@@ -752,7 +752,7 @@
     "words": "95,000",
     "publishedDate": "2019",
     "originalPublishedDate": "1993",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "DYS",
       "SF"
@@ -778,7 +778,7 @@
     "words": "75,000",
     "publishedDate": "1938",
     "originalPublishedDate": "1938",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "NF"
@@ -797,7 +797,7 @@
     "words": "40,000",
     "publishedDate": "1997",
     "originalPublishedDate": "1972",
-    "translator": "William Weaver",
+    "translatorId": "weaver-william",
     "genres": [
       "PMF",
       "MGR"
@@ -816,7 +816,7 @@
     "words": "36,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1942",
-    "translator": "Joseph Laredo",
+    "translatorId": "laredo-joseph",
     "genres": [
       "PHF",
       "CLS"
@@ -842,7 +842,7 @@
     "words": "88,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1947",
-    "translator": "Robin Buss",
+    "translatorId": "buss-robin",
     "genres": [
       "PHF",
       "CLS"
@@ -868,7 +868,7 @@
     "words": "220,000",
     "publishedDate": "2004",
     "originalPublishedDate": "1947",
-    "translator": "Stuart Gilbert & Justin O'Brien",
+    "translatorId": "gilbert-stuart-o-brien-justin",
     "genres": [
       "PHF",
       "ESS"
@@ -894,7 +894,7 @@
     "words": "116,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1966",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "TCRM",
       "NF"
@@ -920,7 +920,7 @@
     "words": "125,000",
     "publishedDate": "2001",
     "originalPublishedDate": "2001",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "CRM",
       "THR"
@@ -939,7 +939,7 @@
     "words": "200,000",
     "publishedDate": "1987",
     "originalPublishedDate": "1986",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "BIO"
@@ -958,7 +958,7 @@
     "words": "53,000",
     "publishedDate": "2011",
     "originalPublishedDate": "1939",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MYS",
       "CRM"
@@ -977,7 +977,7 @@
     "words": "68,000",
     "publishedDate": "1974",
     "originalPublishedDate": "1973",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -1026,7 +1026,7 @@
     "words": "450,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1993",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "ADV"
@@ -1045,7 +1045,7 @@
     "words": "135,000",
     "publishedDate": "1983",
     "originalPublishedDate": "1962",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "WAR"
@@ -1064,7 +1064,7 @@
     "words": "487,000",
     "publishedDate": "1981",
     "originalPublishedDate": "1981",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "ADV"
@@ -1083,7 +1083,7 @@
     "words": "470,000",
     "publishedDate": "1986",
     "originalPublishedDate": "1975",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "ADV"
@@ -1102,7 +1102,7 @@
     "words": "310,000",
     "publishedDate": "1986",
     "originalPublishedDate": "1966",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "ADV"
@@ -1121,7 +1121,7 @@
     "words": "481,000",
     "publishedDate": "1987",
     "originalPublishedDate": "1986",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "ADV"
@@ -1140,7 +1140,7 @@
     "words": "260,000",
     "publishedDate": "1976",
     "originalPublishedDate": "1947",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "ADV"
@@ -1159,7 +1159,7 @@
     "words": "135,000",
     "publishedDate": "2006",
     "originalPublishedDate": "2006",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "SAT"
@@ -1178,7 +1178,7 @@
     "words": "65,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1994",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "LIT"
@@ -1197,7 +1197,7 @@
     "words": "110,000",
     "publishedDate": "1995",
     "originalPublishedDate": "1995",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "SAT"
@@ -1216,7 +1216,7 @@
     "words": "104,000",
     "publishedDate": "1969",
     "originalPublishedDate": "1968",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MYS",
       "MTH"
@@ -1242,7 +1242,7 @@
     "words": "105,000",
     "publishedDate": "1997",
     "originalPublishedDate": "1996",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "TTH"
     ],
@@ -1260,7 +1260,7 @@
     "words": "95,000",
     "publishedDate": "1981",
     "originalPublishedDate": "1980",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "THR"
@@ -1279,7 +1279,7 @@
     "words": "52,000",
     "publishedDate": "1988",
     "originalPublishedDate": "1976",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "ADV"
@@ -1298,7 +1298,7 @@
     "words": "120,000",
     "publishedDate": "1991",
     "originalPublishedDate": "1990",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "TTH"
@@ -1317,7 +1317,7 @@
     "words": "125,000",
     "publishedDate": "2007",
     "originalPublishedDate": "2006",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "TTH"
@@ -1336,7 +1336,7 @@
     "words": "96,000",
     "publishedDate": "2003",
     "originalPublishedDate": "2002",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "TTH"
@@ -1355,7 +1355,7 @@
     "words": "120,000",
     "publishedDate": "1992",
     "originalPublishedDate": "1992",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "CRM",
       "THR"
@@ -1374,7 +1374,7 @@
     "words": "110,000",
     "publishedDate": "1993",
     "originalPublishedDate": "1987",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "TTH"
@@ -1393,7 +1393,7 @@
     "words": "156,000",
     "publishedDate": "2005",
     "originalPublishedDate": "2004",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "TTH"
     ],
@@ -1411,7 +1411,7 @@
     "words": "74,000",
     "publishedDate": "1970",
     "originalPublishedDate": "1969",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "TTH"
@@ -1430,7 +1430,7 @@
     "words": "80,000",
     "publishedDate": "1976",
     "originalPublishedDate": "1975",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "THR"
@@ -1449,7 +1449,7 @@
     "words": "98,000",
     "publishedDate": "1996",
     "originalPublishedDate": "1995",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "TTH"
@@ -1468,7 +1468,7 @@
     "words": "65,000",
     "publishedDate": "1973",
     "originalPublishedDate": "1972",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "TTH"
@@ -1487,7 +1487,7 @@
     "words": "145,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1999",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "HFIC"
@@ -1506,7 +1506,7 @@
     "words": "60,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1998",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -1537,7 +1537,7 @@
     "words": "55,000",
     "publishedDate": "2004",
     "originalPublishedDate": "2003",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "PMF"
@@ -1556,7 +1556,7 @@
     "words": "140,000",
     "publishedDate": "1989",
     "originalPublishedDate": "1988",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "THR"
@@ -1588,7 +1588,7 @@
     "words": "105,000",
     "publishedDate": "2009",
     "originalPublishedDate": "1985",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PMF",
       "SAT"
@@ -1614,7 +1614,7 @@
     "words": "85,000",
     "publishedDate": "2011",
     "originalPublishedDate": "2011",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WST",
       "DCM"
@@ -1652,7 +1652,7 @@
     "words": "67,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1969",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -1670,7 +1670,7 @@
     "words": "185,000",
     "publishedDate": "2003",
     "originalPublishedDate": "1861",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "VIC",
       "BLD"
@@ -1689,7 +1689,7 @@
     "words": "160,000",
     "publishedDate": "2014",
     "originalPublishedDate": "2014",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC"
     ],
@@ -1720,7 +1720,7 @@
     "words": "185,000",
     "publishedDate": "2021",
     "originalPublishedDate": "2021",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "SPF"
@@ -1746,7 +1746,7 @@
     "words": "215,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1866",
-    "translator": "Constance Garnett",
+    "translatorId": "garnett-constance",
     "genres": [
       "PSYF",
       "CLS"
@@ -1765,7 +1765,7 @@
     "words": "245,000",
     "publishedDate": "2008",
     "originalPublishedDate": "1872",
-    "translator": "Constance Garnett",
+    "translatorId": "garnett-constance",
     "genres": [
       "PLF",
       "PHF"
@@ -1784,7 +1784,7 @@
     "words": "210,000",
     "publishedDate": "2015",
     "originalPublishedDate": "1864",
-    "translator": "Constance Garnett",
+    "translatorId": "garnett-constance",
     "genres": [
       "PHF",
       "CLS"
@@ -1803,7 +1803,7 @@
     "words": "365,000",
     "publishedDate": "2007",
     "originalPublishedDate": "1880",
-    "translator": "Constance Garnett",
+    "translatorId": "garnett-constance",
     "genres": [
       "PHF",
       "CLS"
@@ -1822,7 +1822,7 @@
     "words": "165,000",
     "publishedDate": "2010",
     "originalPublishedDate": "1862 / 1866",
-    "translator": "Constance Garnett",
+    "translatorId": "garnett-constance",
     "genres": [
       "LIT",
       "SAB"
@@ -1841,7 +1841,7 @@
     "words": "240,000",
     "publishedDate": "2004",
     "originalPublishedDate": "1869",
-    "translator": "Constance Garnett",
+    "translatorId": "garnett-constance",
     "genres": [
       "PSYF",
       "CLS"
@@ -1860,7 +1860,7 @@
     "words": "380,000",
     "publishedDate": "2003",
     "originalPublishedDate": "1930",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MYS",
       "DET"
@@ -1879,7 +1879,7 @@
     "words": "60,000",
     "publishedDate": "1998",
     "originalPublishedDate": "1902",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MYS",
       "DET"
@@ -1898,7 +1898,7 @@
     "words": "12,000",
     "publishedDate": "2019",
     "originalPublishedDate": "2019",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "POE"
     ],
@@ -1923,7 +1923,7 @@
     "words": "315,000",
     "publishedDate": "1998",
     "originalPublishedDate": "1871",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "VIC",
       "LRL"
@@ -1942,7 +1942,7 @@
     "words": "65,000",
     "publishedDate": "2016",
     "originalPublishedDate": "1966",
-    "translator": "William Johnston",
+    "translatorId": "johnston-william",
     "genres": [
       "HFIC",
       "LIT"
@@ -1968,7 +1968,7 @@
     "words": "70,000",
     "publishedDate": "1990",
     "originalPublishedDate": "1930",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SGO",
       "LIT"
@@ -1994,7 +1994,7 @@
     "words": "95,000",
     "publishedDate": "2014",
     "originalPublishedDate": "1929",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SGO",
       "LIT"
@@ -2020,7 +2020,7 @@
     "words": "165,000",
     "publishedDate": "2016",
     "originalPublishedDate": "2015",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "SPT",
@@ -2047,7 +2047,7 @@
     "words": "48,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1925",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -2066,7 +2066,7 @@
     "words": "44,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1953",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2085,7 +2085,7 @@
     "words": "59,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1956",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2104,7 +2104,7 @@
     "words": "70,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1958",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2123,7 +2123,7 @@
     "words": "55,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1960",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2142,7 +2142,7 @@
     "words": "78,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1957",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2161,7 +2161,7 @@
     "words": "77,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1959",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2180,7 +2180,7 @@
     "words": "54,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1954",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2199,7 +2199,7 @@
     "words": "65,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1955",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2218,7 +2218,7 @@
     "words": "32,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1966",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2237,7 +2237,7 @@
     "words": "70,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1963",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2256,7 +2256,7 @@
     "words": "43,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1965",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2275,7 +2275,7 @@
     "words": "42,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1962",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2294,7 +2294,7 @@
     "words": "68,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1961",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2313,7 +2313,7 @@
     "words": "66,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1964",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SPY",
       "THR"
@@ -2332,7 +2332,7 @@
     "words": "400,000",
     "publishedDate": "1990",
     "originalPublishedDate": "1989",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC"
     ],
@@ -2350,7 +2350,7 @@
     "words": "245,000",
     "publishedDate": "2004",
     "originalPublishedDate": "1965",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PMF",
       "PSYT"
@@ -2369,7 +2369,7 @@
     "words": "45,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1946",
-    "translator": "Ilse Lasch",
+    "translatorId": "lasch-ilse",
     "genres": [
       "MEM",
       "PSY"
@@ -2388,7 +2388,7 @@
     "words": "160,000",
     "publishedDate": "2021",
     "originalPublishedDate": "2021",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "ANT"
@@ -2407,7 +2407,7 @@
     "words": "145,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1967",
-    "translator": "Gregory Rabassa",
+    "translatorId": "rabassa-gregory",
     "genres": [
       "MGR"
     ],
@@ -2438,7 +2438,7 @@
     "words": "85,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1975",
-    "translator": "Gregory Rabassa",
+    "translatorId": "rabassa-gregory",
     "genres": [
       "MGR",
       "LIT",
@@ -2465,7 +2465,7 @@
     "words": "112,000",
     "publishedDate": "1998",
     "originalPublishedDate": "1996",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "ADV",
       "THR"
@@ -2491,7 +2491,7 @@
     "words": "60,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1954",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "ALGF",
       "CLS"
@@ -2517,7 +2517,7 @@
     "words": "85,000",
     "publishedDate": "2022",
     "originalPublishedDate": "2005",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "LIT"
@@ -2543,7 +2543,7 @@
     "words": "1,500",
     "publishedDate": "2016",
     "originalPublishedDate": "2016",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "CPB"
     ],
@@ -2568,7 +2568,7 @@
     "words": "190,000",
     "publishedDate": "2022",
     "originalPublishedDate": "2022",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HIS",
       "NF"
@@ -2587,7 +2587,7 @@
     "words": "60,000",
     "publishedDate": "2018",
     "originalPublishedDate": "2018",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PSCI",
       "NF"
@@ -2606,7 +2606,7 @@
     "words": "160,000",
     "publishedDate": "1991",
     "originalPublishedDate": "1961",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -2631,7 +2631,7 @@
     "words": "75,000",
     "publishedDate": "2014",
     "originalPublishedDate": "1929",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WAR",
       "MOD"
@@ -2657,7 +2657,7 @@
     "words": "55,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1964",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "NF",
@@ -2684,7 +2684,7 @@
     "words": "255,000",
     "publishedDate": "1998",
     "originalPublishedDate": "1987",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "LIT"
@@ -2710,7 +2710,7 @@
     "words": "27,000",
     "publishedDate": "1995",
     "originalPublishedDate": "1952",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "NOV"
@@ -2742,7 +2742,7 @@
     "words": "70,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1926",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MOD",
       "LIT"
@@ -2768,7 +2768,7 @@
     "words": "188,000",
     "publishedDate": "1972",
     "originalPublishedDate": "1965",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -2799,7 +2799,7 @@
     "words": "240,000",
     "publishedDate": "2003",
     "originalPublishedDate": "c. 430 BC",
-    "translator": "Aubrey de Sélincourt",
+    "translatorId": "de-selincourt-aubrey",
     "genres": [
       "HIS",
       "AHIS"
@@ -2818,7 +2818,7 @@
     "words": "105,000",
     "publishedDate": "1971",
     "originalPublishedDate": "1930",
-    "translator": "Ursule Molinaro",
+    "translatorId": "molinaro-ursule",
     "genres": [
       "PHF"
     ],
@@ -2843,7 +2843,7 @@
     "words": "52,000",
     "publishedDate": "1973",
     "originalPublishedDate": "1904",
-    "translator": "Michael Roloff",
+    "translatorId": "roloff-michael",
     "genres": [
       "BLD",
       "LIT"
@@ -2875,7 +2875,7 @@
     "words": "40,000",
     "publishedDate": "1981",
     "originalPublishedDate": "1922",
-    "translator": "Hilda Rosner",
+    "translatorId": "rosner-hilda",
     "genres": [
       "PHF"
     ],
@@ -2900,7 +2900,7 @@
     "words": "75,000",
     "publishedDate": "1965",
     "originalPublishedDate": "1927",
-    "translator": "Basil Creighton",
+    "translatorId": "creighton-basil",
     "genres": [
       "PHF",
       "MOD"
@@ -2926,7 +2926,7 @@
     "words": "30,000",
     "publishedDate": "1972",
     "originalPublishedDate": "1932",
-    "translator": "Hilda Rosner",
+    "translatorId": "rosner-hilda",
     "genres": [
       "PHF",
       "NOV"
@@ -2952,7 +2952,7 @@
     "words": "3,000",
     "publishedDate": "2017",
     "originalPublishedDate": "2017",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "INF",
       "CHN"
@@ -2978,7 +2978,7 @@
     "words": "130,000",
     "publishedDate": "2003",
     "originalPublishedDate": "c. 700 BC",
-    "translator": "E. V. Rieu",
+    "translatorId": "rieu-e",
     "genres": [
       "EPP",
       "CLS"
@@ -2997,7 +2997,7 @@
     "words": "121,000",
     "publishedDate": "2016",
     "originalPublishedDate": "c. 8th century BC",
-    "translator": "Anthony Verity",
+    "translatorId": "verity-anthony",
     "genres": [
       "EPP",
       "CLS",
@@ -3017,7 +3017,7 @@
     "words": "105,000",
     "publishedDate": "2007",
     "originalPublishedDate": "2007",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC"
     ],
@@ -3042,7 +3042,7 @@
     "words": "145,000",
     "publishedDate": "2009",
     "originalPublishedDate": "2008",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "GFIC"
@@ -3061,7 +3061,7 @@
     "words": "64,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1932",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "DYS",
       "SF"
@@ -3080,7 +3080,7 @@
     "words": "95,000",
     "publishedDate": "2021",
     "originalPublishedDate": "2021",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "LIT"
@@ -3112,7 +3112,7 @@
     "words": "88,000",
     "publishedDate": "2006",
     "originalPublishedDate": "2005",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "DYS",
       "SF"
@@ -3144,7 +3144,7 @@
     "words": "42,000",
     "publishedDate": "2009",
     "originalPublishedDate": "1992",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "LIT"
@@ -3163,7 +3163,7 @@
     "words": "24,000",
     "publishedDate": "2012",
     "originalPublishedDate": "2011",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "NOV",
       "LIT",
@@ -3190,7 +3190,7 @@
     "words": "215,000",
     "publishedDate": "2008",
     "originalPublishedDate": "2007",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WAR",
       "HFIC"
@@ -3222,7 +3222,7 @@
     "words": "84,000",
     "publishedDate": "1964",
     "originalPublishedDate": "1916",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS",
@@ -3242,7 +3242,7 @@
     "words": "67,000",
     "publishedDate": "1991",
     "originalPublishedDate": "1914",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "MOD"
@@ -3261,7 +3261,7 @@
     "words": "67,000",
     "publishedDate": "1969",
     "originalPublishedDate": "1914",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "LIT",
@@ -3281,7 +3281,7 @@
     "words": "218,000",
     "publishedDate": "1976",
     "originalPublishedDate": "1939",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -3300,7 +3300,7 @@
     "words": "265,000",
     "publishedDate": "1986",
     "originalPublishedDate": "1922",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -3319,7 +3319,7 @@
     "words": "75,000",
     "publishedDate": "2005",
     "originalPublishedDate": "1915",
-    "translator": "Michael Hofmann",
+    "translatorId": "hofmann-michael",
     "genres": [
       "MOD",
       "SS"
@@ -3338,7 +3338,7 @@
     "words": "125,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1926",
-    "translator": "Willa & Edwin Muir",
+    "translatorId": "muir-willa-muir-edwin",
     "genres": [
       "MOD",
       "ABS"
@@ -3357,7 +3357,7 @@
     "words": "85,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1925",
-    "translator": "Willa & Edwin Muir",
+    "translatorId": "muir-willa-muir-edwin",
     "genres": [
       "MOD",
       "ABS"
@@ -3376,7 +3376,7 @@
     "words": "44,000",
     "publishedDate": "1996",
     "originalPublishedDate": "1948",
-    "translator": "Edward G. Seidensticker",
+    "translatorId": "seidensticker-edward",
     "genres": [
       "LIT",
       "CLS"
@@ -3402,7 +3402,7 @@
     "words": "72,000",
     "publishedDate": "2005",
     "originalPublishedDate": "1966",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "LIT"
@@ -3434,7 +3434,7 @@
     "words": "135,000",
     "publishedDate": "1982",
     "originalPublishedDate": "1981",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "TCRM",
       "BIO",
@@ -3467,7 +3467,7 @@
     "words": "472,000",
     "publishedDate": "1990",
     "originalPublishedDate": "1978",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HOR",
       "PA"
@@ -3493,7 +3493,7 @@
     "words": "210,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1998",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "LIT"
@@ -3525,7 +3525,7 @@
     "words": "78,000",
     "publishedDate": "1983",
     "originalPublishedDate": "1981",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC"
     ],
@@ -3556,7 +3556,7 @@
     "words": "86,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1984",
-    "translator": "Michael Henry Heim",
+    "translatorId": "heim-michael",
     "genres": [
       "LIT",
       "PHF",
@@ -3583,7 +3583,7 @@
     "words": "650,000",
     "publishedDate": "1972",
     "originalPublishedDate": "1610",
-    "translator": "Clement Egerton",
+    "translatorId": "egerton-clement",
     "genres": [
       "CLS",
       "FIC"
@@ -3602,7 +3602,7 @@
     "words": "165,000",
     "publishedDate": "2008",
     "originalPublishedDate": "2005",
-    "translator": "Reg Keeland",
+    "translatorId": "keeland-reg",
     "genres": [
       "CRM",
       "THR",
@@ -3635,7 +3635,7 @@
     "words": "70,000",
     "publishedDate": "2010",
     "originalPublishedDate": "1963",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "ESP",
       "THR"
@@ -3667,7 +3667,7 @@
     "words": "115,000",
     "publishedDate": "2018",
     "originalPublishedDate": "1974",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "ESP",
       "THR"
@@ -3693,7 +3693,7 @@
     "words": "50,000",
     "publishedDate": "1973",
     "originalPublishedDate": "1971",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -3718,7 +3718,7 @@
     "words": "90,000",
     "publishedDate": "1969",
     "originalPublishedDate": "1969",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -3749,7 +3749,7 @@
     "words": "100,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1960",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SGO",
       "LIT",
@@ -3782,7 +3782,7 @@
     "words": "65,000",
     "publishedDate": "2002",
     "originalPublishedDate": "1961",
-    "translator": "Joanna Kilmartin & Steve Cox",
+    "translatorId": "kilmartin-joanna-cox-steve",
     "genres": [
       "SF",
       "PHF"
@@ -3801,7 +3801,7 @@
     "words": "95,000",
     "publishedDate": "2004",
     "originalPublishedDate": "2003",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MEM",
       "BIO"
@@ -3820,7 +3820,7 @@
     "words": "32,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1903",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "ADV",
       "CLS"
@@ -3839,7 +3839,7 @@
     "words": "35,000",
     "publishedDate": "1992",
     "originalPublishedDate": "1532",
-    "translator": "W. K. Marriott",
+    "translatorId": "marriott-w",
     "genres": [
       "PLPH",
       "NF"
@@ -3858,7 +3858,7 @@
     "words": "165,000",
     "publishedDate": "1992",
     "originalPublishedDate": "1965",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "BIO"
     ],
@@ -3883,7 +3883,7 @@
     "words": "125,000",
     "publishedDate": "2023",
     "originalPublishedDate": "2022",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "ESP",
@@ -3903,7 +3903,7 @@
     "words": "240,000",
     "publishedDate": "2008",
     "originalPublishedDate": "2008",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MYT",
       "REF"
@@ -3922,7 +3922,7 @@
     "words": "322,000",
     "publishedDate": "2011",
     "originalPublishedDate": "1998",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "FAN",
       "EPF"
@@ -3954,7 +3954,7 @@
     "words": "413,000",
     "publishedDate": "2013",
     "originalPublishedDate": "2011",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "FAN",
       "EPF"
@@ -3992,7 +3992,7 @@
     "words": "297,000",
     "publishedDate": "2011",
     "originalPublishedDate": "2005",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "FAN",
       "EPF"
@@ -4030,7 +4030,7 @@
     "words": "297,000",
     "publishedDate": "2011",
     "originalPublishedDate": "1996",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "FAN",
       "EPF"
@@ -4068,7 +4068,7 @@
     "words": "415,000",
     "publishedDate": "2011",
     "originalPublishedDate": "2000",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "FAN",
       "EPF"
@@ -4106,7 +4106,7 @@
     "words": "155,000",
     "publishedDate": "1992",
     "originalPublishedDate": "1985",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WST",
       "LIT"
@@ -4125,7 +4125,7 @@
     "words": "75,000",
     "publishedDate": "2006",
     "originalPublishedDate": "2005",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "THR",
       "WST",
@@ -4145,7 +4145,7 @@
     "words": "55,000",
     "publishedDate": "2023",
     "originalPublishedDate": "2022",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "PHF"
@@ -4164,7 +4164,7 @@
     "words": "99,277",
     "publishedDate": "1999",
     "originalPublishedDate": "1992",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WST",
       "LIT"
@@ -4202,7 +4202,7 @@
     "words": "130,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1994",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WST",
       "LIT"
@@ -4228,7 +4228,7 @@
     "words": "86,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1998",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WST",
       "LIT"
@@ -4254,7 +4254,7 @@
     "words": "120,000",
     "publishedDate": "2023",
     "originalPublishedDate": "2022",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -4272,7 +4272,7 @@
     "words": "65,000",
     "publishedDate": "2007",
     "originalPublishedDate": "2006",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PA",
       "LIT"
@@ -4304,7 +4304,7 @@
     "words": "125,000",
     "publishedDate": "2002",
     "originalPublishedDate": "2001",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "LIT"
@@ -4336,7 +4336,7 @@
     "words": "365,000",
     "publishedDate": "1985",
     "originalPublishedDate": "1985",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WST",
       "HFIC",
@@ -4369,7 +4369,7 @@
     "words": "135,000",
     "publishedDate": "2016",
     "originalPublishedDate": "1924",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "CLS",
       "SS"
@@ -4388,7 +4388,7 @@
     "words": "210,000",
     "publishedDate": "1981",
     "originalPublishedDate": "1851",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "ADV",
       "CLS"
@@ -4407,7 +4407,7 @@
     "words": "115,000",
     "publishedDate": "2020",
     "originalPublishedDate": "2018",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MYTF",
       "FAN"
@@ -4439,7 +4439,7 @@
     "words": "110,000",
     "publishedDate": "1984",
     "originalPublishedDate": "1959",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PA",
       "SF"
@@ -4465,7 +4465,7 @@
     "words": "135,000",
     "publishedDate": "1990",
     "originalPublishedDate": "1969",
-    "translator": "Michael Gallagher",
+    "translatorId": "gallagher-michael",
     "genres": [
       "HFIC",
       "LIT"
@@ -4484,7 +4484,7 @@
     "words": "45,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1963",
-    "translator": "John Nathan",
+    "translatorId": "nathan-john",
     "genres": [
       "LIT",
       "PSYF"
@@ -4503,7 +4503,7 @@
     "words": "62,000",
     "publishedDate": "2010",
     "originalPublishedDate": "1968",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -4529,7 +4529,7 @@
     "words": "47,000",
     "publishedDate": "2008",
     "originalPublishedDate": "2008",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "LIT"
@@ -4555,7 +4555,7 @@
     "words": "112,000",
     "publishedDate": "2004",
     "originalPublishedDate": "1977",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "MGR"
@@ -4587,7 +4587,7 @@
     "words": "46,000",
     "publishedDate": "1982",
     "originalPublishedDate": "1973",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -4619,7 +4619,7 @@
     "words": "92,000",
     "publishedDate": "1982",
     "originalPublishedDate": "1981",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -4644,7 +4644,7 @@
     "words": "61,000",
     "publishedDate": "1993",
     "originalPublishedDate": "1970",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -4670,7 +4670,7 @@
     "words": "72,000",
     "publishedDate": "1984",
     "originalPublishedDate": "1972",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "NF",
       "NAT"
@@ -4689,7 +4689,7 @@
     "words": "170,000",
     "publishedDate": "2006",
     "originalPublishedDate": "2002",
-    "translator": "Philip Gabriel",
+    "translatorId": "gabriel-philip",
     "genres": [
       "MGR",
       "LIT"
@@ -4721,7 +4721,7 @@
     "words": "240,000",
     "publishedDate": "2023",
     "originalPublishedDate": "2023",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "TRC"
@@ -4753,7 +4753,7 @@
     "words": "115,000",
     "publishedDate": "2011",
     "originalPublishedDate": "1955",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -4771,7 +4771,7 @@
     "words": "48,000",
     "publishedDate": "1989",
     "originalPublishedDate": "1957",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SAT",
       "LIT"
@@ -4797,7 +4797,7 @@
     "words": "115,000",
     "publishedDate": "2003",
     "originalPublishedDate": "1945 / 1949",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "DYS",
       "SAT"
@@ -4829,7 +4829,7 @@
     "words": "115,000",
     "publishedDate": "2026",
     "originalPublishedDate": "2001",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -4860,7 +4860,7 @@
     "words": "260,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1945",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GHOR",
       "POE",
@@ -4880,7 +4880,7 @@
     "words": "115,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1993",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -4911,7 +4911,7 @@
     "words": "165,000",
     "publishedDate": "2017",
     "originalPublishedDate": "2016",
-    "translator": "Richard Pevear & Larissa Volokhonsky",
+    "translatorId": "pevear-richard-volokhonsky-larissa",
     "genres": [
       "CLS",
       "SS"
@@ -4930,7 +4930,7 @@
     "words": "119,000",
     "publishedDate": "2014",
     "originalPublishedDate": "2009",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PMF",
       "DET",
@@ -4950,7 +4950,7 @@
     "words": "46,000",
     "publishedDate": "1986",
     "originalPublishedDate": "1966",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PMF",
       "LIT"
@@ -4976,7 +4976,7 @@
     "words": "560,000",
     "publishedDate": "1992",
     "originalPublishedDate": "1957",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PHF",
       "DYS"
@@ -4995,7 +4995,7 @@
     "words": "105,000",
     "publishedDate": "1975",
     "originalPublishedDate": "1974",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SUR",
       "NF"
@@ -5014,7 +5014,7 @@
     "words": "80,000",
     "publishedDate": "2006",
     "originalPublishedDate": "2004",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -5045,7 +5045,7 @@
     "words": "60,000",
     "publishedDate": "2004",
     "originalPublishedDate": "1980",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT"
     ],
@@ -5076,7 +5076,7 @@
     "words": "88,000",
     "publishedDate": "2026",
     "originalPublishedDate": "1959",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "LIT"
@@ -5102,7 +5102,7 @@
     "words": "75,000",
     "publishedDate": "2012",
     "originalPublishedDate": "1969",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "SAT"
@@ -5121,7 +5121,7 @@
     "words": "140,000",
     "publishedDate": "1985",
     "originalPublishedDate": "1980",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PSCI",
       "NF"
@@ -5147,7 +5147,7 @@
     "words": "60,000",
     "publishedDate": "1991",
     "originalPublishedDate": "1953",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SS",
       "LIT"
@@ -5166,7 +5166,7 @@
     "words": "75,000",
     "publishedDate": "2021",
     "originalPublishedDate": "1997 (Portuguese; 1999 English trans.)",
-    "translator": "Margaret Jull Costa",
+    "translatorId": "costa-margaret",
     "genres": [
       "LIT",
       "MGR",
@@ -5199,7 +5199,7 @@
     "words": "105,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1995",
-    "translator": "Giovanni Pontiero",
+    "translatorId": "pontiero-giovanni",
     "genres": [
       "DYS",
       "SPF"
@@ -5225,7 +5225,7 @@
     "words": "95,000",
     "publishedDate": "2003",
     "originalPublishedDate": "2000 (Portuguese; 2002 English trans.)",
-    "translator": "Margaret Jull Costa",
+    "translatorId": "costa-margaret",
     "genres": [
       "LIT",
       "PHF",
@@ -5258,7 +5258,7 @@
     "words": "92,000",
     "publishedDate": "2005",
     "originalPublishedDate": "2002 (Portuguese; 2004 English trans.)",
-    "translator": "Margaret Jull Costa",
+    "translatorId": "costa-margaret",
     "genres": [
       "LIT",
       "MGR",
@@ -5291,7 +5291,7 @@
     "words": "120,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1991",
-    "translator": "Giovanni Pontiero",
+    "translatorId": "pontiero-giovanni",
     "genres": [
       "HFIC",
       "PHF"
@@ -5317,7 +5317,7 @@
     "words": "15,000",
     "publishedDate": "1999",
     "originalPublishedDate": "1999",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "POE"
     ],
@@ -5335,7 +5335,7 @@
     "words": "75,000",
     "publishedDate": "1984",
     "originalPublishedDate": "1818",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GHOR",
       "SF"
@@ -5354,7 +5354,7 @@
     "words": "495,000",
     "publishedDate": "1962",
     "originalPublishedDate": "1960",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HIS",
       "NF"
@@ -5380,7 +5380,7 @@
     "words": "200,000",
     "publishedDate": "2002",
     "originalPublishedDate": "1973",
-    "translator": "Thomas P. Whitney & Harry Willetts",
+    "translatorId": "whitney-thomas-willetts-harry",
     "genres": [
       "HIS",
       "PLNF"
@@ -5406,7 +5406,7 @@
     "words": "120,000",
     "publishedDate": "1994",
     "originalPublishedDate": "1987",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "ADV",
       "TRV",
@@ -5426,7 +5426,7 @@
     "words": "169,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1939",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "CLS"
@@ -5464,7 +5464,7 @@
     "words": "169,000",
     "publishedDate": "1939",
     "originalPublishedDate": "1939",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFIC",
       "CLS"
@@ -5502,7 +5502,7 @@
     "words": "185,000",
     "publishedDate": "1953",
     "originalPublishedDate": "1953",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "CLS",
       "FIC"
@@ -5528,7 +5528,7 @@
     "words": "160,000",
     "publishedDate": "2007",
     "originalPublishedDate": "1897",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GHOR"
     ],
@@ -5546,7 +5546,7 @@
     "words": "13,000",
     "publishedDate": "2002",
     "originalPublishedDate": "c. 400 BC",
-    "translator": "Lionel Giles",
+    "translatorId": "giles-lionel",
     "genres": [
       "MST",
       "PHL"
@@ -5565,7 +5565,7 @@
     "words": "80,000",
     "publishedDate": "2003",
     "originalPublishedDate": "1983",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "COA",
       "SPTF"
@@ -5584,7 +5584,7 @@
     "words": "115,000",
     "publishedDate": "2018",
     "originalPublishedDate": "2007 (Polish; 2017 English trans.)",
-    "translator": "Jennifer Croft",
+    "translatorId": "croft-jennifer",
     "genres": [
       "LIT",
       "PHF"
@@ -5622,7 +5622,7 @@
     "words": "375,000",
     "publishedDate": "2022",
     "originalPublishedDate": "2014",
-    "translator": "Jennifer Croft",
+    "translatorId": "croft-jennifer",
     "genres": [
       "HFIC",
       "LIT"
@@ -5660,7 +5660,7 @@
     "words": "180,000",
     "publishedDate": "2005",
     "originalPublishedDate": "1954",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFAN"
     ],
@@ -5685,7 +5685,7 @@
     "words": "95,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1937",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFAN"
     ],
@@ -5716,7 +5716,7 @@
     "words": "95,000",
     "publishedDate": "1979",
     "originalPublishedDate": "1937",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFAN"
     ],
@@ -5747,7 +5747,7 @@
     "words": "135,000",
     "publishedDate": "2005",
     "originalPublishedDate": "1955",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFAN"
     ],
@@ -5772,7 +5772,7 @@
     "words": "145,000",
     "publishedDate": "2005",
     "originalPublishedDate": "1954",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "HFAN"
     ],
@@ -5797,7 +5797,7 @@
     "words": "350,000",
     "publishedDate": "1992",
     "originalPublishedDate": "1878",
-    "translator": "Richard Pevear & Larissa Volokhonsky",
+    "translatorId": "pevear-richard-volokhonsky-larissa",
     "genres": [
       "LRL",
       "CLS"
@@ -5816,7 +5816,7 @@
     "words": "350,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1878",
-    "translator": "Aylmer & Louise Maude",
+    "translatorId": "maude-aylmer-maude-louise",
     "genres": [
       "LRL",
       "CLS"
@@ -5835,7 +5835,7 @@
     "words": "580,000",
     "publishedDate": "2010",
     "originalPublishedDate": "1869",
-    "translator": "Aylmer & Louise Maude",
+    "translatorId": "maude-aylmer-maude-louise",
     "genres": [
       "HFIC",
       "CLS"
@@ -5854,7 +5854,7 @@
     "words": "53,000",
     "publishedDate": "1998",
     "originalPublishedDate": "1963",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "SAT"
@@ -5880,7 +5880,7 @@
     "words": "80,000",
     "publishedDate": "1991",
     "originalPublishedDate": "1990",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "SAT"
@@ -5899,7 +5899,7 @@
     "words": "95,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1952",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "DYS",
       "SF"
@@ -5918,7 +5918,7 @@
     "words": "49,000",
     "publishedDate": "1971",
     "originalPublishedDate": "1969",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "SAT"
@@ -5950,7 +5950,7 @@
     "words": "110,000",
     "publishedDate": "1998",
     "originalPublishedDate": "1968",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "SS"
@@ -5969,7 +5969,7 @@
     "words": "543,000",
     "publishedDate": "2006",
     "originalPublishedDate": "1996",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "PMF",
       "SAT"
@@ -5995,7 +5995,7 @@
     "words": "88,000",
     "publishedDate": "1983",
     "originalPublishedDate": "1905",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "EXP",
       "NF"
@@ -6014,7 +6014,7 @@
     "words": "108,000",
     "publishedDate": "1982",
     "originalPublishedDate": "1945",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -6033,7 +6033,7 @@
     "words": "68,000",
     "publishedDate": "2021",
     "originalPublishedDate": "2017",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF"
     ],
@@ -6064,7 +6064,7 @@
     "words": "140,000",
     "publishedDate": "1983",
     "originalPublishedDate": "1983",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "BIO",
       "MUS"
@@ -6083,7 +6083,7 @@
     "words": "80,000",
     "publishedDate": "2007",
     "originalPublishedDate": "1890",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GFIC",
       "PHF"
@@ -6102,7 +6102,7 @@
     "words": "95,000",
     "publishedDate": "2013",
     "originalPublishedDate": "1960",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "WST",
       "LIT"
@@ -6121,7 +6121,7 @@
     "words": "275,000",
     "publishedDate": "1997",
     "originalPublishedDate": "1996",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "CYB"
@@ -6140,7 +6140,7 @@
     "words": "185,000",
     "publishedDate": "2001",
     "originalPublishedDate": "1982–1983",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "FAN"
@@ -6184,7 +6184,7 @@
     "words": "70,000",
     "publishedDate": "2000",
     "originalPublishedDate": "1927",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "MOD"
     ],
@@ -6202,7 +6202,7 @@
     "words": "165,000",
     "publishedDate": "2005",
     "originalPublishedDate": "1940",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "LIT",
       "CLS"
@@ -6221,7 +6221,7 @@
     "words": "50,000",
     "publishedDate": "1958",
     "originalPublishedDate": "1955",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "SF",
       "PA"
@@ -6240,7 +6240,7 @@
     "words": "42,000",
     "publishedDate": "2023",
     "originalPublishedDate": "2010 (Japanese; 2023 English trans.)",
-    "translator": "Eric Ozawa",
+    "translatorId": "ozawa-eric",
     "genres": [
       "LIT",
       "SOL"
@@ -6266,7 +6266,7 @@
     "words": "10,000",
     "publishedDate": "2009",
     "originalPublishedDate": "2009",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "GNOV",
       "IFIC"
@@ -6298,7 +6298,7 @@
     "words": "8,000",
     "publishedDate": "2010",
     "originalPublishedDate": "2010",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "IAC"
     ],
@@ -6316,7 +6316,7 @@
     "words": "52,000",
     "publishedDate": "1996",
     "originalPublishedDate": "1982",
-    "translator": "Mark Ealey",
+    "translatorId": "ealey-mark",
     "genres": [
       "HFIC",
       "LIT"
@@ -6342,7 +6342,7 @@
     "words": "115,000",
     "publishedDate": "2003",
     "originalPublishedDate": "2003",
-    "translator": "",
+    "translatorId": "",
     "genres": [
       "TCRM",
       "MEM"

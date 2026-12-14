@@ -5,6 +5,12 @@
     "lastName": "Adams",
     "countryCode": "GB"
   },
+  "andrews-chris": {
+    "firstName": "Chris",
+    "middleName": "",
+    "lastName": "Andrews",
+    "countryCode": "AU"
+  },
   "anonymous": {
     "firstName": "",
     "middleName": "",
@@ -116,6 +122,12 @@
     "lastName": "Bulgakov",
     "countryCode": "UA"
   },
+  "buss-robin": {
+    "firstName": "Robin",
+    "middleName": "",
+    "lastName": "Buss",
+    "countryCode": "GB"
+  },
   "butler-octavia": {
     "firstName": "Octavia",
     "middleName": "E.",
@@ -182,11 +194,29 @@
     "lastName": "Conrad",
     "countryCode": "UA"
   },
+  "costa-margaret": {
+    "firstName": "Margaret",
+    "middleName": "Jull",
+    "lastName": "Costa",
+    "countryCode": "GB"
+  },
   "coupland-douglas": {
     "firstName": "Douglas",
     "middleName": "",
     "lastName": "Coupland",
     "countryCode": "DE"
+  },
+  "cox-steve": {
+    "firstName": "Steve",
+    "middleName": "",
+    "lastName": "Cox",
+    "countryCode": "GB"
+  },
+  "creighton-basil": {
+    "firstName": "Basil",
+    "middleName": "",
+    "lastName": "Creighton",
+    "countryCode": "GB"
   },
   "crichton-michael": {
     "firstName": "Michael",
@@ -194,11 +224,23 @@
     "lastName": "Crichton",
     "countryCode": "US"
   },
+  "croft-jennifer": {
+    "firstName": "Jennifer",
+    "middleName": "",
+    "lastName": "Croft",
+    "countryCode": "US"
+  },
   "cunningham-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Cunningham",
     "countryCode": "US"
+  },
+  "de-selincourt-aubrey": {
+    "firstName": "Aubrey",
+    "middleName": "de",
+    "lastName": "Sélincourt",
+    "countryCode": "GB"
   },
   "delillo-don": {
     "firstName": "Don",
@@ -247,6 +289,18 @@
     "middleName": "",
     "lastName": "Drobnies",
     "countryCode": "US"
+  },
+  "ealey-mark": {
+    "firstName": "Mark",
+    "middleName": "",
+    "lastName": "Ealey",
+    "countryCode": "NZ"
+  },
+  "egerton-clement": {
+    "firstName": "Clement",
+    "middleName": "",
+    "lastName": "Egerton",
+    "countryCode": "GB"
   },
   "eliot-george": {
     "firstName": "George",
@@ -309,6 +363,18 @@
     "displayName": "John Freeman (ed.)",
     "countryCode": "US"
   },
+  "gabriel-philip": {
+    "firstName": "Philip",
+    "middleName": "",
+    "lastName": "Gabriel",
+    "countryCode": "US"
+  },
+  "gallagher-michael": {
+    "firstName": "Michael",
+    "middleName": "",
+    "lastName": "Gallagher",
+    "countryCode": "US"
+  },
   "garcia-marquez-gabriel": {
     "firstName": "Gabriel",
     "middleName": "",
@@ -320,6 +386,37 @@
     "middleName": "",
     "lastName": "Garland",
     "countryCode": "GB"
+  },
+  "garnett-constance": {
+    "firstName": "Constance",
+    "middleName": "",
+    "lastName": "Garnett",
+    "countryCode": "GB"
+  },
+  "gilbert-stuart": {
+    "firstName": "Stuart",
+    "middleName": "",
+    "lastName": "Gilbert",
+    "countryCode": "GB"
+  },
+  "gilbert-stuart-o-brien-justin": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Gilbert & O'Brien",
+    "displayName": "Stuart Gilbert & Justin O'Brien",
+    "countryCode": "GB"
+  },
+  "giles-lionel": {
+    "firstName": "Lionel",
+    "middleName": "",
+    "lastName": "Giles",
+    "countryCode": "GB"
+  },
+  "ginsburg-mirra": {
+    "firstName": "Mirra",
+    "middleName": "",
+    "lastName": "Ginsburg",
+    "countryCode": "US"
   },
   "golding-william": {
     "firstName": "William",
@@ -351,6 +448,12 @@
     "lastName": "Hawking",
     "countryCode": "GB"
   },
+  "heim-michael": {
+    "firstName": "Michael",
+    "middleName": "Henry",
+    "lastName": "Heim",
+    "countryCode": "US"
+  },
   "heinlein-robert": {
     "firstName": "Robert",
     "middleName": "A.",
@@ -379,6 +482,12 @@
     "firstName": "Hermann",
     "middleName": "",
     "lastName": "Hesse",
+    "countryCode": "DE"
+  },
+  "hofmann-michael": {
+    "firstName": "Michael",
+    "middleName": "",
+    "lastName": "Hofmann",
     "countryCode": "DE"
   },
   "homer": {
@@ -424,11 +533,23 @@
     "lastName": "Johnson",
     "countryCode": "US"
   },
+  "johnston-william": {
+    "firstName": "William",
+    "middleName": "",
+    "lastName": "Johnston",
+    "countryCode": "IE"
+  },
   "joyce-james": {
     "firstName": "James",
     "middleName": "",
     "lastName": "Joyce",
     "countryCode": "IE"
+  },
+  "jull-costa-margaret": {
+    "firstName": "Margaret",
+    "middleName": "Jull",
+    "lastName": "Costa",
+    "countryCode": "GB"
   },
   "kafka-franz": {
     "firstName": "Franz",
@@ -442,11 +563,36 @@
     "lastName": "Kawabata",
     "countryCode": "JP"
   },
+  "keeland-reg": {
+    "firstName": "Reg",
+    "middleName": "",
+    "lastName": "Keeland",
+    "countryCode": "US"
+  },
+  "kerrigan-anthony": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Kerrigan",
+    "countryCode": "US"
+  },
   "keyes-daniel": {
     "firstName": "Daniel",
     "middleName": "",
     "lastName": "Keyes",
     "countryCode": "US"
+  },
+  "kilmartin-joanna": {
+    "firstName": "Joanna",
+    "middleName": "",
+    "lastName": "Kilmartin",
+    "countryCode": "GB"
+  },
+  "kilmartin-joanna-cox-steve": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Kilmartin & Cox",
+    "displayName": "Joanna Kilmartin & Steve Cox",
+    "countryCode": "GB"
   },
   "king-stephen": {
     "firstName": "Stephen",
@@ -478,11 +624,23 @@
     "lastName": "Lanling Xiaoxiao Sheng",
     "countryCode": "CN"
   },
+  "laredo-joseph": {
+    "firstName": "Joseph",
+    "middleName": "",
+    "lastName": "Laredo",
+    "countryCode": "GB"
+  },
   "larsson-stieg": {
     "firstName": "Stieg",
     "middleName": "",
     "lastName": "Larsson",
     "countryCode": "SE"
+  },
+  "lasch-ilse": {
+    "firstName": "Ilse",
+    "middleName": "",
+    "lastName": "Lasch",
+    "countryCode": "US"
   },
   "le-carre-john": {
     "firstName": "John",
@@ -545,11 +703,42 @@
     "lastName": "March",
     "countryCode": "GB"
   },
+  "marriott-w": {
+    "firstName": "W.",
+    "middleName": "K.",
+    "lastName": "Marriott",
+    "countryCode": "GB"
+  },
+  "marriott-william": {
+    "firstName": "W.",
+    "middleName": "K.",
+    "lastName": "Marriott",
+    "countryCode": "GB"
+  },
   "martin-george": {
     "firstName": "George",
     "middleName": "R. R.",
     "lastName": "Martin",
     "countryCode": "US"
+  },
+  "maude-aylmer": {
+    "firstName": "Aylmer",
+    "middleName": "",
+    "lastName": "Maude",
+    "countryCode": "GB"
+  },
+  "maude-aylmer-maude-louise": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Maude",
+    "displayName": "Aylmer & Louise Maude",
+    "countryCode": "GB"
+  },
+  "maude-louise": {
+    "firstName": "Louise",
+    "middleName": "",
+    "lastName": "Maude",
+    "countryCode": "GB"
   },
   "mccarthy-cormac": {
     "firstName": "Cormac",
@@ -594,6 +783,12 @@
     "lastName": "Mishima",
     "countryCode": "JP"
   },
+  "molinaro-ursule": {
+    "firstName": "Ursule",
+    "middleName": "",
+    "lastName": "Molinaro",
+    "countryCode": "US"
+  },
   "momaday-n": {
     "firstName": "N.",
     "middleName": "Scott",
@@ -611,6 +806,25 @@
     "middleName": "",
     "lastName": "Mowat",
     "countryCode": "CA"
+  },
+  "muir-edwin": {
+    "firstName": "Edwin",
+    "middleName": "",
+    "lastName": "Muir",
+    "countryCode": "GB"
+  },
+  "muir-willa": {
+    "firstName": "Willa",
+    "middleName": "",
+    "lastName": "Muir",
+    "countryCode": "GB"
+  },
+  "muir-willa-muir-edwin": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Muir",
+    "displayName": "Willa & Edwin Muir",
+    "countryCode": "GB"
   },
   "murakami-haruki": {
     "firstName": "Haruki",
@@ -630,11 +844,29 @@
     "lastName": "Nabokov",
     "countryCode": "RU"
   },
+  "nathan-john": {
+    "firstName": "John",
+    "middleName": "",
+    "lastName": "Nathan",
+    "countryCode": "US"
+  },
+  "o-brien-justin": {
+    "firstName": "Justin",
+    "middleName": "",
+    "lastName": "O'Brien",
+    "countryCode": "US"
+  },
   "orwell-george": {
     "firstName": "George",
     "middleName": "",
     "lastName": "Orwell",
     "countryCode": "IN"
+  },
+  "ozawa-eric": {
+    "firstName": "Eric",
+    "middleName": "",
+    "lastName": "Ozawa",
+    "countryCode": "US"
   },
   "patchett-ann": {
     "firstName": "Ann",
@@ -642,11 +874,30 @@
     "lastName": "Patchett",
     "countryCode": "US"
   },
+  "pevear-richard": {
+    "firstName": "Richard",
+    "middleName": "",
+    "lastName": "Pevear",
+    "countryCode": "US"
+  },
+  "pevear-richard-volokhonsky-larissa": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Pevear & Volokhonsky",
+    "displayName": "Richard Pevear & Larissa Volokhonsky",
+    "countryCode": "US"
+  },
   "poe-edgar": {
     "firstName": "Edgar",
     "middleName": "Allan",
     "lastName": "Poe",
     "countryCode": "US"
+  },
+  "pontiero-giovanni": {
+    "firstName": "Giovanni",
+    "middleName": "",
+    "lastName": "Pontiero",
+    "countryCode": "GB"
   },
   "proulx-annie": {
     "firstName": "Annie",
@@ -666,6 +917,12 @@
     "lastName": "Pynchon",
     "countryCode": "US"
   },
+  "rabassa-gregory": {
+    "firstName": "Gregory",
+    "middleName": "",
+    "lastName": "Rabassa",
+    "countryCode": "US"
+  },
   "rand-ayn": {
     "firstName": "Ayn",
     "middleName": "",
@@ -678,11 +935,35 @@
     "lastName": "Read",
     "countryCode": "GB"
   },
+  "rieu-e": {
+    "firstName": "E.",
+    "middleName": "V.",
+    "lastName": "Rieu",
+    "countryCode": "GB"
+  },
+  "rieu-emile": {
+    "firstName": "E.",
+    "middleName": "V.",
+    "lastName": "Rieu",
+    "countryCode": "GB"
+  },
   "robinson-marilynne": {
     "firstName": "Marilynne",
     "middleName": "",
     "lastName": "Robinson",
     "countryCode": "US"
+  },
+  "roloff-michael": {
+    "firstName": "Michael",
+    "middleName": "",
+    "lastName": "Roloff",
+    "countryCode": "DE"
+  },
+  "rosner-hilda": {
+    "firstName": "Hilda",
+    "middleName": "",
+    "lastName": "Rosner",
+    "countryCode": "GB"
   },
   "roth-philip": {
     "firstName": "Philip",
@@ -702,11 +983,35 @@
     "lastName": "Salinger",
     "countryCode": "US"
   },
+  "sandars-n": {
+    "firstName": "N.",
+    "middleName": "K.",
+    "lastName": "Sandars",
+    "countryCode": "GB"
+  },
+  "sandars-nancy": {
+    "firstName": "N.",
+    "middleName": "K.",
+    "lastName": "Sandars",
+    "countryCode": "GB"
+  },
   "saramago-jose": {
     "firstName": "José",
     "middleName": "",
     "lastName": "Saramago",
     "countryCode": "PT"
+  },
+  "seidensticker-edward": {
+    "firstName": "Edward",
+    "middleName": "G.",
+    "lastName": "Seidensticker",
+    "countryCode": "US"
+  },
+  "selincourt-aubrey": {
+    "firstName": "Aubrey",
+    "middleName": "de",
+    "lastName": "Sélincourt",
+    "countryCode": "GB"
   },
   "shakur-tupac": {
     "firstName": "Tupac",
@@ -731,6 +1036,12 @@
     "middleName": "",
     "lastName": "Solzhenitsyn",
     "countryCode": "RU"
+  },
+  "staniforth-maxwell": {
+    "firstName": "Maxwell",
+    "middleName": "",
+    "lastName": "Staniforth",
+    "countryCode": "GB"
   },
   "starkell-don": {
     "firstName": "Don",
@@ -780,6 +1091,18 @@
     "lastName": "Tolstoy",
     "countryCode": "RU"
   },
+  "verity-anthony": {
+    "firstName": "Anthony",
+    "middleName": "",
+    "lastName": "Verity",
+    "countryCode": "GB"
+  },
+  "volokhonsky-larissa": {
+    "firstName": "Larissa",
+    "middleName": "",
+    "lastName": "Volokhonsky",
+    "countryCode": "RU"
+  },
   "vonnegut-kurt": {
     "firstName": "Kurt",
     "middleName": "",
@@ -804,6 +1127,12 @@
     "lastName": "Waugh",
     "countryCode": "GB"
   },
+  "weaver-william": {
+    "firstName": "William",
+    "middleName": "",
+    "lastName": "Weaver",
+    "countryCode": "US"
+  },
   "wells-martha": {
     "firstName": "Martha",
     "middleName": "",
@@ -816,11 +1145,30 @@
     "lastName": "White",
     "countryCode": "US"
   },
+  "whitney-thomas": {
+    "firstName": "Thomas",
+    "middleName": "P.",
+    "lastName": "Whitney",
+    "countryCode": "US"
+  },
+  "whitney-thomas-willetts-harry": {
+    "firstName": "",
+    "middleName": "",
+    "lastName": "Whitney & Willetts",
+    "displayName": "Thomas P. Whitney & Harry Willetts",
+    "countryCode": "US"
+  },
   "wilde-oscar": {
     "firstName": "Oscar",
     "middleName": "",
     "lastName": "Wilde",
     "countryCode": "IE"
+  },
+  "willetts-harry": {
+    "firstName": "Harry",
+    "middleName": "",
+    "lastName": "Willetts",
+    "countryCode": "GB"
   },
   "williams-john": {
     "firstName": "John",
@@ -832,6 +1180,12 @@
     "firstName": "Tad",
     "middleName": "",
     "lastName": "Williams",
+    "countryCode": "US"
+  },
+  "wimmer-natasha": {
+    "firstName": "Natasha",
+    "middleName": "",
+    "lastName": "Wimmer",
     "countryCode": "US"
   },
   "wolfe-gene": {

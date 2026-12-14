@@ -32,7 +32,7 @@ const SHEET_SCHEMA_SAMPLE = `[
     "words": "156,000",
     "publishedDate": "2010",
     "originalPublishedDate": "1972",
-    "translator": "",
+    "translatorId": "",
     "genres": ["FAN", "CLS"],
     "publisher": "Oneworld Classics",
     "awards": [

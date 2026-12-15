@@ -47,6 +47,18 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
       ? String(authorEntry.lastName).trim()
       : getAuthorLastName({ author, authorLastName: raw.authorLastName });
 
+  const rawWikiUrl =
+    authorEntry && typeof authorEntry === 'object' && authorEntry.wikipediaUrl
+      ? String(authorEntry.wikipediaUrl).trim()
+      : '';
+  const wikipediaUrl = /^https?:\/\//i.test(rawWikiUrl) ? rawWikiUrl : '';
+
+  const rawImageUrl =
+    authorEntry && typeof authorEntry === 'object' && authorEntry.imageUrl
+      ? String(authorEntry.imageUrl).trim()
+      : '';
+  const imageUrl = /^https?:\/\//i.test(rawImageUrl) ? rawImageUrl : '';
+
   const codeRaw =
     typeof authorEntry === 'string'
       ? authorEntry
@@ -60,6 +72,8 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
       authorId,
       author,
       authorLastName,
+      wikipediaUrl,
+      imageUrl,
       countryCode: '',
       countryName: '',
       flagSvg: ''
@@ -91,6 +105,8 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
     authorId,
     author,
     authorLastName,
+    wikipediaUrl,
+    imageUrl,
     countryCode,
     countryName,
     flagSvg: getCountryFlagSvg(countryCode)
@@ -894,6 +910,8 @@ export function normalizeBook(
     authorId,
     author,
     authorLastName,
+    authorWikipediaUrl: authorInfo.wikipediaUrl,
+    authorImageUrl: authorInfo.imageUrl,
     authorCountryCode: authorInfo.countryCode,
     authorCountryName: authorInfo.countryName,
     authorFlagSvg: authorInfo.flagSvg,

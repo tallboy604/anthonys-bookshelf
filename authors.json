@@ -3,1238 +3,1646 @@
     "firstName": "Richard",
     "middleName": "",
     "lastName": "Adams",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Adams",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7877980-M.jpg?default=false"
   },
   "andrews-chris": {
     "firstName": "Chris",
     "middleName": "",
     "lastName": "Andrews",
-    "countryCode": "AU"
+    "countryCode": "AU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Chris_Andrews_(translator)",
+    "imageUrl": ""
   },
   "anonymous": {
     "firstName": "",
     "middleName": "",
     "lastName": "Anonymous",
-    "countryCode": ""
+    "countryCode": "",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "asimov-isaac": {
     "firstName": "Isaac",
     "middleName": "",
     "lastName": "Asimov",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Isaac_Asimov",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7425151-M.jpg?default=false"
   },
   "atwood-margaret": {
     "firstName": "Margaret",
     "middleName": "",
     "lastName": "Atwood",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Margaret_Atwood",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6155654-M.jpg?default=false"
   },
   "aurelius-marcus": {
     "firstName": "Marcus",
     "middleName": "",
     "lastName": "Aurelius",
-    "countryCode": "IT"
+    "countryCode": "IT",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Marcus_Aurelius",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7283031-M.jpg?default=false"
   },
   "austen-jane": {
     "firstName": "Jane",
     "middleName": "",
     "lastName": "Austen",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jane_Austen",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15214274-M.jpg?default=false"
   },
   "beah-ishmael": {
     "firstName": "Ishmael",
     "middleName": "",
     "lastName": "Beah",
-    "countryCode": "SL"
+    "countryCode": "SL",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ishmael_Beah",
+    "imageUrl": "https://covers.openlibrary.org/a/id/10489483-M.jpg?default=false"
   },
   "bolano-roberto": {
     "firstName": "Roberto",
     "middleName": "",
     "lastName": "Bolaño",
-    "countryCode": "CL"
+    "countryCode": "CL",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Roberto_Bola%C3%B1o",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6677917-M.jpg?default=false"
   },
   "borges-jorge": {
     "firstName": "Jorge",
     "middleName": "Luis",
     "lastName": "Borges",
-    "countryCode": "AR"
+    "countryCode": "AR",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jorge_Luis_Borges",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6285819-M.jpg?default=false"
   },
   "boucher-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Boucher",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Boucher",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7251550-M.jpg?default=false"
   },
   "bourdain-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7407135-M.jpg?default=false"
   },
   "bourdain-anthony-rose-joel-et-al": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
     "displayName": "Anthony Bourdain, Joel Rose, et al.",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7407135-M.jpg?default=false"
   },
   "bourdain-anthony-rose-joel-foss-langdon": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
     "displayName": "Anthony Bourdain, Joel Rose & Langdon Foss",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7407135-M.jpg?default=false"
   },
   "bourdain-anthony-rose-joel-garza-ale-villarrubia-jose": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Bourdain",
     "displayName": "Anthony Bourdain, Joel Rose, Alé Garza & José Villarrubia",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Bourdain",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7407135-M.jpg?default=false"
   },
   "bradbury-ray": {
     "firstName": "Ray",
     "middleName": "",
     "lastName": "Bradbury",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ray_Bradbury",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14853852-M.jpg?default=false"
   },
   "bronte-charlotte": {
     "firstName": "Charlotte",
     "middleName": "",
     "lastName": "Brontë",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Charlotte_Bront%C3%AB",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7005420-M.jpg?default=false"
   },
   "bronte-emily": {
     "firstName": "Emily",
     "middleName": "",
     "lastName": "Brontë",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Emily_Bront%C3%AB",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15170341-M.jpg?default=false"
   },
   "buck-pearl": {
     "firstName": "Pearl",
     "middleName": "S.",
     "lastName": "Buck",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Pearl_S._Buck",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6682945-M.jpg?default=false"
   },
   "bulgakov-mikhail": {
     "firstName": "Mikhail",
     "middleName": "",
     "lastName": "Bulgakov",
-    "countryCode": "UA"
+    "countryCode": "UA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mikhail_Bulgakov",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14337536-M.jpg?default=false"
   },
   "buss-robin": {
     "firstName": "Robin",
     "middleName": "",
     "lastName": "Buss",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "butler-octavia": {
     "firstName": "Octavia",
     "middleName": "E.",
     "lastName": "Butler",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Octavia_E._Butler",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6926216-M.jpg?default=false"
   },
   "byrd-richard": {
     "firstName": "Richard",
     "middleName": "E.",
     "lastName": "Byrd",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_E._Byrd",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Richard_E._Byrd_cph.3b17378.jpg/330px-Richard_E._Byrd_cph.3b17378.jpg"
   },
   "calvino-italo": {
     "firstName": "Italo",
     "middleName": "",
     "lastName": "Calvino",
-    "countryCode": "CU"
+    "countryCode": "CU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Italo_Calvino",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6949739-M.jpg?default=false"
   },
   "camus-albert": {
     "firstName": "Albert",
     "middleName": "",
     "lastName": "Camus",
-    "countryCode": "DZ"
+    "countryCode": "DZ",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Albert_Camus",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15231300-M.jpg?default=false"
   },
   "capote-truman": {
     "firstName": "Truman",
     "middleName": "",
     "lastName": "Capote",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Truman_Capote",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14854669-M.jpg?default=false"
   },
   "carcaterra-lorenzo": {
     "firstName": "Lorenzo",
     "middleName": "",
     "lastName": "Carcaterra",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Lorenzo_Carcaterra",
+    "imageUrl": ""
   },
   "cheng-nien": {
     "firstName": "Nien",
     "middleName": "",
     "lastName": "Cheng",
-    "countryCode": "CN"
+    "countryCode": "CN",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nien_Cheng",
+    "imageUrl": ""
   },
   "christie-agatha": {
     "firstName": "Agatha",
     "middleName": "",
     "lastName": "Christie",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Agatha_Christie",
+    "imageUrl": "https://covers.openlibrary.org/a/id/5539485-M.jpg?default=false"
   },
   "clarke-arthur": {
     "firstName": "Arthur",
     "middleName": "C.",
     "lastName": "Clarke",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Arthur_C._Clarke",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15170831-M.jpg?default=false"
   },
   "clavell-james": {
     "firstName": "James",
     "middleName": "",
     "lastName": "Clavell",
-    "countryCode": "AU"
+    "countryCode": "AU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Clavell",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14851148-M.jpg?default=false"
   },
   "conrad-joseph": {
     "firstName": "Joseph",
     "middleName": "",
     "lastName": "Conrad",
-    "countryCode": "UA"
+    "countryCode": "UA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Joseph_Conrad",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14608214-M.jpg?default=false"
   },
   "costa-margaret": {
     "firstName": "Margaret",
     "middleName": "Jull",
     "lastName": "Costa",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Margaret_Jull_Costa",
+    "imageUrl": ""
   },
   "coupland-douglas": {
     "firstName": "Douglas",
     "middleName": "",
     "lastName": "Coupland",
-    "countryCode": "DE"
+    "countryCode": "DE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Douglas_Coupland",
+    "imageUrl": "https://covers.openlibrary.org/a/id/5786483-M.jpg?default=false"
   },
   "cox-steve": {
     "firstName": "Steve",
     "middleName": "",
     "lastName": "Cox",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "creighton-basil": {
     "firstName": "Basil",
     "middleName": "",
     "lastName": "Creighton",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "crichton-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Crichton",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Crichton",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15125706-M.jpg?default=false"
   },
   "croft-jennifer": {
     "firstName": "Jennifer",
     "middleName": "",
     "lastName": "Croft",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jennifer_Croft",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Jennifer_Croft.jpg/330px-Jennifer_Croft.jpg"
   },
   "cunningham-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Cunningham",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Cunningham",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Michael_Cunningham_JB_by_David_Shankbone.jpg/330px-Michael_Cunningham_JB_by_David_Shankbone.jpg"
   },
   "de-selincourt-aubrey": {
     "firstName": "Aubrey",
     "middleName": "de",
     "lastName": "Sélincourt",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aubrey_de_S%C3%A9lincourt",
+    "imageUrl": ""
   },
   "delillo-don": {
     "firstName": "Don",
     "middleName": "",
     "lastName": "DeLillo",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Don_DeLillo",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15240990-M.jpg?default=false"
   },
   "dewitt-patrick": {
     "firstName": "Patrick",
     "middleName": "",
     "lastName": "deWitt",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Patrick_deWitt",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Patrick_deWitt_%282018%29.png/330px-Patrick_deWitt_%282018%29.png"
   },
   "dick-philip": {
     "firstName": "Philip",
     "middleName": "K.",
     "lastName": "Dick",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Philip_K._Dick",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6295259-M.jpg?default=false"
   },
   "dickens-charles": {
     "firstName": "Charles",
     "middleName": "",
     "lastName": "Dickens",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Charles_Dickens",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14364430-M.jpg?default=false"
   },
   "doerr-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Doerr",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Doerr",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8569674-M.jpg?default=false"
   },
   "dostoevsky-fyodor": {
     "firstName": "Fyodor",
     "middleName": "",
     "lastName": "Dostoevsky",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Fyodor_Dostoevsky",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg/330px-Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg"
   },
   "doyle-arthur": {
     "firstName": "Arthur",
     "middleName": "Conan",
     "lastName": "Doyle",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Arthur_Conan_Doyle",
+    "imageUrl": "https://covers.openlibrary.org/a/id/5541405-M.jpg?default=false"
   },
   "drobnies-adrienne": {
     "firstName": "Adrienne",
     "middleName": "",
     "lastName": "Drobnies",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "ealey-mark": {
     "firstName": "Mark",
     "middleName": "",
     "lastName": "Ealey",
-    "countryCode": "NZ"
+    "countryCode": "NZ",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "egerton-clement": {
     "firstName": "Clement",
     "middleName": "",
     "lastName": "Egerton",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Clement_Egerton",
+    "imageUrl": ""
   },
   "eliot-george": {
     "firstName": "George",
     "middleName": "",
     "lastName": "Eliot",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Eliot",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14418186-M.jpg?default=false"
   },
   "endo-shusaku": {
     "firstName": "Shūsaku",
     "middleName": "",
     "lastName": "Endō",
-    "countryCode": "JP"
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sh%C5%ABsaku_End%C5%8D",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8139748-M.jpg?default=false"
   },
   "faulkner-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Faulkner",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Faulkner",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8292258-M.jpg?default=false"
   },
   "finnegan-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Finnegan",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Finnegan",
+    "imageUrl": ""
   },
   "fitzgerald-f": {
     "firstName": "F.",
     "middleName": "Scott",
     "lastName": "Fitzgerald",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6292713-M.jpg?default=false"
   },
   "fleming-ian": {
     "firstName": "Ian",
     "middleName": "",
     "lastName": "Fleming",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ian_Fleming",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15162465-M.jpg?default=false"
   },
   "follett-ken": {
     "firstName": "Ken",
     "middleName": "",
     "lastName": "Follett",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ken_Follett",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14854478-M.jpg?default=false"
   },
   "fowles-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Fowles",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Fowles",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7283550-M.jpg?default=false"
   },
   "frankl-viktor": {
     "firstName": "Viktor",
     "middleName": "E.",
     "lastName": "Frankl",
-    "countryCode": "AT"
+    "countryCode": "AT",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Viktor_Frankl",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7014426-M.jpg?default=false"
   },
   "freeman-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Freeman",
     "displayName": "John Freeman (ed.)",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Freeman_(author)",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/John_freeman_3280332_2017_%28cropped%29.jpg/330px-John_freeman_3280332_2017_%28cropped%29.jpg"
   },
   "gabriel-philip": {
     "firstName": "Philip",
     "middleName": "",
     "lastName": "Gabriel",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Philip_Gabriel",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14395648-M.jpg?default=false"
   },
   "gallagher-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Gallagher",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Gallagher_(translator)",
+    "imageUrl": ""
   },
   "garcia-marquez-gabriel": {
     "firstName": "Gabriel",
     "middleName": "",
     "lastName": "García Márquez",
-    "countryCode": "CO"
+    "countryCode": "CO",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6900509-M.jpg?default=false"
   },
   "garland-alex": {
     "firstName": "Alex",
     "middleName": "",
     "lastName": "Garland",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Alex_Garland",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/2024-03-14_Alex_Garland_SXSW_Civil-War_3_%28cropped%29.jpg/330px-2024-03-14_Alex_Garland_SXSW_Civil-War_3_%28cropped%29.jpg"
   },
   "garnett-constance": {
     "firstName": "Constance",
     "middleName": "",
     "lastName": "Garnett",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Constance_Garnett",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Constance_Garnett_with_her_son%2C_mid-1890s.jpg/330px-Constance_Garnett_with_her_son%2C_mid-1890s.jpg"
   },
   "gilbert-stuart": {
     "firstName": "Stuart",
     "middleName": "",
     "lastName": "Gilbert",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stuart_Gilbert",
+    "imageUrl": ""
   },
   "gilbert-stuart-o-brien-justin": {
     "firstName": "",
     "middleName": "",
     "lastName": "Gilbert & O'Brien",
     "displayName": "Stuart Gilbert & Justin O'Brien",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stuart_Gilbert",
+    "imageUrl": ""
   },
   "giles-lionel": {
     "firstName": "Lionel",
     "middleName": "",
     "lastName": "Giles",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Lionel_Giles",
+    "imageUrl": "https://covers.openlibrary.org/a/id/13814382-M.jpg?default=false"
   },
   "ginsburg-mirra": {
     "firstName": "Mirra",
     "middleName": "",
     "lastName": "Ginsburg",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mirra_Ginsburg",
+    "imageUrl": ""
   },
   "golding-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Golding",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Golding",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6824897-M.jpg?default=false"
   },
   "gurnah-abdulrazak": {
     "firstName": "Abdulrazak",
     "middleName": "",
     "lastName": "Gurnah",
-    "countryCode": "TZ"
+    "countryCode": "TZ",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah",
+    "imageUrl": "https://covers.openlibrary.org/a/id/12933650-M.jpg?default=false"
   },
   "hadfield-chris": {
     "firstName": "Chris",
     "middleName": "",
     "lastName": "Hadfield",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Chris_Hadfield",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15051719-M.jpg?default=false"
   },
   "hastings-max": {
     "firstName": "Max",
     "middleName": "",
     "lastName": "Hastings",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Max_Hastings",
+    "imageUrl": "https://covers.openlibrary.org/a/id/10308615-M.jpg?default=false"
   },
   "hawking-stephen": {
     "firstName": "Stephen",
     "middleName": "",
     "lastName": "Hawking",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6668239-M.jpg?default=false"
   },
   "heim-michael": {
     "firstName": "Michael",
     "middleName": "Henry",
     "lastName": "Heim",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Henry_Heim",
+    "imageUrl": ""
   },
   "heinlein-robert": {
     "firstName": "Robert",
     "middleName": "A.",
     "lastName": "Heinlein",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Robert_A._Heinlein",
+    "imageUrl": "https://covers.openlibrary.org/a/id/5544365-M.jpg?default=false"
   },
   "hemingway-ernest": {
     "firstName": "Ernest",
     "middleName": "",
     "lastName": "Hemingway",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ernest_Hemingway",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7236312-M.jpg?default=false"
   },
   "herbert-frank": {
     "firstName": "Frank",
     "middleName": "",
     "lastName": "Herbert",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Frank_Herbert",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14852808-M.jpg?default=false"
   },
   "herodotus": {
     "firstName": "",
     "middleName": "",
     "lastName": "Herodotus",
-    "countryCode": "TR"
+    "countryCode": "TR",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Herodotus",
+    "imageUrl": "https://covers.openlibrary.org/a/id/3366954-M.jpg?default=false"
   },
   "hesse-hermann": {
     "firstName": "Hermann",
     "middleName": "",
     "lastName": "Hesse",
-    "countryCode": "DE"
+    "countryCode": "DE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Hermann_Hesse",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14575441-M.jpg?default=false"
   },
   "hofmann-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Hofmann",
-    "countryCode": "DE"
+    "countryCode": "DE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Hofmann",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Michael_Hofmann_at_the_2025_Jaipur_Literature_Festival_%28cropped%29.jpg/330px-Michael_Hofmann_at_the_2025_Jaipur_Literature_Festival_%28cropped%29.jpg"
   },
   "homer": {
     "firstName": "",
     "middleName": "",
     "lastName": "Homer",
-    "countryCode": "GR"
+    "countryCode": "GR",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Homer",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6347947-M.jpg?default=false"
   },
   "hosseini-khaled": {
     "firstName": "Khaled",
     "middleName": "",
     "lastName": "Hosseini",
-    "countryCode": "AF"
+    "countryCode": "AF",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Khaled_Hosseini",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8658812-M.jpg?default=false"
   },
   "humphreys-c": {
     "firstName": "C.",
     "middleName": "C.",
     "lastName": "Humphreys",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Chris_Humphreys",
+    "imageUrl": ""
   },
   "huson-brett": {
     "firstName": "Brett",
     "middleName": "D.",
     "lastName": "Huson",
     "displayName": "Hetxw'ms Gyetxw (Brett D. Huson)",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "huxley-aldous": {
     "firstName": "Aldous",
     "middleName": "",
     "lastName": "Huxley",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aldous_Huxley",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6712758-M.jpg?default=false"
   },
   "ishiguro-kazuo": {
     "firstName": "Kazuo",
     "middleName": "",
     "lastName": "Ishiguro",
-    "countryCode": "JP"
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14853910-M.jpg?default=false"
   },
   "johnson-denis": {
     "firstName": "Denis",
     "middleName": "",
     "lastName": "Johnson",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Denis_Johnson",
+    "imageUrl": "https://covers.openlibrary.org/a/id/12727361-M.jpg?default=false"
   },
   "johnston-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Johnston",
-    "countryCode": "IE"
+    "countryCode": "IE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Johnston_(priest)",
+    "imageUrl": ""
   },
   "joyce-james": {
     "firstName": "James",
     "middleName": "",
     "lastName": "Joyce",
-    "countryCode": "IE"
+    "countryCode": "IE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/James_Joyce",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6283346-M.jpg?default=false"
   },
   "jull-costa-margaret": {
     "firstName": "Margaret",
     "middleName": "Jull",
     "lastName": "Costa",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Margaret_Jull_Costa",
+    "imageUrl": ""
   },
   "kafka-franz": {
     "firstName": "Franz",
     "middleName": "",
     "lastName": "Kafka",
-    "countryCode": "CZ"
+    "countryCode": "CZ",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Franz_Kafka",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15131844-M.jpg?default=false"
   },
   "kawabata-yasunari": {
     "firstName": "Yasunari",
     "middleName": "",
     "lastName": "Kawabata",
-    "countryCode": "JP"
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yasunari_Kawabata",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14854057-M.jpg?default=false"
   },
   "keeland-reg": {
     "firstName": "Reg",
     "middleName": "",
     "lastName": "Keeland",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Steven_T._Murray",
+    "imageUrl": ""
   },
   "kerrigan-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Kerrigan",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Kerrigan",
+    "imageUrl": ""
   },
   "keyes-daniel": {
     "firstName": "Daniel",
     "middleName": "",
     "lastName": "Keyes",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Daniel_Keyes",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8435091-M.jpg?default=false"
   },
   "kilmartin-joanna": {
     "firstName": "Joanna",
     "middleName": "",
     "lastName": "Kilmartin",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "kilmartin-joanna-cox-steve": {
     "firstName": "",
     "middleName": "",
     "lastName": "Kilmartin & Cox",
     "displayName": "Joanna Kilmartin & Steve Cox",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "king-stephen": {
     "firstName": "Stephen",
     "middleName": "",
     "lastName": "King",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stephen_King",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14853840-M.jpg?default=false"
   },
   "kingsolver-barbara": {
     "firstName": "Barbara",
     "middleName": "",
     "lastName": "Kingsolver",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Barbara_Kingsolver",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7436980-M.jpg?default=false"
   },
   "kogawa-joy": {
     "firstName": "Joy",
     "middleName": "",
     "lastName": "Kogawa",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Joy_Kogawa",
+    "imageUrl": ""
   },
   "kundera-milan": {
     "firstName": "Milan",
     "middleName": "",
     "lastName": "Kundera",
-    "countryCode": "CZ"
+    "countryCode": "CZ",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Milan_Kundera",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6677922-M.jpg?default=false"
   },
   "lanling-xiaoxiao-sheng": {
     "firstName": "",
     "middleName": "",
     "lastName": "Lanling Xiaoxiao Sheng",
-    "countryCode": "CN"
+    "countryCode": "CN",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jin_Ping_Mei",
+    "imageUrl": ""
   },
   "laredo-joseph": {
     "firstName": "Joseph",
     "middleName": "",
     "lastName": "Laredo",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "larsson-stieg": {
     "firstName": "Stieg",
     "middleName": "",
     "lastName": "Larsson",
-    "countryCode": "SE"
+    "countryCode": "SE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stieg_Larsson",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6679314-M.jpg?default=false"
   },
   "lasch-ilse": {
     "firstName": "Ilse",
     "middleName": "",
     "lastName": "Lasch",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "le-carre-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "le Carré",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_le_Carr%C3%A9",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14599591-M.jpg?default=false"
   },
   "le-guin-ursula": {
     "firstName": "Ursula",
     "middleName": "K.",
     "lastName": "Le Guin",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ursula_K._Le_Guin",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15165689-M.jpg?default=false"
   },
   "lee-harper": {
     "firstName": "Harper",
     "middleName": "",
     "lastName": "Lee",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Harper_Lee",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6389646-M.jpg?default=false"
   },
   "lem-stanis-aw": {
     "firstName": "Stanisław",
     "middleName": "",
     "lastName": "Lem",
-    "countryCode": "UA"
+    "countryCode": "UA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Stanis%C5%82aw_Lem",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14854664-M.jpg?default=false"
   },
   "liang-diane": {
     "firstName": "Diane",
     "middleName": "Wei",
     "lastName": "Liang",
-    "countryCode": "CN"
+    "countryCode": "CN",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Diane_Wei_Liang",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Diane_Wei_Liang1.jpg/330px-Diane_Wei_Liang1.jpg"
   },
   "london-jack": {
     "firstName": "Jack",
     "middleName": "",
     "lastName": "London",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jack_London",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14567113-M.jpg?default=false"
   },
   "machiavelli-niccolo": {
     "firstName": "Niccolò",
     "middleName": "",
     "lastName": "Machiavelli",
-    "countryCode": "IT"
+    "countryCode": "IT",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7282529-M.jpg?default=false"
   },
   "malcolm-x-haley-alex": {
     "firstName": "",
     "middleName": "",
     "lastName": "Malcolm X",
     "displayName": "Malcolm X & Alex Haley",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Malcolm_X",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Malcolm_X_1964_press_photo_%28cropped%29_%28lighting_diff%29.jpg/330px-Malcolm_X_1964_press_photo_%28cropped%29_%28lighting_diff%29.jpg"
   },
   "mann-peter": {
     "firstName": "Peter",
     "middleName": "",
     "lastName": "Mann",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "march-jenny": {
     "firstName": "Jenny",
     "middleName": "",
     "lastName": "March",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "marriott-w": {
     "firstName": "W.",
     "middleName": "K.",
     "lastName": "Marriott",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "marriott-william": {
     "firstName": "W.",
     "middleName": "K.",
     "lastName": "Marriott",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "martin-george": {
     "firstName": "George",
     "middleName": "R. R.",
     "lastName": "Martin",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/George_R._R._Martin",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6387401-M.jpg?default=false"
   },
   "maude-aylmer": {
     "firstName": "Aylmer",
     "middleName": "",
     "lastName": "Maude",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aylmer_and_Louise_Maude",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Aylmer_Maude_%281858-1938%29.jpg/330px-Aylmer_Maude_%281858-1938%29.jpg"
   },
   "maude-aylmer-maude-louise": {
     "firstName": "",
     "middleName": "",
     "lastName": "Maude",
     "displayName": "Aylmer & Louise Maude",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aylmer_and_Louise_Maude",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Aylmer_Maude_%281858-1938%29.jpg/330px-Aylmer_Maude_%281858-1938%29.jpg"
   },
   "maude-louise": {
     "firstName": "Louise",
     "middleName": "",
     "lastName": "Maude",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aylmer_and_Louise_Maude",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Aylmer_Maude_%281858-1938%29.jpg/330px-Aylmer_Maude_%281858-1938%29.jpg"
   },
   "mccarthy-cormac": {
     "firstName": "Cormac",
     "middleName": "",
     "lastName": "McCarthy",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Cormac_McCarthy",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14333158-M.jpg?default=false"
   },
   "mcewan-ian": {
     "firstName": "Ian",
     "middleName": "",
     "lastName": "McEwan",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ian_McEwan",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6596204-M.jpg?default=false"
   },
   "mcmurtry-larry": {
     "firstName": "Larry",
     "middleName": "",
     "lastName": "McMurtry",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Larry_McMurtry",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15148125-M.jpg?default=false"
   },
   "melville-herman": {
     "firstName": "Herman",
     "middleName": "",
     "lastName": "Melville",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Herman_Melville",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14421162-M.jpg?default=false"
   },
   "miller-madeline": {
     "firstName": "Madeline",
     "middleName": "",
     "lastName": "Miller",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Madeline_Miller",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14853654-M.jpg?default=false"
   },
   "miller-walter": {
     "firstName": "Walter",
     "middleName": "M.",
     "lastName": "Miller",
     "displayName": "Walter M. Miller, Jr.",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Walter_M._Miller_Jr.",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14602125-M.jpg?default=false"
   },
   "mishima-yukio": {
     "firstName": "Yukio",
     "middleName": "",
     "lastName": "Mishima",
-    "countryCode": "JP"
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Yukio_Mishima",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15167999-M.jpg?default=false"
   },
   "molinaro-ursule": {
     "firstName": "Ursule",
     "middleName": "",
     "lastName": "Molinaro",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ursule_Molinaro",
+    "imageUrl": ""
   },
   "momaday-n": {
     "firstName": "N.",
     "middleName": "Scott",
     "lastName": "Momaday",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/N._Scott_Momaday",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/N_Scott_Momaday_George_W_Bush.jpg"
   },
   "morrison-toni": {
     "firstName": "Toni",
     "middleName": "",
     "lastName": "Morrison",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Toni_Morrison",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6388126-M.jpg?default=false"
   },
   "mowat-farley": {
     "firstName": "Farley",
     "middleName": "",
     "lastName": "Mowat",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Farley_Mowat",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7280103-M.jpg?default=false"
   },
   "muir-edwin": {
     "firstName": "Edwin",
     "middleName": "",
     "lastName": "Muir",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Edwin_Muir",
+    "imageUrl": ""
   },
   "muir-willa": {
     "firstName": "Willa",
     "middleName": "",
     "lastName": "Muir",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Willa_Muir",
+    "imageUrl": ""
   },
   "muir-willa-muir-edwin": {
     "firstName": "",
     "middleName": "",
     "lastName": "Muir",
     "displayName": "Willa & Edwin Muir",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Willa_Muir",
+    "imageUrl": ""
   },
   "murakami-haruki": {
     "firstName": "Haruki",
     "middleName": "",
     "lastName": "Murakami",
-    "countryCode": "JP"
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Haruki_Murakami",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Conversatorio_Haruki_Murakami_%2812_de_12%29_%2845747009452%29_%28cropped%29.jpg/330px-Conversatorio_Haruki_Murakami_%2812_de_12%29_%2845747009452%29_%28cropped%29.jpg"
   },
   "murray-paul": {
     "firstName": "Paul",
     "middleName": "",
     "lastName": "Murray",
-    "countryCode": "IE"
+    "countryCode": "IE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Murray_(author)",
+    "imageUrl": ""
   },
   "nabokov-vladimir": {
     "firstName": "Vladimir",
     "middleName": "",
     "lastName": "Nabokov",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Vladimir_Nabokov",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15115197-M.jpg?default=false"
   },
   "nathan-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Nathan",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Nathan",
+    "imageUrl": ""
   },
   "o-brien-justin": {
     "firstName": "Justin",
     "middleName": "",
     "lastName": "O'Brien",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Justin_O%27Brien_(scholar)",
+    "imageUrl": ""
   },
   "orwell-george": {
     "firstName": "George",
     "middleName": "",
     "lastName": "Orwell",
-    "countryCode": "IN"
+    "countryCode": "IN",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/George_Orwell",
+    "imageUrl": "https://covers.openlibrary.org/a/id/9160343-M.jpg?default=false"
   },
   "ozawa-eric": {
     "firstName": "Eric",
     "middleName": "",
     "lastName": "Ozawa",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "patchett-ann": {
     "firstName": "Ann",
     "middleName": "",
     "lastName": "Patchett",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ann_Patchett",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6257655-M.jpg?default=false"
   },
   "pevear-richard": {
     "firstName": "Richard",
     "middleName": "",
     "lastName": "Pevear",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Pevear_and_Larissa_Volokhonsky",
+    "imageUrl": ""
   },
   "pevear-richard-volokhonsky-larissa": {
     "firstName": "",
     "middleName": "",
     "lastName": "Pevear & Volokhonsky",
     "displayName": "Richard Pevear & Larissa Volokhonsky",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Pevear_and_Larissa_Volokhonsky",
+    "imageUrl": ""
   },
   "poe-edgar": {
     "firstName": "Edgar",
     "middleName": "Allan",
     "lastName": "Poe",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Edgar_Allan_Poe",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6015207-M.jpg?default=false"
   },
   "pontiero-giovanni": {
     "firstName": "Giovanni",
     "middleName": "",
     "lastName": "Pontiero",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Giovanni_Pontiero",
+    "imageUrl": ""
   },
   "proulx-annie": {
     "firstName": "Annie",
     "middleName": "",
     "lastName": "Proulx",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Annie_Proulx",
+    "imageUrl": "https://covers.openlibrary.org/a/id/9390589-M.jpg?default=false"
   },
   "pushkin-alexander": {
     "firstName": "Alexander",
     "middleName": "",
     "lastName": "Pushkin",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Alexander_Pushkin",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14342630-M.jpg?default=false"
   },
   "pynchon-thomas": {
     "firstName": "Thomas",
     "middleName": "",
     "lastName": "Pynchon",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_Pynchon",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15267264-M.jpg?default=false"
   },
   "rabassa-gregory": {
     "firstName": "Gregory",
     "middleName": "",
     "lastName": "Rabassa",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Gregory_Rabassa",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Gregory_Rabassa_on_Cinema_Then%2C_Cinema_Now.jpg/330px-Gregory_Rabassa_on_Cinema_Then%2C_Cinema_Now.jpg"
   },
   "rand-ayn": {
     "firstName": "Ayn",
     "middleName": "",
     "lastName": "Rand",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ayn_Rand",
+    "imageUrl": "https://covers.openlibrary.org/a/id/12015847-M.jpg?default=false"
   },
   "read-piers": {
     "firstName": "Piers",
     "middleName": "Paul",
     "lastName": "Read",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Piers_Paul_Read",
+    "imageUrl": ""
   },
   "rieu-e": {
     "firstName": "E.",
     "middleName": "V.",
     "lastName": "Rieu",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/E._V._Rieu",
+    "imageUrl": ""
   },
   "rieu-emile": {
     "firstName": "E.",
     "middleName": "V.",
     "lastName": "Rieu",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/E._V._Rieu",
+    "imageUrl": ""
   },
   "robinson-marilynne": {
     "firstName": "Marilynne",
     "middleName": "",
     "lastName": "Robinson",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Marilynne_Robinson",
+    "imageUrl": "https://covers.openlibrary.org/a/id/12041395-M.jpg?default=false"
   },
   "roloff-michael": {
     "firstName": "Michael",
     "middleName": "",
     "lastName": "Roloff",
-    "countryCode": "DE"
+    "countryCode": "DE",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "rosner-hilda": {
     "firstName": "Hilda",
     "middleName": "",
     "lastName": "Rosner",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "",
+    "imageUrl": ""
   },
   "roth-philip": {
     "firstName": "Philip",
     "middleName": "",
     "lastName": "Roth",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Philip_Roth",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6462349-M.jpg?default=false"
   },
   "sagan-carl": {
     "firstName": "Carl",
     "middleName": "",
     "lastName": "Sagan",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Carl_Sagan",
+    "imageUrl": "https://covers.openlibrary.org/a/id/3364746-M.jpg?default=false"
   },
   "salinger-j": {
     "firstName": "J.",
     "middleName": "D.",
     "lastName": "Salinger",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/J._D._Salinger",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15213567-M.jpg?default=false"
   },
   "sandars-n": {
     "firstName": "N.",
     "middleName": "K.",
     "lastName": "Sandars",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nancy_Sandars",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nancy_Sandars_9-Jun-2015.jpg/330px-Nancy_Sandars_9-Jun-2015.jpg"
   },
   "sandars-nancy": {
     "firstName": "N.",
     "middleName": "K.",
     "lastName": "Sandars",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Nancy_Sandars",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nancy_Sandars_9-Jun-2015.jpg/330px-Nancy_Sandars_9-Jun-2015.jpg"
   },
   "saramago-jose": {
     "firstName": "José",
     "middleName": "",
     "lastName": "Saramago",
-    "countryCode": "PT"
+    "countryCode": "PT",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Jos%C3%A9_Saramago",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6682918-M.jpg?default=false"
   },
   "seidensticker-edward": {
     "firstName": "Edward",
     "middleName": "G.",
     "lastName": "Seidensticker",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Edward_Seidensticker",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Ed-Seidensticker-Ueno-Fall-2006.jpg/330px-Ed-Seidensticker-Ueno-Fall-2006.jpg"
   },
   "selincourt-aubrey": {
     "firstName": "Aubrey",
     "middleName": "de",
     "lastName": "Sélincourt",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aubrey_de_S%C3%A9lincourt",
+    "imageUrl": ""
   },
   "shakur-tupac": {
     "firstName": "Tupac",
     "middleName": "",
     "lastName": "Shakur",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tupac_Shakur",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tupac_Shakur_in_1995.jpg/330px-Tupac_Shakur_in_1995.jpg"
   },
   "shelley-mary": {
     "firstName": "Mary",
     "middleName": "",
     "lastName": "Shelley",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Mary_Shelley",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6458168-M.jpg?default=false"
   },
   "shirer-william": {
     "firstName": "William",
     "middleName": "L.",
     "lastName": "Shirer",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/William_L._Shirer",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8267862-M.jpg?default=false"
   },
   "solzhenitsyn-aleksandr": {
     "firstName": "Aleksandr",
     "middleName": "",
     "lastName": "Solzhenitsyn",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Aleksandr_Solzhenitsyn",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15200917-M.jpg?default=false"
   },
   "staniforth-maxwell": {
     "firstName": "Maxwell",
     "middleName": "",
     "lastName": "Staniforth",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Maxwell_Staniforth",
+    "imageUrl": ""
   },
   "starkell-don": {
     "firstName": "Don",
     "middleName": "",
     "lastName": "Starkell",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Don_Starkell",
+    "imageUrl": ""
   },
   "steinbeck-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Steinbeck",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Steinbeck",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15225730-M.jpg?default=false"
   },
   "stoker-bram": {
     "firstName": "Bram",
     "middleName": "",
     "lastName": "Stoker",
-    "countryCode": "IE"
+    "countryCode": "IE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Bram_Stoker",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6209517-M.jpg?default=false"
   },
   "sun-tzu": {
     "firstName": "",
     "middleName": "",
     "lastName": "Sun Tzu",
-    "countryCode": "CN"
+    "countryCode": "CN",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Sun_Tzu",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14850583-M.jpg?default=false"
   },
   "tevis-walter": {
     "firstName": "Walter",
     "middleName": "",
     "lastName": "Tevis",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Walter_Tevis",
+    "imageUrl": "https://covers.openlibrary.org/a/id/10497475-M.jpg?default=false"
   },
   "tokarczuk-olga": {
     "firstName": "Olga",
     "middleName": "",
     "lastName": "Tokarczuk",
-    "countryCode": "PL"
+    "countryCode": "PL",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Olga_Tokarczuk",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14632807-M.jpg?default=false"
   },
   "tolkien-j": {
     "firstName": "J.",
     "middleName": "R. R.",
     "lastName": "Tolkien",
-    "countryCode": "ZA"
+    "countryCode": "ZA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/J._R._R._Tolkien",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6155606-M.jpg?default=false"
   },
   "tolstoy-leo": {
     "firstName": "Leo",
     "middleName": "",
     "lastName": "Tolstoy",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Leo_Tolstoy",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15213244-M.jpg?default=false"
   },
   "verity-anthony": {
     "firstName": "Anthony",
     "middleName": "",
     "lastName": "Verity",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Anthony_Verity",
+    "imageUrl": ""
   },
   "volokhonsky-larissa": {
     "firstName": "Larissa",
     "middleName": "",
     "lastName": "Volokhonsky",
-    "countryCode": "RU"
+    "countryCode": "RU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Pevear_and_Larissa_Volokhonsky",
+    "imageUrl": ""
   },
   "vonnegut-kurt": {
     "firstName": "Kurt",
     "middleName": "",
     "lastName": "Vonnegut",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurt_Vonnegut",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6390595-M.jpg?default=false"
   },
   "wallace-david": {
     "firstName": "David",
     "middleName": "Foster",
     "lastName": "Wallace",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/David_Foster_Wallace",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6253200-M.jpg?default=false"
   },
   "wallace-dillon": {
     "firstName": "Dillon",
     "middleName": "",
     "lastName": "Wallace",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Dillon_Wallace",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Dillon_Wallace_1903.jpg/330px-Dillon_Wallace_1903.jpg"
   },
   "waugh-evelyn": {
     "firstName": "Evelyn",
     "middleName": "",
     "lastName": "Waugh",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Evelyn_Waugh",
+    "imageUrl": "https://covers.openlibrary.org/a/id/15108230-M.jpg?default=false"
   },
   "weaver-william": {
     "firstName": "William",
     "middleName": "",
     "lastName": "Weaver",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/William_Weaver",
+    "imageUrl": ""
   },
   "wells-martha": {
     "firstName": "Martha",
     "middleName": "",
     "lastName": "Wells",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Martha_Wells",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14852272-M.jpg?default=false"
   },
   "white-timothy": {
     "firstName": "Timothy",
     "middleName": "",
     "lastName": "White",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Timothy_White_(writer)",
+    "imageUrl": ""
   },
   "whitney-thomas": {
     "firstName": "Thomas",
     "middleName": "P.",
     "lastName": "Whitney",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_P._Whitney",
+    "imageUrl": ""
   },
   "whitney-thomas-willetts-harry": {
     "firstName": "",
     "middleName": "",
     "lastName": "Whitney & Willetts",
     "displayName": "Thomas P. Whitney & Harry Willetts",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Thomas_P._Whitney",
+    "imageUrl": ""
   },
   "wilde-oscar": {
     "firstName": "Oscar",
     "middleName": "",
     "lastName": "Wilde",
-    "countryCode": "IE"
+    "countryCode": "IE",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Oscar_Wilde",
+    "imageUrl": "https://covers.openlibrary.org/a/id/3366081-M.jpg?default=false"
   },
   "willetts-harry": {
     "firstName": "Harry",
     "middleName": "",
     "lastName": "Willetts",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Harry_Willetts",
+    "imageUrl": ""
   },
   "williams-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Williams",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Edward_Williams",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8147588-M.jpg?default=false"
   },
   "williams-tad": {
     "firstName": "Tad",
     "middleName": "",
     "lastName": "Williams",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Tad_Williams",
+    "imageUrl": "https://covers.openlibrary.org/a/id/6390076-M.jpg?default=false"
   },
   "wimmer-natasha": {
     "firstName": "Natasha",
     "middleName": "",
     "lastName": "Wimmer",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Natasha_Wimmer",
+    "imageUrl": ""
   },
   "wolfe-gene": {
     "firstName": "Gene",
     "middleName": "",
     "lastName": "Wolfe",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Gene_Wolfe",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8540062-M.jpg?default=false"
   },
   "woolf-virginia": {
     "firstName": "Virginia",
     "middleName": "",
     "lastName": "Woolf",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Virginia_Woolf",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8129862-M.jpg?default=false"
   },
   "wright-richard": {
     "firstName": "Richard",
     "middleName": "",
     "lastName": "Wright",
-    "countryCode": "US"
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Richard_Wright_(author)",
+    "imageUrl": "https://covers.openlibrary.org/a/id/7277121-M.jpg?default=false"
   },
   "wyndham-john": {
     "firstName": "John",
     "middleName": "",
     "lastName": "Wyndham",
-    "countryCode": "GB"
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/John_Wyndham",
+    "imageUrl": "https://covers.openlibrary.org/a/id/9085264-M.jpg?default=false"
   },
   "yagisawa-satoshi": {
     "firstName": "Satoshi",
     "middleName": "",
     "lastName": "Yagisawa",
-    "countryCode": "JP"
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Satoshi_Yagisawa_(writer)",
+    "imageUrl": "https://covers.openlibrary.org/a/id/14637054-M.jpg?default=false"
   },
   "yahgulanaas-michael": {
     "firstName": "Michael",
     "middleName": "Nicoll",
     "lastName": "Yahgulanaas",
-    "countryCode": "CA"
+    "countryCode": "CA",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Nicoll_Yahgulanaas",
+    "imageUrl": ""
   },
   "yoshimura-akira": {
     "firstName": "Akira",
     "middleName": "",
     "lastName": "Yoshimura",
-    "countryCode": "JP"
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Akira_Yoshimura",
+    "imageUrl": "https://covers.openlibrary.org/a/id/12736461-M.jpg?default=false"
   },
   "young-rusty-mcfadden-thomas": {
     "firstName": "Rusty",
     "middleName": "",
     "lastName": "Young",
     "displayName": "Rusty Young & Thomas McFadden",
-    "countryCode": "AU"
+    "countryCode": "AU",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Rusty_Young_(writer)",
+    "imageUrl": ""
   }
 }

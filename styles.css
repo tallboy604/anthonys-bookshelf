@@ -1248,6 +1248,7 @@ body {
   margin: 0;
   padding-top: 8px;
   border-top: 1px solid rgba(223, 214, 199, 0.72);
+  font-style: italic;
   font-size: 0.9rem;
   line-height: 1.55;
   color: var(--ink-secondary);
@@ -1255,7 +1256,6 @@ body {
 
 .log-tile-notes.is-empty {
   color: var(--ink-muted);
-  font-style: italic;
   font-size: 0.84rem;
 }
 
@@ -1315,9 +1315,9 @@ body {
 
 .modal-close-anchor {
   position: sticky;
-  top: 16px;
-  height: 36px;
-  margin: -16px -16px -20px 0;
+  top: 10px;
+  height: 32px;
+  margin: -22px -22px -10px 0;
   display: flex;
   justify-content: flex-end;
   z-index: 20;
@@ -1325,26 +1325,30 @@ body {
 }
 
 .modal-close-btn {
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
+  padding: 0;
   border-radius: 6px;
-  border: 1px solid var(--surface-border);
-  background-color: rgba(255, 255, 255, 0.96);
-  backdrop-filter: blur(4px);
+  border: none;
+  background: transparent;
   color: var(--ink-secondary);
-  font-size: 0.95rem;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   pointer-events: auto;
-  box-shadow: 0 2px 10px rgba(24, 15, 9, 0.16);
-  transition: background-color 150ms var(--ease-settle), color 150ms var(--ease-settle);
+  transition: color 150ms var(--ease-settle), transform 150ms var(--ease-settle);
+}
+
+.modal-close-btn svg {
+  width: 21px;
+  height: 21px;
+  display: block;
 }
 
 .modal-close-btn:hover {
-  background-color: var(--bg-canvas-deep);
   color: var(--ink-primary);
+  transform: scale(1.08);
 }
 
 .modal-close-btn:focus-visible {
@@ -1483,6 +1487,39 @@ body {
   color: var(--ink-muted);
 }
 
+.modal-title-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.modal-title-meta {
+  min-width: 0;
+  flex: 1;
+}
+
+.modal-author-portrait {
+  width: 64px;
+  height: 64px;
+  border-radius: 999px;
+  overflow: hidden;
+  flex-shrink: 0;
+  margin-top: 2px;
+  border: 1.5px solid var(--surface-border);
+  background-color: var(--bg-canvas-deep);
+  box-shadow: 0 3px 10px rgba(24, 15, 9, 0.12);
+}
+
+.modal-author-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+
 .modal-title {
   margin: 0 0 6px;
   font-family: var(--font-display);
@@ -1494,28 +1531,24 @@ body {
 }
 
 .modal-author-row {
-  margin: 0 0 12px;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 7px;
   font-size: 0.96rem;
   line-height: 1.45;
   color: var(--ink-secondary);
 }
 
-.modal-author-country {
-  display: inline-flex;
-  align-items: center;
-  margin-left: 3px;
-  font-size: 0.9rem;
-  color: var(--ink-muted);
-}
-
 .modal-country-flag {
   display: inline-flex;
-  width: 16px;
-  height: 11px;
-  margin: 0 5px 0 2px;
+  width: 18px;
+  height: 12px;
+  margin: 0;
   border-radius: 2px;
   overflow: hidden;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.14);
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.22);
   flex-shrink: 0;
 }
 
@@ -1523,6 +1556,44 @@ body {
   width: 100%;
   height: 100%;
   display: block;
+}
+
+.author-wiki-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 20px;
+  padding: 0 6px;
+  border-radius: 4px;
+  border: 1px solid var(--surface-border);
+  background-color: #ffffff;
+  color: var(--ink-secondary);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition:
+    border-color 150ms var(--ease-settle),
+    background-color 150ms var(--ease-settle),
+    color 150ms var(--ease-settle);
+}
+
+.author-wiki-mark {
+  font-family: var(--font-display);
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.author-wiki-btn:hover {
+  border-color: var(--accent-brass);
+  background-color: var(--bg-canvas-deep);
+  color: var(--ink-primary);
+}
+
+.author-wiki-btn:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 2px;
 }
 
 .author-filter-link {
@@ -2104,8 +2175,8 @@ body {
   }
 
   .modal-close-anchor {
-    top: 10px;
-    margin: -10px -6px -26px 0;
+    top: 6px;
+    margin: -14px -10px -18px 0;
   }
 
   .modal-layout {
@@ -2121,6 +2192,11 @@ body {
 
   .modal-details-column {
     padding-right: 0;
+  }
+
+  .modal-author-portrait {
+    width: 52px;
+    height: 52px;
   }
 }
 

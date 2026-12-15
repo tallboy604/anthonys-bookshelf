@@ -648,7 +648,14 @@
             @click="closeBook()"
             aria-label="Return book to shelf"
           >
-            <span aria-hidden="true">✕</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M6 6l12 12M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
           </button>
         </div>
 
@@ -715,28 +722,58 @@
                 <span class="capitalize" x-text="selectedBook.format"></span>
               </p>
 
-              <h2 id="modal-book-title" class="modal-title" x-text="selectedBook.title"></h2>
+              <div class="modal-title-header">
+                <div class="modal-title-meta">
+                  <h2 id="modal-book-title" class="modal-title" x-text="selectedBook.title"></h2>
 
-              <p class="modal-author-row">
-                <span>by </span>
-                <button
-                  type="button"
-                  class="author-filter-link"
-                  @click="filterByAuthor(selectedBook.author)"
-                  title="Highlight all books by this author"
+                  <p class="modal-author-row">
+                    <span class="modal-author-byline">
+                      <span>by </span>
+                      <button
+                        type="button"
+                        class="author-filter-link"
+                        @click="filterByAuthor(selectedBook.author)"
+                        title="Highlight all books by this author"
+                      >
+                        <span x-text="selectedBook.author"></span>
+                      </button>
+                    </span>
+                    <span
+                      class="modal-country-flag"
+                      x-show="selectedBook.authorFlagSvg"
+                      x-html="selectedBook.authorFlagSvg"
+                      :title="`Author born in ${selectedBook.authorCountryName} (${selectedBook.authorCountryCode})`"
+                      :aria-label="`Author born in ${selectedBook.authorCountryName}`"
+                      role="img"
+                    ></span>
+                    <a
+                      class="author-wiki-btn"
+                      x-show="selectedBook.authorWikipediaUrl"
+                      :href="selectedBook.authorWikipediaUrl"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      :title="`Open ${selectedBook.author}'s Wikipedia page in a new tab`"
+                      :aria-label="`Open ${selectedBook.author} on Wikipedia (opens in new tab)`"
+                    >
+                      <span class="author-wiki-mark" aria-hidden="true">W</span>
+                      <span aria-hidden="true">↗</span>
+                    </a>
+                  </p>
+                </div>
+
+                <div
+                  class="modal-author-portrait"
+                  x-show="selectedBook.authorImageUrl && !authorImageFailed"
                 >
-                  <span x-text="selectedBook.author"></span>
-                </button>
-                <span
-                  class="modal-author-country"
-                  x-show="selectedBook.authorCountryName"
-                >(<span
-                    class="modal-country-flag"
-                    x-show="selectedBook.authorFlagSvg"
-                    x-html="selectedBook.authorFlagSvg"
-                    aria-hidden="true"
-                  ></span><span x-text="selectedBook.authorCountryName"></span>)</span>
-              </p>
+                  <img
+                    class="modal-author-portrait-img"
+                    :src="selectedBook.authorImageUrl"
+                    :alt="`Portrait of ${selectedBook.author}`"
+                    referrerpolicy="no-referrer"
+                    @error="authorImageFailed = true"
+                  />
+                </div>
+              </div>
 
               <!-- Read Status & Rating Summary -->
               <div class="modal-reading-status">
@@ -988,7 +1025,14 @@
             @click="showGuideModal = false"
             aria-label="Close guide"
           >
-            <span aria-hidden="true">✕</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M6 6l12 12M18 6L6 18"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
           </button>
         </div>
 

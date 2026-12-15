@@ -138,6 +138,7 @@ function createBookshelfApp() {
     // Pull-out & enlarged modal inspection state
     pullingBookId: null,
     selectedBook: null,
+    authorImageFailed: false,
     modalCoverUrl: '',
     modalCoverStatus: 'idle', // 'idle' | 'loading' | 'loaded' | 'fallback'
     descriptionStatus: 'idle', // 'idle' | 'loading' | 'loaded' | 'empty'
@@ -558,6 +559,7 @@ function createBookshelfApp() {
       const delay = prefersReducedMotion ? 0 : 140;
 
       window.setTimeout(() => {
+        this.authorImageFailed = false;
         this.selectedBook = book;
         this.pullingBookId = null;
         this.prepareModalCover(book);
@@ -673,6 +675,7 @@ function createBookshelfApp() {
       modalProbeToken += 1;
       this.selectedBook = null;
       this.pullingBookId = null;
+      this.authorImageFailed = false;
       this.modalCoverUrl = '';
       this.modalCoverStatus = 'idle';
       this.descriptionStatus = 'idle';
@@ -686,6 +689,7 @@ function createBookshelfApp() {
       const startIdx = currentIdx === -1 ? 0 : currentIdx;
       const nextIdx = (startIdx + delta + list.length) % list.length;
       const nextBook = list[nextIdx];
+      this.authorImageFailed = false;
       this.selectedBook = nextBook;
       this.prepareModalCover(nextBook);
       this.fetchBookDescription(nextBook);

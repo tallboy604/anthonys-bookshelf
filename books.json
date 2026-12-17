@@ -581,7 +581,7 @@
     "title": "Get Jiro!",
     "authorId": "bourdain-anthony-rose-joel-foss-langdon",
     "isbn": "",
-    "openLibraryCoverId": "0012847381",
+    "openLibraryCoverId": "15770644",
     "workKey": "/works/OL16416602W",
     "pages": 160,
     "words": 12000,
@@ -600,7 +600,7 @@
     "title": "Anthony Bourdain's Hungry Ghosts",
     "authorId": "bourdain-anthony-rose-joel-et-al",
     "isbn": "",
-    "openLibraryCoverId": "",
+    "openLibraryCoverId": "15770645",
     "workKey": "/works/OL19761184W",
     "pages": 128,
     "words": 10000,
@@ -620,7 +620,7 @@
     "title": "Get Jiro! Blood and Sushi",
     "authorId": "bourdain-anthony-rose-joel-garza-ale-villarrubia-jose",
     "isbn": "",
-    "openLibraryCoverId": "0012592826",
+    "openLibraryCoverId": "15770646",
     "workKey": "",
     "pages": 160,
     "words": 12000,
@@ -888,7 +888,7 @@
     "title": "In Cold Blood",
     "authorId": "capote-truman",
     "isbn": "",
-    "openLibraryCoverId": "228066",
+    "openLibraryCoverId": "15770640",
     "workKey": "/works/OL1992198W",
     "pages": 343,
     "words": 116000,
@@ -1854,7 +1854,7 @@
     "title": "The Complete Sherlock Holmes",
     "authorId": "doyle-arthur",
     "isbn": "",
-    "openLibraryCoverId": "12501284",
+    "openLibraryCoverId": "15770647",
     "workKey": "/works/OL262554W",
     "pages": 1120,
     "words": 380000,
@@ -2028,6 +2028,25 @@
       "CLS"
     ],
     "publisher": "Penguin Modern Classics",
+    "awards": []
+  },
+  {
+    "id": "tender-is-the-night-fitzgerald-2011",
+    "title": "Tender Is the Night",
+    "authorId": "fitzgerald-f",
+    "isbn": "",
+    "openLibraryCoverId": "10431156",
+    "workKey": "/works/OL468485W",
+    "pages": 352,
+    "words": 79000,
+    "publishedDate": "2011",
+    "originalPublishedDate": "1934",
+    "translatorId": "",
+    "genres": [
+      "LIT",
+      "CLS"
+    ],
+    "publisher": "Vintage Classics",
     "awards": []
   },
   {
@@ -2947,7 +2966,7 @@
     "title": "The Odyssey",
     "authorId": "homer",
     "isbn": "",
-    "openLibraryCoverId": "0010792516",
+    "openLibraryCoverId": "0008792238",
     "workKey": "/works/OL26446888W",
     "pages": 416,
     "words": 121000,
@@ -3085,6 +3104,44 @@
         "award": "Booker Prize",
         "place": "Shortlist",
         "year": "2005",
+        "notes": ""
+      }
+    ]
+  },
+  {
+    "id": "waiting-jin-2024",
+    "title": "Waiting",
+    "authorId": "jin-ha",
+    "isbn": "",
+    "openLibraryCoverId": "12728282",
+    "workKey": "/works/OL14557W",
+    "pages": 328,
+    "words": 82000,
+    "publishedDate": "2024",
+    "originalPublishedDate": "1999",
+    "translatorId": "",
+    "genres": [
+      "LIT",
+      "HFIC"
+    ],
+    "publisher": "Everyman's Library",
+    "awards": [
+      {
+        "award": "National Book Award for Fiction",
+        "place": "Winner",
+        "year": "1999",
+        "notes": ""
+      },
+      {
+        "award": "PEN/Faulkner Award for Fiction",
+        "place": "Winner",
+        "year": "2000",
+        "notes": ""
+      },
+      {
+        "award": "Pulitzer Prize for Fiction",
+        "place": "Finalist",
+        "year": "2000",
         "notes": ""
       }
     ]
@@ -4449,6 +4506,51 @@
     "awards": []
   },
   {
+    "id": "cloud-atlas-mitchell-2004",
+    "title": "Cloud Atlas",
+    "authorId": "mitchell-david",
+    "isbn": "",
+    "openLibraryCoverId": "14830678",
+    "workKey": "/works/OL482454W",
+    "pages": 509,
+    "words": 163000,
+    "publishedDate": "2004",
+    "originalPublishedDate": "2004",
+    "translatorId": "",
+    "genres": [
+      "LIT",
+      "SPF",
+      "PMF"
+    ],
+    "publisher": "Random House",
+    "awards": [
+      {
+        "award": "Booker Prize",
+        "place": "Shortlist",
+        "year": "2004",
+        "notes": ""
+      },
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Nominee",
+        "year": "2005",
+        "notes": ""
+      },
+      {
+        "award": "Arthur C. Clarke Award",
+        "place": "Shortlist",
+        "year": "2005",
+        "notes": ""
+      },
+      {
+        "award": "British Book Awards Literary Fiction Award",
+        "place": "Winner",
+        "year": "2005",
+        "notes": ""
+      }
+    ]
+  },
+  {
     "id": "house-made-of-dawn-momaday-2010",
     "title": "House Made of Dawn",
     "authorId": "momaday-n",
@@ -4703,7 +4805,7 @@
     "title": "Lolita",
     "authorId": "nabokov-vladimir",
     "isbn": "",
-    "openLibraryCoverId": "0009266349",
+    "openLibraryCoverId": "0015453821",
     "workKey": "/works/OL627084W",
     "pages": 368,
     "words": 115000,
@@ -5026,7 +5128,7 @@
     "title": "Goodbye, Columbus",
     "authorId": "roth-philip",
     "isbn": "9780063499676",
-    "openLibraryCoverId": "8316923",
+    "openLibraryCoverId": "15770648",
     "workKey": "/works/OL74657W",
     "pages": 304,
     "words": 88000,
@@ -5052,7 +5154,7 @@
     "title": "Portnoy's Complaint",
     "authorId": "roth-philip",
     "isbn": "",
-    "openLibraryCoverId": "6458427",
+    "openLibraryCoverId": "15770642",
     "workKey": "/works/OL74676W",
     "pages": 288,
     "words": 75000,
@@ -6130,6 +6232,44 @@
     ]
   },
   {
+    "id": "the-book-of-the-new-sun-vol-1-shadow-claw-wolfe-2000",
+    "title": "The Book of the New Sun Vol. 1: Shadow & Claw",
+    "authorId": "wolfe-gene",
+    "isbn": "",
+    "openLibraryCoverId": "183623",
+    "workKey": "/works/OL14871933W",
+    "pages": 608,
+    "words": 180000,
+    "publishedDate": "2000",
+    "originalPublishedDate": "1980–1981",
+    "translatorId": "",
+    "genres": [
+      "SF",
+      "FAN"
+    ],
+    "publisher": "SF Masterworks / Gollancz",
+    "awards": [
+      {
+        "award": "World Fantasy Award",
+        "place": "Winner",
+        "year": "1981",
+        "notes": "The Shadow of the Torturer"
+      },
+      {
+        "award": "Nebula Award for Best Novel",
+        "place": "Winner",
+        "year": "1981",
+        "notes": "The Claw of the Conciliator"
+      },
+      {
+        "award": "Locus Award for Best Fantasy Novel",
+        "place": "Winner",
+        "year": "1982",
+        "notes": "The Claw of the Conciliator"
+      }
+    ]
+  },
+  {
     "id": "to-the-lighthouse-woolf-2000",
     "title": "To the Lighthouse",
     "authorId": "woolf-virginia",
@@ -6190,7 +6330,7 @@
     "title": "Days at the Morisaki Bookshop",
     "authorId": "yagisawa-satoshi",
     "isbn": "",
-    "openLibraryCoverId": "13482084",
+    "openLibraryCoverId": "0014574557",
     "workKey": "/works/OL29049148W",
     "pages": 160,
     "words": 42000,

@@ -1,5 +1,12 @@
 [
   {
+    "bookId": "days-at-the-morisaki-bookshop-yagisawa-2023",
+    "date": "2026-12-17",
+    "status": "READING",
+    "ratingId": null,
+    "notes": ""
+  },
+  {
     "bookId": "slaughterhouse-five-vonnegut-1971",
     "date": "2008-06-19",
     "status": "FINISHED",
@@ -288,9 +295,9 @@
   },
   {
     "bookId": "goodbye-columbus-roth-2012",
-    "date": "",
-    "status": "READING",
-    "ratingId": null,
-    "notes": ""
+    "date": "2026-12-16",
+    "status": "FINISHED",
+    "ratingId": "A",
+    "notes": "Goodbye, Columbus and Eli, the Fanatic A. Other short stories B.\n\nEpstein, p213: \"Maybe to look for a beginning was only to look for an excuse.\"\n\nEli, The Fanatic, p303: \"The drug calmed his soul, but did not touch it down where the blackness had reached.\""
   }
 ]

@@ -701,6 +701,14 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Kazuo_Ishiguro",
     "imageUrl": "https://covers.openlibrary.org/a/id/14853910-M.jpg?default=false"
   },
+  "jin-ha": {
+    "firstName": "Ha",
+    "middleName": "",
+    "lastName": "Jin",
+    "countryCode": "CN",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Ha_Jin",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Ha_jin_8693.jpg/330px-Ha_jin_8693.jpg"
+  },
   "johnson-denis": {
     "firstName": "Denis",
     "middleName": "",
@@ -1040,6 +1048,14 @@
     "countryCode": "JP",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Yukio_Mishima",
     "imageUrl": "https://covers.openlibrary.org/a/id/15167999-M.jpg?default=false"
+  },
+  "mitchell-david": {
+    "firstName": "David",
+    "middleName": "",
+    "lastName": "Mitchell",
+    "countryCode": "GB",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/David_Mitchell_(author)",
+    "imageUrl": "https://covers.openlibrary.org/a/id/12214580-M.jpg?default=false"
   },
   "molinaro-ursule": {
     "firstName": "Ursule",

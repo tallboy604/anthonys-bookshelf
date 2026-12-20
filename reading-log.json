@@ -1,9 +1,16 @@
 [
   {
-    "bookId": "days-at-the-morisaki-bookshop-yagisawa-2023",
+    "bookId": "in-cold-blood-capote-1994",
     "date": "2026-12-17",
     "status": "READING",
     "ratingId": null,
+    "notes": ""
+  },
+  {
+    "bookId": "days-at-the-morisaki-bookshop-yagisawa-2023",
+    "date": "2026-12-17",
+    "status": "FINISHED",
+    "ratingId": "B",
     "notes": ""
   },
   {

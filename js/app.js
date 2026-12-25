@@ -20,6 +20,38 @@ const DEFAULT_FILTERS = {
   hasAwards: false
 };
 
+const THEME_STORAGE_KEY = 'bookshelf-theme';
+const SHELF_COLOR_STORAGE_KEY = 'bookshelf-shelf-color';
+
+const SHELF_COLORS = [
+  { id: 'walnut', label: 'Walnut', swatch: '#5b3723' },
+  { id: 'oak', label: 'Oak', swatch: '#b88a58' },
+  { id: 'espresso', label: 'Espresso', swatch: '#29221e' },
+  { id: 'white', label: 'White', swatch: '#f1f5f9' },
+  { id: 'navy', label: 'Navy', swatch: '#254066' },
+  { id: 'sage', label: 'Sage', swatch: '#355644' }
+];
+
+const VALID_SHELF_COLOR_IDS = new Set(SHELF_COLORS.map((item) => item.id));
+
+function readStoredTheme() {
+  try {
+    const saved = window.localStorage.getItem(THEME_STORAGE_KEY);
+    return saved === 'light' || saved === 'dark' ? saved : 'dark';
+  } catch {
+    return 'dark';
+  }
+}
+
+function readStoredShelfColor() {
+  try {
+    const saved = window.localStorage.getItem(SHELF_COLOR_STORAGE_KEY);
+    return saved && VALID_SHELF_COLOR_IDS.has(saved) ? saved : 'walnut';
+  } catch {
+    return 'walnut';
+  }
+}
+
 const SHEET_SCHEMA_SAMPLE = `[
   {
     "id": "watership-down-adams-2010",
@@ -128,8 +160,11 @@ function createBookshelfApp() {
     resizeObserver: null,
 
     filters: { ...DEFAULT_FILTERS },
-    mobileFiltersOpen: false,
+    filtersExpanded: false,
     activeView: 'shelf', // 'shelf' | 'log'
+    theme: readStoredTheme(),
+    shelfColor: readStoredShelfColor(),
+    shelfColors: SHELF_COLORS,
 
     // Per-book verified cover URL and status ('loading' | 'loaded' | 'fallback')
     loadedCoverUrls: {},
@@ -150,11 +185,44 @@ function createBookshelfApp() {
     sheetSampleJson: SHEET_SCHEMA_SAMPLE,
 
     async init() {
+      this.applyTheme();
+      this.applyShelfColor();
       this.setupResizeObserver();
       this.setupCoverObserver();
       this.$watch('activeView', () => this.prioritizeActiveList());
       this.$watch('filters', () => this.prioritizeActiveList(), { deep: true });
       await this.loadBooks();
+    },
+
+    applyTheme() {
+      if (typeof document === 'undefined') return;
+      document.documentElement.classList.toggle('dark', this.theme === 'dark');
+    },
+
+    setTheme(nextTheme) {
+      this.theme = nextTheme === 'light' ? 'light' : 'dark';
+      this.applyTheme();
+      try {
+        window.localStorage.setItem(THEME_STORAGE_KEY, this.theme);
+      } catch {
+        // Ignore storage quota / privacy mode failures
+      }
+    },
+
+    applyShelfColor() {
+      if (typeof document === 'undefined') return;
+      document.documentElement.setAttribute('data-shelf-color', this.shelfColor);
+    },
+
+    setShelfColor(colorId) {
+      if (!VALID_SHELF_COLOR_IDS.has(colorId)) return;
+      this.shelfColor = colorId;
+      this.applyShelfColor();
+      try {
+        window.localStorage.setItem(SHELF_COLOR_STORAGE_KEY, this.shelfColor);
+      } catch {
+        // Ignore storage quota / privacy mode failures
+      }
     },
 
     setupCoverObserver() {
@@ -461,17 +529,70 @@ function createBookshelfApp() {
       return [...set].sort((a, b) => a.localeCompare(b));
     },
 
+    get activeFilterItems() {
+      const items = [];
+      if (this.filters.author !== 'all') {
+        items.push({ key: 'author', label: 'Author', value: this.filters.author });
+      }
+      if (this.filters.genre !== 'all') {
+        items.push({ key: 'genre', label: 'Genre', value: this.filters.genre });
+      }
+      if (this.filters.publisher !== 'all') {
+        items.push({ key: 'publisher', label: 'Publisher', value: this.filters.publisher });
+      }
+      if (this.filters.country !== 'all') {
+        const match = this.uniqueCountries.find((c) => c.code === this.filters.country);
+        items.push({
+          key: 'country',
+          label: 'Country',
+          value: match ? match.name : this.filters.country
+        });
+      }
+      if (this.filters.era !== 'all') {
+        const eraLabels = {
+          'pre-1950': 'Before 1950',
+          '1950-1989': '1950 – 1989',
+          '1990-2009': '1990 – 2009',
+          '2010-plus': '2010 – Present'
+        };
+        items.push({
+          key: 'era',
+          label: 'Published',
+          value: eraLabels[this.filters.era] || this.filters.era
+        });
+      }
+      if (this.activeView === 'shelf' && this.filters.readStatus !== 'all') {
+        const statusLabels = {
+          read: 'Read',
+          reading: 'Reading',
+          unread: 'Unread'
+        };
+        items.push({
+          key: 'readStatus',
+          label: 'Status',
+          value: statusLabels[this.filters.readStatus] || this.filters.readStatus
+        });
+      }
+      if (this.filters.minRating !== 'all') {
+        const ratingLabels = {
+          '5': 'S - Masterpiece',
+          '4': 'A - Standout & up',
+          '3': 'B - Solid & up'
+        };
+        items.push({
+          key: 'minRating',
+          label: 'Min Rating',
+          value: ratingLabels[this.filters.minRating] || this.filters.minRating
+        });
+      }
+      if (this.filters.hasAwards) {
+        items.push({ key: 'hasAwards', label: 'Awards', value: 'Has Awards' });
+      }
+      return items;
+    },
+
     get activeFilterCount() {
-      let count = 0;
-      if (this.filters.author !== 'all') count += 1;
-      if (this.filters.genre !== 'all') count += 1;
-      if (this.filters.publisher !== 'all') count += 1;
-      if (this.filters.era !== 'all') count += 1;
-      if (this.filters.country !== 'all') count += 1;
-      if (this.activeView === 'shelf' && this.filters.readStatus !== 'all') count += 1;
-      if (this.filters.minRating !== 'all') count += 1;
-      if (this.filters.hasAwards) count += 1;
-      return count;
+      return this.activeFilterItems.length;
     },
 
     get hasActiveFilters() {
@@ -530,6 +651,12 @@ function createBookshelfApp() {
 
     resetFilters() {
       this.filters = { ...DEFAULT_FILTERS };
+    },
+
+    clearFilter(key) {
+      if (Object.prototype.hasOwnProperty.call(DEFAULT_FILTERS, key)) {
+        this.filters[key] = DEFAULT_FILTERS[key];
+      }
     },
 
     setReadQuickFilter(status) {

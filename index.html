@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark" data-shelf-color="walnut">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -15,6 +15,17 @@
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('bookshelf-theme');
+          if (theme === 'light') document.documentElement.classList.remove('dark');
+          var shelf = localStorage.getItem('bookshelf-shelf-color');
+          if (shelf) document.documentElement.setAttribute('data-shelf-color', shelf);
+        } catch (e) {}
+      })();
+    </script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -73,6 +84,65 @@
           </div>
 
           <div class="intro-controls">
+            <!-- Shelf Colour Swatches -->
+            <div class="shelf-color-picker" role="group" aria-label="Shelf colour">
+              <span class="shelf-color-label">Shelf</span>
+              <div class="shelf-swatch-list">
+                <template x-for="option in shelfColors" :key="option.id">
+                  <button
+                    type="button"
+                    class="shelf-swatch-btn"
+                    :class="{ 'is-active': shelfColor === option.id, 'is-light-swatch': option.id === 'white' }"
+                    :style="{ '--swatch-color': option.swatch }"
+                    :aria-label="`Shelf colour: ${option.label}`"
+                    :aria-pressed="shelfColor === option.id"
+                    :title="`${option.label} shelf`"
+                    @click="setShelfColor(option.id)"
+                  ></button>
+                </template>
+              </div>
+            </div>
+
+            <!-- Theme Switcher (Dark / Light) -->
+            <div class="view-switch theme-switch" role="group" aria-label="Color theme">
+              <button
+                type="button"
+                class="seg-btn theme-seg-btn"
+                :class="{ 'is-active': theme === 'dark' }"
+                :aria-pressed="theme === 'dark'"
+                @click="setTheme('dark')"
+              >
+                <svg class="theme-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path
+                    d="M13.2 9.8A5.6 5.6 0 0 1 6.2 2.8a5.6 5.6 0 1 0 7 7Z"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                <span>Dark</span>
+              </button>
+              <button
+                type="button"
+                class="seg-btn theme-seg-btn"
+                :class="{ 'is-active': theme === 'light' }"
+                :aria-pressed="theme === 'light'"
+                @click="setTheme('light')"
+              >
+                <svg class="theme-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.4" />
+                  <path
+                    d="M8 1.75v1.4M8 12.85v1.4M1.75 8h1.4M12.85 8h1.4M3.58 3.58l1 1M11.42 11.42l1 1M12.42 3.58l-1 1M4.58 11.42l-1 1"
+                    stroke="currentColor"
+                    stroke-width="1.4"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <span>Light</span>
+              </button>
+            </div>
+
             <!-- View Switcher -->
             <div class="view-switch" role="tablist" aria-label="Library views">
               <button
@@ -171,10 +241,10 @@
         </div>
       </section>
 
-      <!-- Workspace Filter Bar (compact search + expandable facets on mobile) -->
+      <!-- Workspace Filter Bar (collapsed by default with search + active filters) -->
       <section class="filter-bar" aria-label="Filter collection">
-        <div class="filter-mobile-top">
-          <label class="filter-field filter-search-mobile">
+        <div class="filter-top-row">
+          <label class="filter-field filter-search-field">
             <span class="sr-only">Search books</span>
             <input
               type="search"
@@ -186,26 +256,56 @@
           </label>
           <button
             type="button"
-            class="secondary-btn mobile-filter-toggle"
-            @click="mobileFiltersOpen = !mobileFiltersOpen"
-            :aria-expanded="mobileFiltersOpen"
+            class="secondary-btn filter-collapse-toggle"
+            :class="{ 'is-expanded': filtersExpanded, 'has-filters': activeFilterCount > 0 }"
+            @click="filtersExpanded = !filtersExpanded"
+            :aria-expanded="filtersExpanded"
+            aria-controls="filter-facets-panel"
           >
             <span x-text="activeFilterCount > 0 ? `Filters (${activeFilterCount})` : 'Filters'"></span>
+            <svg
+              class="filter-chevron"
+              :class="{ 'is-rotated': filtersExpanded }"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 6l4 4 4-4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
           </button>
         </div>
 
-        <div class="filter-grid" :class="{ 'is-mobile-open': mobileFiltersOpen }">
-          <label class="filter-field filter-search-desktop">
-            <span class="filter-label">Search</span>
-            <input
-              type="search"
-              class="filter-input"
-              placeholder="Title, author, translator, ISBN..."
-              x-model="filters.search"
-              aria-label="Search books by title, author, translator, or ISBN"
-            />
-          </label>
+        <div
+          class="active-filters-row"
+          x-show="!filtersExpanded && activeFilterItems.length > 0"
+          aria-label="Active filters"
+        >
+          <template x-for="item in activeFilterItems" :key="item.key">
+            <button
+              type="button"
+              class="active-filter-chip"
+              @click="clearFilter(item.key)"
+              :aria-label="`Remove ${item.label} filter: ${item.value}`"
+            >
+              <span class="active-filter-chip-label" x-text="`${item.label}:`"></span>
+              <span class="active-filter-chip-value" x-text="item.value"></span>
+              <span class="active-filter-chip-close" aria-hidden="true">×</span>
+            </button>
+          </template>
+        </div>
 
+        <div
+          id="filter-facets-panel"
+          class="filter-grid"
+          x-show="filtersExpanded"
+          x-transition.opacity.duration.150ms
+        >
           <label class="filter-field">
             <span class="filter-label">Author</span>
             <select class="filter-select" x-model="filters.author" aria-label="Filter by author">
@@ -663,48 +763,59 @@
           <div class="modal-layout">
             <!-- Left Column: Enlarged Open Library Cover -->
             <div class="modal-cover-column">
-              <div
-                class="cover-frame"
-                :style="{
-                  '--fallback-bg': selectedBook.spineColor,
-                  '--fallback-fg': selectedBook.textColor,
-                  '--page-ratio': selectedBook.pageThicknessRatio
-                }"
-              >
-                <template x-if="modalCoverUrl && modalCoverStatus === 'loaded'">
-                  <img
-                    class="cover-image is-visible"
-                    :src="modalCoverUrl"
-                    :alt="`Enlarged front cover of ${selectedBook.title} by ${selectedBook.author}`"
-                    referrerpolicy="no-referrer"
-                  />
-                </template>
+              <div class="modal-cover-stage">
+                <div class="modal-shelf-recess">
+                  <div
+                    class="cover-frame"
+                    :style="{
+                      '--fallback-bg': selectedBook.spineColor,
+                      '--fallback-fg': selectedBook.textColor,
+                      '--page-ratio': selectedBook.pageThicknessRatio
+                    }"
+                  >
+                    <template x-if="modalCoverUrl && modalCoverStatus === 'loaded'">
+                      <img
+                        class="cover-image is-visible"
+                        :src="modalCoverUrl"
+                        :alt="`Enlarged front cover of ${selectedBook.title} by ${selectedBook.author}`"
+                        referrerpolicy="no-referrer"
+                      />
+                    </template>
 
-                <div
-                  class="cover-loading"
-                  x-show="modalCoverStatus === 'loading'"
-                  aria-hidden="true"
-                >
-                  <span>Loading enlarged cover…</span>
+                    <div
+                      class="cover-loading"
+                      x-show="modalCoverStatus === 'loading'"
+                      aria-hidden="true"
+                    >
+                      <span>Loading enlarged cover…</span>
+                    </div>
+
+                    <div
+                      class="cover-fallback"
+                      x-show="modalCoverStatus === 'fallback' || (!modalCoverUrl && modalCoverStatus !== 'loading')"
+                    >
+                      <div class="cover-fallback-inner">
+                        <span class="cover-fallback-author" x-text="selectedBook.author"></span>
+                        <h3 class="cover-fallback-title" x-text="selectedBook.title"></h3>
+                        <span
+                          class="cover-fallback-translator"
+                          x-show="selectedBook.translator"
+                          x-text="`Translated by ${selectedBook.translator}`"
+                        ></span>
+                        <span
+                          class="cover-fallback-publisher"
+                          x-text="selectedBook.publisher || selectedBook.genre"
+                        ></span>
+                      </div>
+                    </div>
+
+                    <span class="cover-hinge-sheen" aria-hidden="true"></span>
+                  </div>
                 </div>
 
-                <div
-                  class="cover-fallback"
-                  x-show="modalCoverStatus === 'fallback' || (!modalCoverUrl && modalCoverStatus !== 'loading')"
-                >
-                  <div class="cover-fallback-inner">
-                    <span class="cover-fallback-author" x-text="selectedBook.author"></span>
-                    <h3 class="cover-fallback-title" x-text="selectedBook.title"></h3>
-                    <span
-                      class="cover-fallback-translator"
-                      x-show="selectedBook.translator"
-                      x-text="`Translated by ${selectedBook.translator}`"
-                    ></span>
-                    <span
-                      class="cover-fallback-publisher"
-                      x-text="selectedBook.publisher || selectedBook.genre"
-                    ></span>
-                  </div>
+                <div class="walnut-plank modal-shelf-plank" aria-hidden="true">
+                  <div class="walnut-plank-top"></div>
+                  <div class="walnut-plank-lip"></div>
                 </div>
               </div>
 

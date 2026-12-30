@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="dark" data-shelf-color="walnut">
+<html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -21,8 +21,6 @@
         try {
           var theme = localStorage.getItem('bookshelf-theme');
           if (theme === 'light') document.documentElement.classList.remove('dark');
-          var shelf = localStorage.getItem('bookshelf-shelf-color');
-          if (shelf) document.documentElement.setAttribute('data-shelf-color', shelf);
         } catch (e) {}
       })();
     </script>
@@ -48,101 +46,9 @@
       <!-- Editorial Collection Intro -->
       <section class="library-intro" aria-label="Collection summary">
         <div class="intro-title-row">
-          <div>
-            <h1 class="library-heading">Anthony's Bookshelf</h1>
-            <p class="library-meta" x-show="activeView === 'shelf'">
-              <span class="tabular-nums" x-text="books.length"></span>
-              <span>Volumes</span>
-              <span aria-hidden="true">·</span>
-              <span class="tabular-nums" x-text="readCount"></span>
-              <span>Read</span>
-              <template x-if="readingCount > 0">
-                <span>
-                  <span aria-hidden="true">·</span>
-                  <span class="tabular-nums" x-text="readingCount"></span>
-                  <span>Reading</span>
-                </span>
-              </template>
-              <span aria-hidden="true">·</span>
-              <span>Sorted by Author</span>
-            </p>
-            <p class="library-meta" x-show="activeView === 'log'">
-              <span>Reading Log</span>
-              <span aria-hidden="true">·</span>
-              <span class="tabular-nums" x-text="readCount"></span>
-              <span>Books Read</span>
-              <template x-if="readingCount > 0">
-                <span>
-                  <span aria-hidden="true">·</span>
-                  <span class="tabular-nums" x-text="readingCount"></span>
-                  <span>Reading</span>
-                </span>
-              </template>
-              <span aria-hidden="true">·</span>
-              <span>Most Recently Finished First</span>
-            </p>
-          </div>
+          <h1 class="library-heading">Anthony's Bookshelf</h1>
 
           <div class="intro-controls">
-            <!-- Shelf Colour Swatches -->
-            <div class="shelf-color-picker" role="group" aria-label="Shelf colour">
-              <span class="shelf-color-label">Shelf</span>
-              <div class="shelf-swatch-list">
-                <template x-for="option in shelfColors" :key="option.id">
-                  <button
-                    type="button"
-                    class="shelf-swatch-btn"
-                    :class="{ 'is-active': shelfColor === option.id, 'is-light-swatch': option.id === 'white' }"
-                    :style="{ '--swatch-color': option.swatch }"
-                    :aria-label="`Shelf colour: ${option.label}`"
-                    :aria-pressed="shelfColor === option.id"
-                    :title="`${option.label} shelf`"
-                    @click="setShelfColor(option.id)"
-                  ></button>
-                </template>
-              </div>
-            </div>
-
-            <!-- Theme Switcher (Dark / Light) -->
-            <div class="view-switch theme-switch" role="group" aria-label="Color theme">
-              <button
-                type="button"
-                class="seg-btn theme-seg-btn"
-                :class="{ 'is-active': theme === 'dark' }"
-                :aria-pressed="theme === 'dark'"
-                @click="setTheme('dark')"
-              >
-                <svg class="theme-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <path
-                    d="M13.2 9.8A5.6 5.6 0 0 1 6.2 2.8a5.6 5.6 0 1 0 7 7Z"
-                    stroke="currentColor"
-                    stroke-width="1.4"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                  />
-                </svg>
-                <span>Dark</span>
-              </button>
-              <button
-                type="button"
-                class="seg-btn theme-seg-btn"
-                :class="{ 'is-active': theme === 'light' }"
-                :aria-pressed="theme === 'light'"
-                @click="setTheme('light')"
-              >
-                <svg class="theme-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                  <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.4" />
-                  <path
-                    d="M8 1.75v1.4M8 12.85v1.4M1.75 8h1.4M12.85 8h1.4M3.58 3.58l1 1M11.42 11.42l1 1M12.42 3.58l-1 1M4.58 11.42l-1 1"
-                    stroke="currentColor"
-                    stroke-width="1.4"
-                    stroke-linecap="round"
-                  />
-                </svg>
-                <span>Light</span>
-              </button>
-            </div>
-
             <!-- View Switcher -->
             <div class="view-switch" role="tablist" aria-label="Library views">
               <button
@@ -153,7 +59,7 @@
                 :aria-selected="activeView === 'shelf'"
                 @click="setView('shelf')"
               >
-                Bookcase
+                Bookshelf
               </button>
               <button
                 type="button"
@@ -166,11 +72,114 @@
                 Reading Log
               </button>
             </div>
+
+            <!-- Theme Toggle (Single Icon Control) -->
+            <button
+              type="button"
+              class="theme-icon-btn"
+              @click="toggleTheme()"
+              :aria-label="theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'"
+              :title="theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode'"
+            >
+              <svg
+                x-show="theme === 'dark'"
+                class="theme-icon"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <circle cx="8" cy="8" r="3" stroke="currentColor" stroke-width="1.45" />
+                <path
+                  d="M8 1.75v1.4M8 12.85v1.4M1.75 8h1.4M12.85 8h1.4M3.58 3.58l1 1M11.42 11.42l1 1M12.42 3.58l-1 1M4.58 11.42l-1 1"
+                  stroke="currentColor"
+                  stroke-width="1.45"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <svg
+                x-show="theme === 'light'"
+                class="theme-icon"
+                viewBox="0 0 16 16"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M13.2 9.8A5.6 5.6 0 0 1 6.2 2.8a5.6 5.6 0 1 0 7 7Z"
+                  stroke="currentColor"
+                  stroke-width="1.45"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
           </div>
         </div>
 
-        <!-- Quiet Indicator Key (Bookcase View) -->
-        <div class="spine-legend" x-show="activeView === 'shelf'" aria-label="Shelf indicator key">
+        <div class="intro-subtitle-row">
+          <p class="library-meta" x-show="activeView === 'shelf'">
+            <span class="tabular-nums" x-text="books.length"></span>
+            <span>Volumes</span>
+            <span aria-hidden="true">·</span>
+            <span class="tabular-nums" x-text="readCount"></span>
+            <span>Read</span>
+            <template x-if="readingCount > 0">
+              <span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular-nums" x-text="readingCount"></span>
+                <span>Reading</span>
+              </span>
+            </template>
+          </p>
+          <p class="library-meta" x-show="activeView === 'log'">
+            <span>Reading Log</span>
+            <span aria-hidden="true">·</span>
+            <span class="tabular-nums" x-text="readCount"></span>
+            <span>Books Read</span>
+            <template x-if="readingCount > 0">
+              <span>
+                <span aria-hidden="true">·</span>
+                <span class="tabular-nums" x-text="readingCount"></span>
+                <span>Reading</span>
+              </span>
+            </template>
+          </p>
+
+          <button
+            type="button"
+            class="legend-toggle-btn"
+            x-show="activeView === 'shelf'"
+            :class="{ 'is-expanded': legendExpanded }"
+            @click="legendExpanded = !legendExpanded"
+            :aria-expanded="legendExpanded"
+            aria-controls="shelf-legend-panel"
+          >
+            <span>Legend</span>
+            <svg
+              class="filter-chevron"
+              :class="{ 'is-rotated': legendExpanded }"
+              viewBox="0 0 16 16"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 6l4 4 4-4"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Quiet Indicator Key (Bookshelf View, Collapsible) -->
+        <div
+          id="shelf-legend-panel"
+          class="spine-legend"
+          x-show="activeView === 'shelf' && legendExpanded"
+          x-transition.opacity.duration.150ms
+          aria-label="Shelf indicator key"
+        >
           <span class="legend-item legend-ratings">
             <span class="legend-pair">
               <span class="rating-ribbon-badge is-micro tier-s" aria-hidden="true">
@@ -249,10 +258,27 @@
             <input
               type="search"
               class="filter-input"
-              placeholder="Search title, author, translator, ISBN..."
+              placeholder="Search title, author, ISBN..."
               x-model="filters.search"
               aria-label="Search books by title, author, translator, or ISBN"
             />
+          </label>
+          <label class="filter-field filter-sort-field">
+            <span class="sr-only">Sort books</span>
+            <select
+              class="filter-select filter-sort-select"
+              x-model="currentSort"
+              aria-label="Sort books"
+            >
+              <option value="author">Sort: Author</option>
+              <option value="title">Sort: Title</option>
+              <option value="recent-read">Sort: Recently Read</option>
+              <option value="rating">Sort: Highest Rated</option>
+              <option value="published-desc">Sort: Newest</option>
+              <option value="published-asc">Sort: Oldest</option>
+              <option value="pages-desc">Sort: Longest</option>
+              <option value="pages-asc">Sort: Shortest</option>
+            </select>
           </label>
           <button
             type="button"
@@ -564,6 +590,14 @@
                             :title="`Author born in ${item.book.authorCountryName} (${item.book.authorCountryCode})`"
                             :aria-label="`Author born in ${item.book.authorCountryName}`"
                           ></span>
+
+                          <!-- Original publish year at bottom-right -->
+                          <span
+                            class="cover-publish-year"
+                            x-show="item.book.originalYearDisplay"
+                            x-text="item.book.originalYearDisplay"
+                            :title="item.book.originalPublishedDate ? `Originally published ${item.book.originalPublishedDate}` : `Published ${item.book.publishedDate}`"
+                          ></span>
                         </button>
 
                         <!-- Subtle author-group connector along shelf surface -->
@@ -662,6 +696,12 @@
                   x-show="book.authorFlagSvg"
                   x-html="book.authorFlagSvg"
                   :title="`Author born in ${book.authorCountryName} (${book.authorCountryCode})`"
+                ></span>
+                <span
+                  class="cover-publish-year is-log"
+                  x-show="book.originalYearDisplay"
+                  x-text="book.originalYearDisplay"
+                  :title="book.originalPublishedDate ? `Originally published ${book.originalPublishedDate}` : `Published ${book.publishedDate}`"
                 ></span>
               </div>
 

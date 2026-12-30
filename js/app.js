@@ -2,10 +2,10 @@ import Alpine from '../vendor/alpine.esm.js';
 import {
   normalizeBook,
   sortBooksByAuthorAndTitle,
+  sortBooks,
   matchesFilters,
   packCoversIntoShelves,
-  cleanDescription,
-  sortReadingLogBooks
+  cleanDescription
 } from './library.js';
 
 const DEFAULT_FILTERS = {
@@ -21,18 +21,6 @@ const DEFAULT_FILTERS = {
 };
 
 const THEME_STORAGE_KEY = 'bookshelf-theme';
-const SHELF_COLOR_STORAGE_KEY = 'bookshelf-shelf-color';
-
-const SHELF_COLORS = [
-  { id: 'walnut', label: 'Walnut', swatch: '#5b3723' },
-  { id: 'oak', label: 'Oak', swatch: '#b88a58' },
-  { id: 'espresso', label: 'Espresso', swatch: '#29221e' },
-  { id: 'white', label: 'White', swatch: '#f1f5f9' },
-  { id: 'navy', label: 'Navy', swatch: '#254066' },
-  { id: 'sage', label: 'Sage', swatch: '#355644' }
-];
-
-const VALID_SHELF_COLOR_IDS = new Set(SHELF_COLORS.map((item) => item.id));
 
 function readStoredTheme() {
   try {
@@ -40,15 +28,6 @@ function readStoredTheme() {
     return saved === 'light' || saved === 'dark' ? saved : 'dark';
   } catch {
     return 'dark';
-  }
-}
-
-function readStoredShelfColor() {
-  try {
-    const saved = window.localStorage.getItem(SHELF_COLOR_STORAGE_KEY);
-    return saved && VALID_SHELF_COLOR_IDS.has(saved) ? saved : 'walnut';
-  } catch {
-    return 'walnut';
   }
 }
 
@@ -161,10 +140,13 @@ function createBookshelfApp() {
 
     filters: { ...DEFAULT_FILTERS },
     filtersExpanded: false,
+    legendExpanded: false,
     activeView: 'shelf', // 'shelf' | 'log'
+    sortByByView: {
+      shelf: 'author',
+      log: 'recent-read'
+    },
     theme: readStoredTheme(),
-    shelfColor: readStoredShelfColor(),
-    shelfColors: SHELF_COLORS,
 
     // Per-book verified cover URL and status ('loading' | 'loaded' | 'fallback')
     loadedCoverUrls: {},
@@ -186,11 +168,11 @@ function createBookshelfApp() {
 
     async init() {
       this.applyTheme();
-      this.applyShelfColor();
       this.setupResizeObserver();
       this.setupCoverObserver();
       this.$watch('activeView', () => this.prioritizeActiveList());
       this.$watch('filters', () => this.prioritizeActiveList(), { deep: true });
+      this.$watch('sortByByView', () => this.prioritizeActiveList(), { deep: true });
       await this.loadBooks();
     },
 
@@ -209,20 +191,8 @@ function createBookshelfApp() {
       }
     },
 
-    applyShelfColor() {
-      if (typeof document === 'undefined') return;
-      document.documentElement.setAttribute('data-shelf-color', this.shelfColor);
-    },
-
-    setShelfColor(colorId) {
-      if (!VALID_SHELF_COLOR_IDS.has(colorId)) return;
-      this.shelfColor = colorId;
-      this.applyShelfColor();
-      try {
-        window.localStorage.setItem(SHELF_COLOR_STORAGE_KEY, this.shelfColor);
-      } catch {
-        // Ignore storage quota / privacy mode failures
-      }
+    toggleTheme() {
+      this.setTheme(this.theme === 'dark' ? 'light' : 'dark');
     },
 
     setupCoverObserver() {
@@ -599,15 +569,25 @@ function createBookshelfApp() {
       return this.filters.search.trim() !== '' || this.activeFilterCount > 0;
     },
 
+    get currentSort() {
+      return this.sortByByView[this.activeView] || (this.activeView === 'log' ? 'recent-read' : 'author');
+    },
+
+    set currentSort(value) {
+      this.sortByByView[this.activeView] = value || (this.activeView === 'log' ? 'recent-read' : 'author');
+    },
+
     get filteredBooks() {
-      if (!this.hasActiveFilters) return this.books;
-      return this.books.filter((book) => matchesFilters(book, this.filters));
+      const matched = this.hasActiveFilters
+        ? this.books.filter((book) => matchesFilters(book, this.filters))
+        : this.books;
+      return sortBooks(matched, this.sortByByView.shelf);
     },
 
     get readingLogBooks() {
       const logFilters = { ...this.filters, readStatus: 'logged' };
       const matchingLogged = this.books.filter((book) => matchesFilters(book, logFilters));
-      return sortReadingLogBooks(matchingLogged);
+      return sortBooks(matchingLogged, this.sortByByView.log);
     },
 
     get activeBookList() {

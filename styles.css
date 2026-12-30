@@ -107,152 +107,6 @@ html.dark {
   --guide-code-fg: #e4e4e7;
 }
 
-/* Shelf Colour Themes */
-html[data-shelf-color='oak'] {
-  --shelf-frame-edge: #7b5631;
-  --shelf-frame-highlight: #aa7d4c;
-  --shelf-frame-base: #8e653a;
-  --shelf-frame-inset: rgba(255, 239, 214, 0.28);
-  --shelf-crown-top: #c29563;
-  --shelf-crown-mid: #966b3e;
-  --shelf-crown-bottom: #664523;
-  --shelf-crown-edge: rgba(255, 242, 220, 0.35);
-  --shelf-plinth-top: #9e7143;
-  --shelf-plinth-mid: #75512d;
-  --shelf-plinth-bottom: #52371d;
-  --shelf-plinth-edge: rgba(255, 238, 210, 0.22);
-  --shelf-recess-top: #5e4024;
-  --shelf-recess-mid: #6e4c2c;
-  --shelf-recess-bottom: #52371e;
-  --shelf-recess-grain: rgba(255, 232, 198, 0.03);
-  --shelf-recess-shadow: rgba(24, 14, 5, 0.5);
-  --shelf-plank-top-start: #cca06e;
-  --shelf-plank-top-end: #ac7e4e;
-  --shelf-plank-top-edge: rgba(255, 244, 224, 0.48);
-  --shelf-plank-lip-top: #a7794a;
-  --shelf-plank-lip-mid: #825b33;
-  --shelf-plank-lip-bottom: #5d3e20;
-  --shelf-plank-lip-edge: rgba(255, 240, 216, 0.24);
-  --shelf-plank-lip-grain: rgba(54, 34, 14, 0.08);
-  --shelf-connector: rgba(255, 236, 196, 0.58);
-}
-
-html[data-shelf-color='espresso'] {
-  --shelf-frame-edge: #171311;
-  --shelf-frame-highlight: #2d2622;
-  --shelf-frame-base: #211c19;
-  --shelf-frame-inset: rgba(255, 240, 226, 0.09);
-  --shelf-crown-top: #38302b;
-  --shelf-crown-mid: #241e1b;
-  --shelf-crown-bottom: #14100e;
-  --shelf-crown-edge: rgba(255, 242, 230, 0.14);
-  --shelf-plinth-top: #2c2521;
-  --shelf-plinth-mid: #1c1714;
-  --shelf-plinth-bottom: #110d0b;
-  --shelf-plinth-edge: rgba(255, 240, 226, 0.08);
-  --shelf-recess-top: #15110f;
-  --shelf-recess-mid: #1c1715;
-  --shelf-recess-bottom: #120e0d;
-  --shelf-recess-grain: rgba(255, 235, 220, 0.015);
-  --shelf-recess-shadow: rgba(0, 0, 0, 0.72);
-  --shelf-plank-top-start: #423832;
-  --shelf-plank-top-end: #2f2723;
-  --shelf-plank-top-edge: rgba(255, 242, 228, 0.22);
-  --shelf-plank-lip-top: #2c2521;
-  --shelf-plank-lip-mid: #1f1a17;
-  --shelf-plank-lip-bottom: #120f0d;
-  --shelf-plank-lip-edge: rgba(255, 240, 226, 0.11);
-  --shelf-plank-lip-grain: rgba(0, 0, 0, 0.1);
-  --shelf-connector: rgba(226, 206, 180, 0.36);
-}
-
-html[data-shelf-color='white'] {
-  --shelf-frame-edge: #cbd5e1;
-  --shelf-frame-highlight: #f8fafc;
-  --shelf-frame-base: #e2e8f0;
-  --shelf-frame-inset: rgba(255, 255, 255, 0.85);
-  --shelf-crown-top: #ffffff;
-  --shelf-crown-mid: #e2e8f0;
-  --shelf-crown-bottom: #94a3b8;
-  --shelf-crown-edge: rgba(255, 255, 255, 0.95);
-  --shelf-plinth-top: #e2e8f0;
-  --shelf-plinth-mid: #cbd5e1;
-  --shelf-plinth-bottom: #94a3b8;
-  --shelf-plinth-edge: rgba(255, 255, 255, 0.75);
-  --shelf-recess-top: #cbd5e1;
-  --shelf-recess-mid: #dbe3ee;
-  --shelf-recess-bottom: #bcc7d6;
-  --shelf-recess-grain: rgba(15, 23, 42, 0.014);
-  --shelf-recess-shadow: rgba(15, 23, 42, 0.28);
-  --shelf-plank-top-start: #ffffff;
-  --shelf-plank-top-end: #e2e8f0;
-  --shelf-plank-top-edge: rgba(255, 255, 255, 0.95);
-  --shelf-plank-lip-top: #f1f5f9;
-  --shelf-plank-lip-mid: #cbd5e1;
-  --shelf-plank-lip-bottom: #94a3b8;
-  --shelf-plank-lip-edge: rgba(255, 255, 255, 0.85);
-  --shelf-plank-lip-grain: rgba(15, 23, 42, 0.03);
-  --shelf-connector: rgba(37, 99, 235, 0.42);
-}
-
-html[data-shelf-color='navy'] {
-  --shelf-frame-edge: #15253d;
-  --shelf-frame-highlight: #294670;
-  --shelf-frame-base: #1d3252;
-  --shelf-frame-inset: rgba(191, 219, 254, 0.16);
-  --shelf-crown-top: #345687;
-  --shelf-crown-mid: #223b5e;
-  --shelf-crown-bottom: #132136;
-  --shelf-crown-edge: rgba(191, 219, 254, 0.24);
-  --shelf-plinth-top: #264169;
-  --shelf-plinth-mid: #1a2d4a;
-  --shelf-plinth-bottom: #101d30;
-  --shelf-plinth-edge: rgba(191, 219, 254, 0.14);
-  --shelf-recess-top: #111f33;
-  --shelf-recess-mid: #172842;
-  --shelf-recess-bottom: #0f1b2e;
-  --shelf-recess-grain: rgba(191, 219, 254, 0.02);
-  --shelf-recess-shadow: rgba(2, 6, 23, 0.68);
-  --shelf-plank-top-start: #3b6096;
-  --shelf-plank-top-end: #27426b;
-  --shelf-plank-top-edge: rgba(219, 234, 254, 0.34);
-  --shelf-plank-lip-top: #28446e;
-  --shelf-plank-lip-mid: #1c3152;
-  --shelf-plank-lip-bottom: #111f36;
-  --shelf-plank-lip-edge: rgba(191, 219, 254, 0.18);
-  --shelf-plank-lip-grain: rgba(0, 0, 0, 0.07);
-  --shelf-connector: rgba(147, 197, 253, 0.5);
-}
-
-html[data-shelf-color='sage'] {
-  --shelf-frame-edge: #1e3228;
-  --shelf-frame-highlight: #375948;
-  --shelf-frame-base: #284235;
-  --shelf-frame-inset: rgba(209, 250, 229, 0.14);
-  --shelf-crown-top: #456c58;
-  --shelf-crown-mid: #2d4a3b;
-  --shelf-crown-bottom: #192b22;
-  --shelf-crown-edge: rgba(209, 250, 229, 0.22);
-  --shelf-plinth-top: #325242;
-  --shelf-plinth-mid: #22392d;
-  --shelf-plinth-bottom: #15241c;
-  --shelf-plinth-edge: rgba(209, 250, 229, 0.12);
-  --shelf-recess-top: #182920;
-  --shelf-recess-mid: #20352a;
-  --shelf-recess-bottom: #15241c;
-  --shelf-recess-grain: rgba(209, 250, 229, 0.018);
-  --shelf-recess-shadow: rgba(2, 12, 7, 0.64);
-  --shelf-plank-top-start: #4d7862;
-  --shelf-plank-top-end: #355645;
-  --shelf-plank-top-edge: rgba(220, 252, 231, 0.32);
-  --shelf-plank-lip-top: #365746;
-  --shelf-plank-lip-mid: #263f32;
-  --shelf-plank-lip-bottom: #17271f;
-  --shelf-plank-lip-edge: rgba(209, 250, 229, 0.16);
-  --shelf-plank-lip-grain: rgba(0, 0, 0, 0.07);
-  --shelf-connector: rgba(167, 243, 208, 0.45);
-}
-
 [x-cloak] {
   display: none !important;
 }
@@ -374,19 +228,28 @@ html.dark .primary-btn:hover:not(:disabled) {
 .intro-title-row {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
-  gap: 12px 32px;
+  gap: 10px 20px;
 }
 
 .library-heading {
-  margin: 0 0 4px;
+  margin: 0;
   font-family: var(--font-display);
   font-size: clamp(1.55rem, 2.8vw, 2.35rem);
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.1;
   text-wrap: balance;
+}
+
+.intro-subtitle-row {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 16px;
 }
 
 .library-meta {
@@ -399,73 +262,49 @@ html.dark .primary-btn:hover:not(:disabled) {
   color: var(--ink-secondary);
 }
 
-.intro-controls {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 12px;
-}
-
-.shelf-color-picker {
+.legend-toggle-btn {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  height: 36px;
-  padding: 0 10px;
+  gap: 5px;
+  padding: 3px 9px;
   border-radius: 6px;
-  background-color: var(--bg-canvas-deep);
   border: 1px solid var(--surface-border);
-}
-
-.shelf-color-label {
+  background-color: var(--surface-paper);
+  color: var(--ink-secondary);
+  font-family: var(--font-sans);
   font-size: 0.76rem;
   font-weight: 500;
-  color: var(--ink-secondary);
-  white-space: nowrap;
-}
-
-.shelf-swatch-list {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.shelf-swatch-btn {
-  width: 18px;
-  height: 18px;
-  padding: 0;
-  border-radius: 999px;
-  border: 1.5px solid rgba(15, 23, 42, 0.25);
-  background-color: var(--swatch-color);
+  line-height: 1.25;
   cursor: pointer;
-  flex-shrink: 0;
   transition:
-    transform 150ms var(--ease-settle),
-    box-shadow 150ms var(--ease-settle),
-    border-color 150ms var(--ease-settle);
+    background-color 150ms var(--ease-settle),
+    border-color 150ms var(--ease-settle),
+    color 150ms var(--ease-settle);
 }
 
-html.dark .shelf-swatch-btn {
-  border-color: rgba(255, 255, 255, 0.24);
+.legend-toggle-btn:hover {
+  border-color: var(--accent-blue-border);
+  background-color: var(--accent-blue-soft);
+  color: var(--accent-blue-dark);
 }
 
-.shelf-swatch-btn.is-light-swatch {
-  border-color: rgba(100, 116, 139, 0.55);
+.legend-toggle-btn.is-expanded {
+  border-color: var(--accent-blue-border);
+  background-color: var(--accent-blue-soft);
+  color: var(--accent-blue-dark);
 }
 
-.shelf-swatch-btn:hover {
-  transform: scale(1.14);
-}
-
-.shelf-swatch-btn.is-active {
-  border-color: var(--surface-paper);
-  box-shadow: 0 0 0 2px var(--accent-brass);
-  transform: scale(1.08);
-}
-
-.shelf-swatch-btn:focus-visible {
+.legend-toggle-btn:focus-visible {
   outline: 2px solid var(--accent-brass);
   outline-offset: 2px;
+}
+
+.intro-controls {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 8px 10px;
+  flex-shrink: 0;
 }
 
 .view-switch {
@@ -477,22 +316,48 @@ html.dark .shelf-swatch-btn {
   border: 1px solid var(--surface-border);
 }
 
-.theme-seg-btn {
+.theme-icon-btn {
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid var(--surface-border);
+  background-color: var(--bg-canvas-deep);
+  color: var(--ink-secondary);
+  cursor: pointer;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
-  padding: 0 9px;
+  flex-shrink: 0;
+  transition:
+    background-color 150ms var(--ease-settle),
+    border-color 150ms var(--ease-settle),
+    color 150ms var(--ease-settle);
+}
+
+.theme-icon-btn:hover {
+  background-color: var(--accent-blue-soft);
+  border-color: var(--accent-blue-border);
+  color: var(--accent-blue-dark);
+}
+
+.theme-icon-btn:focus-visible {
+  outline: 2px solid var(--accent-brass);
+  outline-offset: 2px;
 }
 
 .theme-icon {
-  width: 13px;
-  height: 13px;
-  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  display: block;
 }
 
 .spine-legend {
   margin-top: 10px;
+  padding: 9px 12px;
+  border: 1px solid var(--surface-border);
+  border-radius: 6px;
+  background-color: var(--surface-paper);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -550,6 +415,17 @@ html.dark .shelf-swatch-btn {
 .filter-search-field {
   flex: 1;
   min-width: 0;
+}
+
+.filter-sort-field {
+  flex: 0 0 auto;
+  width: auto;
+}
+
+.filter-sort-select {
+  width: auto;
+  max-width: 185px;
+  cursor: pointer;
 }
 
 .filter-collapse-toggle {
@@ -1589,6 +1465,38 @@ html.dark .shelf-swatch-btn {
   height: 10px;
 }
 
+/* Original Publish Year Badge (Bottom-Right of Book Cover) */
+.cover-publish-year {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px 4px;
+  border-radius: 3px;
+  background-color: rgba(17, 17, 20, 0.84);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #f4f4f5;
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+  pointer-events: auto;
+}
+
+.cover-publish-year.is-log {
+  bottom: 4px;
+  right: 4px;
+  padding: 1.5px 3px;
+  font-size: 0.5rem;
+}
+
 /* ==========================================================================
    Reading Log Linear List View
    ========================================================================== */
@@ -2564,37 +2472,62 @@ html.dark .shelf-swatch-btn {
   }
 
   .intro-title-row {
-    gap: 8px 12px;
+    flex-wrap: nowrap;
+    gap: 8px;
     align-items: center;
   }
 
   .library-heading {
-    font-size: 1.35rem;
-    margin-bottom: 2px;
+    font-size: clamp(0.92rem, 4.1vw, 1.3rem);
+    margin-bottom: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+  }
+
+  .intro-subtitle-row {
+    margin-top: 5px;
+    gap: 6px 10px;
   }
 
   .library-meta {
     font-size: 0.76rem;
   }
 
+  .legend-toggle-btn {
+    padding: 2px 8px;
+    font-size: 0.72rem;
+  }
+
   .intro-controls {
-    width: 100%;
-    gap: 6px 8px;
+    width: auto;
+    gap: 5px;
   }
 
-  .shelf-color-picker {
-    height: 34px;
-    padding: 0 8px;
-    gap: 6px;
+  .view-switch {
+    padding: 2px;
   }
 
-  .shelf-swatch-btn {
-    width: 16px;
-    height: 16px;
+  .view-switch .seg-btn {
+    height: 26px;
+    padding: 0 7px;
+    font-size: 0.7rem;
+  }
+
+  .theme-icon-btn {
+    width: 32px;
+    height: 32px;
+  }
+
+  .theme-icon {
+    width: 14px;
+    height: 14px;
   }
 
   .spine-legend {
     margin-top: 8px;
+    padding: 8px 10px;
     font-size: 0.7rem;
     gap: 5px 8px;
   }
@@ -2618,23 +2551,86 @@ html.dark .shelf-swatch-btn {
 
   /* Compact single-row filter bar on mobile so 12+ covers fit on screen */
   .filter-bar {
-    padding: 8px 10px;
-    margin-bottom: 12px;
+    padding: 6px 8px;
+    margin-bottom: 10px;
   }
 
   .filter-top-row {
-    gap: 8px;
+    gap: 6px;
+  }
+
+  .filter-search-field {
+    min-width: 82px;
+  }
+
+  .filter-input {
+    height: 32px;
+    padding: 0 8px;
+    font-size: 0.78rem;
+  }
+
+  .filter-sort-select {
+    height: 32px;
+    max-width: 118px;
+    padding: 0 6px;
+    font-size: 0.74rem;
   }
 
   .filter-collapse-toggle {
-    padding: 0 11px;
+    height: 32px;
+    padding: 0 9px;
+    font-size: 0.74rem;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+
+  .active-filters-row {
+    margin-top: 6px;
+    gap: 4px;
+  }
+
+  .active-filter-chip {
+    padding: 3px 7px;
+    font-size: 0.72rem;
   }
 
   .filter-grid {
-    margin-top: 10px;
-    padding-top: 10px;
+    margin-top: 8px;
+    padding-top: 8px;
     grid-template-columns: 1fr 1fr;
-    gap: 10px;
+    gap: 7px 8px;
+  }
+
+  .filter-grid .filter-field {
+    gap: 3px;
+  }
+
+  .filter-label {
+    font-size: 0.65rem;
+  }
+
+  .filter-grid .filter-select,
+  .filter-grid .filter-toggle-btn {
+    height: 31px;
+    padding: 0 8px;
+    font-size: 0.76rem;
+  }
+
+  .filter-grid .segmented-control {
+    height: 31px;
+    padding: 2px;
+  }
+
+  .filter-grid .seg-btn {
+    height: 25px;
+    padding: 0 3px;
+    font-size: 0.7rem;
+  }
+
+  .filter-status-row {
+    margin-top: 8px;
+    padding-top: 7px;
+    font-size: 0.74rem;
   }
 
   .walnut-bookcase {
@@ -2717,6 +2713,13 @@ html.dark .shelf-swatch-btn {
     height: 10px;
   }
 
+  .cover-publish-year {
+    bottom: 4px;
+    right: 4px;
+    padding: 1.5px 3.5px;
+    font-size: 0.52rem;
+  }
+
   .book-modal,
   .guide-modal {
     padding: 20px 16px;
@@ -2753,6 +2756,42 @@ html.dark .shelf-swatch-btn {
   .modal-author-portrait {
     width: 52px;
     height: 52px;
+  }
+}
+
+@media (max-width: 390px) {
+  .intro-title-row {
+    gap: 6px;
+  }
+
+  .intro-controls {
+    gap: 4px;
+  }
+
+  .view-switch .seg-btn {
+    height: 24px;
+    padding: 0 6px;
+    font-size: 0.66rem;
+  }
+
+  .theme-icon-btn {
+    width: 30px;
+    height: 30px;
+  }
+
+  .filter-top-row {
+    gap: 5px;
+  }
+
+  .filter-sort-select {
+    max-width: 104px;
+    padding: 0 5px;
+    font-size: 0.7rem;
+  }
+
+  .filter-collapse-toggle {
+    padding: 0 8px;
+    font-size: 0.72rem;
   }
 }
 

@@ -296,6 +296,44 @@ export function extractYear(dateValue) {
 }
 
 /**
+ * Formats a compact original publication year badge string (e.g. "1972", "2100 BC", "8th c. BC").
+ * @param {string | number | undefined | null} originalDateValue
+ * @param {string | number | undefined | null} fallbackDateValue
+ * @returns {string}
+ */
+export function formatOriginalYearBadge(originalDateValue, fallbackDateValue = '') {
+  const primary = String(originalDateValue ?? '').trim();
+  const fallback = String(fallbackDateValue ?? '').trim();
+  const text = primary || fallback;
+  if (!text) return '';
+
+  const bcMatch = text.match(/\b(\d{1,4})\s*(?:BC|BCE)\b/i);
+  if (bcMatch) {
+    return `${bcMatch[1]} BC`;
+  }
+
+  const adMatch = text.match(/\b(\d{1,4})\s*(?:AD|CE)\b/i);
+  if (adMatch) {
+    return `${adMatch[1]} AD`;
+  }
+
+  const centuryMatch = text.match(/\b(\d{1,2}(?:st|nd|rd|th))\s+century\s*(BC|BCE|AD|CE)?/i);
+  if (centuryMatch) {
+    const era = centuryMatch[2]
+      ? ` ${centuryMatch[2].toUpperCase().replace('BCE', 'BC').replace('CE', 'AD')}`
+      : '';
+    return `${centuryMatch[1]} c.${era}`;
+  }
+
+  const fourDigit = text.match(/\b(\d{4})\b/);
+  if (fourDigit) {
+    return fourDigit[1];
+  }
+
+  return '';
+}
+
+/**
  * Derives a human-readable book length label from page count unless explicitly set.
  * @param {{ pages?: number, length?: string }} book
  * @returns {string}
@@ -927,6 +965,7 @@ export function normalizeBook(
     lengthDisplay: formatLengthSummary(pages, words),
     publishedDate: raw.publishedDate ? String(raw.publishedDate).trim() : '',
     originalPublishedDate: raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : '',
+    originalYearDisplay: formatOriginalYearBadge(raw.originalPublishedDate, raw.publishedDate),
     effectiveYear,
     translator,
     translatorId,
@@ -1391,6 +1430,95 @@ export function sortBooksByAuthorAndTitle(books) {
     return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
       sensitivity: 'base'
     });
+  });
+}
+
+function compareAuthorAndTitle(a, b) {
+  const lastCmp = a.authorLastName.localeCompare(b.authorLastName, undefined, { sensitivity: 'base' });
+  if (lastCmp !== 0) return lastCmp;
+
+  const fullAuthorCmp = a.author.localeCompare(b.author, undefined, { sensitivity: 'base' });
+  if (fullAuthorCmp !== 0) return fullAuthorCmp;
+
+  return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
+    sensitivity: 'base'
+  });
+}
+
+/**
+ * Sorts books by the selected criterion with deterministic author/title tie-breaking.
+ * @param {Array<ReturnType<typeof normalizeBook>>} books
+ * @param {string} [sortBy='author']
+ */
+export function sortBooks(books, sortBy = 'author') {
+  if (sortBy === 'author' || !sortBy) {
+    return sortBooksByAuthorAndTitle(books);
+  }
+
+  return [...books].sort((a, b) => {
+    if (sortBy === 'title') {
+      const titleCmp = getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
+        sensitivity: 'base'
+      });
+      if (titleCmp !== 0) return titleCmp;
+      return compareAuthorAndTitle(a, b);
+    }
+
+    if (sortBy === 'recent-read') {
+      const readingA = a.status === 'READING' ? 1 : 0;
+      const readingB = b.status === 'READING' ? 1 : 0;
+      if (readingB !== readingA) return readingB - readingA;
+
+      const loggedA = a.inReadingLog || a.read ? 1 : 0;
+      const loggedB = b.inReadingLog || b.read ? 1 : 0;
+      if (loggedB !== loggedA) return loggedB - loggedA;
+
+      const tsA = a.finishedInfo?.timestamp ?? -1;
+      const tsB = b.finishedInfo?.timestamp ?? -1;
+      if (tsB !== tsA) return tsB - tsA;
+
+      const rA = a.rating ?? 0;
+      const rB = b.rating ?? 0;
+      if (rB !== rA) return rB - rA;
+
+      return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
+        sensitivity: 'base'
+      });
+    }
+
+    if (sortBy === 'rating') {
+      const rA = a.rating ?? 0;
+      const rB = b.rating ?? 0;
+      if (rB !== rA) return rB - rA;
+
+      const readA = a.read ? 1 : 0;
+      const readB = b.read ? 1 : 0;
+      if (readB !== readA) return readB - readA;
+
+      return compareAuthorAndTitle(a, b);
+    }
+
+    if (sortBy === 'published-desc' || sortBy === 'published-asc') {
+      const yA = a.effectiveYear;
+      const yB = b.effectiveYear;
+      if (yA === null && yB === null) return compareAuthorAndTitle(a, b);
+      if (yA === null) return 1;
+      if (yB === null) return -1;
+      if (yA !== yB) return sortBy === 'published-desc' ? yB - yA : yA - yB;
+      return compareAuthorAndTitle(a, b);
+    }
+
+    if (sortBy === 'pages-desc' || sortBy === 'pages-asc') {
+      const pA = a.pages > 0 ? a.pages : null;
+      const pB = b.pages > 0 ? b.pages : null;
+      if (pA === null && pB === null) return compareAuthorAndTitle(a, b);
+      if (pA === null) return 1;
+      if (pB === null) return -1;
+      if (pA !== pB) return sortBy === 'pages-desc' ? pB - pA : pA - pB;
+      return compareAuthorAndTitle(a, b);
+    }
+
+    return compareAuthorAndTitle(a, b);
   });
 }
 

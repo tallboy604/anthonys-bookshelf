@@ -1,5 +1,12 @@
 [
   {
+    "bookId": "the-hobbit-tolkien-2006",
+    "date": "2026-12-29",
+    "status": "READING",
+    "ratingId": null,
+    "notes": ""
+  },
+  {
     "bookId": "in-cold-blood-capote-1994",
     "date": "2026-12-24",
     "status": "FINISHED",

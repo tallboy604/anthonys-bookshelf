@@ -999,7 +999,24 @@ export function normalizeBook(
     coverThumbUrls,
     coverLargeUrls,
     coverThumbUrl: coverThumbUrls[0] || '',
-    coverLargeUrl: coverLargeUrls[0] || ''
+    coverLargeUrl: coverLargeUrls[0] || '',
+    titleSortKey: getTitleSortKey(title),
+    searchText: [
+      title,
+      author,
+      authorInfo.countryName,
+      authorInfo.countryCode,
+      translator,
+      resolvedGenres.genreDisplay,
+      resolvedGenres.genreIds.join(' '),
+      raw.publisher ? String(raw.publisher).trim() : '',
+      normalizeAwardsList(raw.awards).map(formatAwardEntryText).join(' '),
+      cleanIsbn,
+      raw.publishedDate ? String(raw.publishedDate).trim() : '',
+      raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : ''
+    ]
+      .join(' ')
+      .toLowerCase()
   };
 }
 
@@ -1393,6 +1410,21 @@ export function formatRelativeDateFinished(
  * then most recently finished first.
  * @param {Array<ReturnType<typeof normalizeBook>>} books
  */
+const baseCollator =
+  typeof Intl !== 'undefined' && typeof Intl.Collator === 'function'
+    ? new Intl.Collator(undefined, { sensitivity: 'base' })
+    : null;
+
+function compareText(a, b) {
+  return baseCollator
+    ? baseCollator.compare(a, b)
+    : a.localeCompare(b, undefined, { sensitivity: 'base' });
+}
+
+function getBookTitleKey(book) {
+  return book.titleSortKey !== undefined ? book.titleSortKey : getTitleSortKey(book.title);
+}
+
 export function sortReadingLogBooks(books) {
   return books
     .filter((b) => b.inReadingLog || b.read)
@@ -1409,9 +1441,7 @@ export function sortReadingLogBooks(books) {
       const rB = b.rating ?? 0;
       if (rB !== rA) return rB - rA;
 
-      return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
-        sensitivity: 'base'
-      });
+      return compareText(getBookTitleKey(a), getBookTitleKey(b));
     });
 }
 
@@ -1420,29 +1450,17 @@ export function sortReadingLogBooks(books) {
  * @param {Array<ReturnType<typeof normalizeBook>>} books
  */
 export function sortBooksByAuthorAndTitle(books) {
-  return [...books].sort((a, b) => {
-    const lastCmp = a.authorLastName.localeCompare(b.authorLastName, undefined, { sensitivity: 'base' });
-    if (lastCmp !== 0) return lastCmp;
-
-    const fullAuthorCmp = a.author.localeCompare(b.author, undefined, { sensitivity: 'base' });
-    if (fullAuthorCmp !== 0) return fullAuthorCmp;
-
-    return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
-      sensitivity: 'base'
-    });
-  });
+  return [...books].sort(compareAuthorAndTitle);
 }
 
 function compareAuthorAndTitle(a, b) {
-  const lastCmp = a.authorLastName.localeCompare(b.authorLastName, undefined, { sensitivity: 'base' });
+  const lastCmp = compareText(a.authorLastName, b.authorLastName);
   if (lastCmp !== 0) return lastCmp;
 
-  const fullAuthorCmp = a.author.localeCompare(b.author, undefined, { sensitivity: 'base' });
+  const fullAuthorCmp = compareText(a.author, b.author);
   if (fullAuthorCmp !== 0) return fullAuthorCmp;
 
-  return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
-    sensitivity: 'base'
-  });
+  return compareText(getBookTitleKey(a), getBookTitleKey(b));
 }
 
 /**
@@ -1457,9 +1475,7 @@ export function sortBooks(books, sortBy = 'author') {
 
   return [...books].sort((a, b) => {
     if (sortBy === 'title') {
-      const titleCmp = getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
-        sensitivity: 'base'
-      });
+      const titleCmp = compareText(getBookTitleKey(a), getBookTitleKey(b));
       if (titleCmp !== 0) return titleCmp;
       return compareAuthorAndTitle(a, b);
     }
@@ -1481,9 +1497,7 @@ export function sortBooks(books, sortBy = 'author') {
       const rB = b.rating ?? 0;
       if (rB !== rA) return rB - rA;
 
-      return getTitleSortKey(a.title).localeCompare(getTitleSortKey(b.title), undefined, {
-        sensitivity: 'base'
-      });
+      return compareText(getBookTitleKey(a), getBookTitleKey(b));
     }
 
     if (sortBy === 'rating') {
@@ -1538,26 +1552,33 @@ export function sortBooks(books, sortBy = 'author') {
  * }} filters
  * @returns {boolean}
  */
-export function matchesFilters(book, filters) {
-  const q = filters.search.trim().toLowerCase();
+export function matchesFilters(book, filters, preNormalizedQuery) {
+  const q =
+    preNormalizedQuery !== undefined
+      ? preNormalizedQuery
+      : filters.search.trim().toLowerCase();
   if (q) {
-    const haystack = [
-      book.title,
-      book.author,
-      book.authorCountryName,
-      book.authorCountryCode,
-      book.translator,
-      book.genre,
-      Array.isArray(book.genreIds) ? book.genreIds.join(' ') : '',
-      book.publisher,
-      book.awards.map(formatAwardEntryText).join(' '),
-      book.isbn,
-      book.publishedDate,
-      book.originalPublishedDate
-    ]
-      .join(' ')
-      .toLowerCase();
-    if (!haystack.includes(q)) return false;
+    if (book.searchText !== undefined) {
+      if (!book.searchText.includes(q)) return false;
+    } else {
+      const haystack = [
+        book.title,
+        book.author,
+        book.authorCountryName,
+        book.authorCountryCode,
+        book.translator,
+        book.genre,
+        Array.isArray(book.genreIds) ? book.genreIds.join(' ') : '',
+        book.publisher,
+        book.awards.map(formatAwardEntryText).join(' '),
+        book.isbn,
+        book.publishedDate,
+        book.originalPublishedDate
+      ]
+        .join(' ')
+        .toLowerCase();
+      if (!haystack.includes(q)) return false;
+    }
   }
 
   if (filters.author !== 'all' && book.author !== filters.author) {

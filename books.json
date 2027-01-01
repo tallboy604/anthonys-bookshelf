@@ -339,6 +339,25 @@
     ]
   },
   {
+    "id": "the-edible-woman-atwood-2010",
+    "title": "The Edible Woman",
+    "authorId": "atwood-margaret",
+    "isbn": "",
+    "openLibraryCoverId": "241536",
+    "workKey": "/works/OL675696W",
+    "pages": 344,
+    "words": 77500,
+    "publishedDate": "2010",
+    "originalPublishedDate": "1969",
+    "translatorId": "",
+    "genres": [
+      "LIT",
+      "SAT"
+    ],
+    "publisher": "McClelland & Stewart",
+    "awards": []
+  },
+  {
     "id": "meditations-aurelius-2004",
     "title": "Meditations",
     "authorId": "aurelius-marcus",
@@ -2552,6 +2571,26 @@
     ]
   },
   {
+    "id": "the-defector-hadfield-2024",
+    "title": "The Defector",
+    "authorId": "hadfield-chris",
+    "isbn": "",
+    "openLibraryCoverId": "15500000",
+    "workKey": "/works/OL34339004W",
+    "pages": 368,
+    "words": 100000,
+    "publishedDate": "2024",
+    "originalPublishedDate": "2023",
+    "translatorId": "",
+    "genres": [
+      "THR",
+      "ESP",
+      "HFIC"
+    ],
+    "publisher": "Vintage Canada",
+    "awards": []
+  },
+  {
     "id": "abyss-the-cuban-missile-crisis-1962-hastings-2022",
     "title": "Abyss: The Cuban Missile Crisis 1962",
     "authorId": "hastings-max",
@@ -4504,6 +4543,44 @@
     ],
     "publisher": "Vintage International",
     "awards": []
+  },
+  {
+    "id": "a-fine-balance-mistry-1997",
+    "title": "A Fine Balance",
+    "authorId": "mistry-rohinton",
+    "isbn": "",
+    "openLibraryCoverId": "8348423",
+    "workKey": "/works/OL2980902W",
+    "pages": 713,
+    "words": 220000,
+    "publishedDate": "1997",
+    "originalPublishedDate": "1995",
+    "translatorId": "",
+    "genres": [
+      "LIT",
+      "HFIC"
+    ],
+    "publisher": "McClelland & Stewart",
+    "awards": [
+      {
+        "award": "Giller Prize",
+        "place": "Winner",
+        "year": "1995",
+        "notes": ""
+      },
+      {
+        "award": "Commonwealth Writers' Prize",
+        "place": "Winner",
+        "year": "1996",
+        "notes": "Overall Winner, Best Book"
+      },
+      {
+        "award": "Booker Prize",
+        "place": "Shortlist",
+        "year": "1996",
+        "notes": ""
+      }
+    ]
   },
   {
     "id": "cloud-atlas-mitchell-2004",

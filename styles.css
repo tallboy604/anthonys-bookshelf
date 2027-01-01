@@ -784,6 +784,7 @@ html.dark .primary-btn:hover:not(:disabled) {
 
 .shelf-tier {
   position: relative;
+  contain: layout style;
 }
 
 .shelf-recess {
@@ -936,7 +937,6 @@ html.dark .primary-btn:hover:not(:disabled) {
   color: var(--fallback-fg, #f6efe3);
   cursor: pointer;
   transform-origin: bottom center;
-  will-change: transform, opacity, filter;
   box-shadow:
     2px 0 0 #8a7353,
     3.5px 0 4px rgba(0, 0, 0, 0.34),
@@ -951,6 +951,7 @@ html.dark .primary-btn:hover:not(:disabled) {
 
 .book-cover-card:hover,
 .book-cover-card:focus-visible {
+  will-change: transform;
   transform: translateY(-7px) scale(1.03);
   z-index: 8;
   box-shadow:
@@ -1199,9 +1200,7 @@ html.dark .primary-btn:hover:not(:disabled) {
   justify-content: center;
   width: 17px;
   height: 26px;
-  filter:
-    drop-shadow(0 2px 3px rgba(0, 0, 0, 0.55))
-    drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35));
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.48));
 }
 
 .rating-ribbon-badge svg {
@@ -1524,6 +1523,8 @@ html.dark .primary-btn:hover:not(:disabled) {
   align-items: flex-start;
   gap: 20px;
   cursor: pointer;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 150px;
   transition:
     border-color 160ms var(--ease-settle),
     box-shadow 160ms var(--ease-settle),

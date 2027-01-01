@@ -259,7 +259,7 @@
               type="search"
               class="filter-input"
               placeholder="Search title, author, ISBN..."
-              x-model="filters.search"
+              x-model.debounce.120ms="filters.search"
               aria-label="Search books by title, author, translator, or ISBN"
             />
           </label>
@@ -484,7 +484,7 @@
           <p class="state-text">Add book entries to books.json to display them here.</p>
         </div>
 
-        <div class="state-card" x-show="!loading && !loadError && books.length > 0 && filteredBooks.length === 0">
+        <div class="state-card" x-show="activeView === 'shelf' && !loading && !loadError && books.length > 0 && filteredBooks.length === 0">
           <p class="state-title">No matching books</p>
           <p class="state-text">Adjust or reset your filters to show books on the shelves.</p>
           <button type="button" class="secondary-btn" @click="resetFilters()">
@@ -492,10 +492,11 @@
           </button>
         </div>
 
-        <div class="walnut-bookcase" x-show="!loading && !loadError && filteredBooks.length > 0">
-          <div class="walnut-crown" aria-hidden="true"></div>
+        <template x-if="activeView === 'shelf' && !loading && !loadError && filteredBooks.length > 0">
+          <div class="walnut-bookcase">
+            <div class="walnut-crown" aria-hidden="true"></div>
 
-          <div class="bookcase-body" x-ref="bookcaseInner">
+            <div class="bookcase-body" x-ref="bookcaseInner">
             <template x-for="shelf in shelves" :key="shelf.shelfIndex">
               <div class="shelf-tier">
                 <div class="shelf-recess">
@@ -536,6 +537,7 @@
                               class="shelf-cover-img is-visible"
                               :src="loadedCoverUrls[item.book.id]"
                               :alt="`${item.book.title} by ${item.book.author}`"
+                              decoding="async"
                               referrerpolicy="no-referrer"
                             />
                           </template>
@@ -620,8 +622,9 @@
             </template>
           </div>
 
-          <div class="walnut-plinth" aria-hidden="true"></div>
-        </div>
+            <div class="walnut-plinth" aria-hidden="true"></div>
+          </div>
+        </template>
       </section>
 
       <!-- Reading Log Linear List View -->
@@ -635,7 +638,7 @@
           <p class="state-text">Loading reading log…</p>
         </div>
 
-        <div class="state-card" x-show="!loading && !loadError && readingLogBooks.length === 0">
+        <div class="state-card" x-show="activeView === 'log' && !loading && !loadError && readingLogBooks.length === 0">
           <p class="state-title">No finished books match your filters</p>
           <p class="state-text">Adjust or reset your filters to see your reading log entries.</p>
           <button type="button" class="secondary-btn" @click="resetFilters()" x-show="hasActiveFilters">
@@ -643,8 +646,9 @@
           </button>
         </div>
 
-        <div class="reading-log-list" x-show="!loading && !loadError && readingLogBooks.length > 0">
-          <template x-for="book in readingLogBooks" :key="book.id">
+        <template x-if="activeView === 'log' && !loading && !loadError && readingLogBooks.length > 0">
+          <div class="reading-log-list">
+            <template x-for="book in readingLogBooks" :key="book.id">
             <button
               type="button"
               class="reading-log-tile"
@@ -674,6 +678,7 @@
                     class="shelf-cover-img is-visible"
                     :src="loadedCoverUrls[book.id]"
                     :alt="`Cover of ${book.title}`"
+                    decoding="async"
                     referrerpolicy="no-referrer"
                   />
                 </template>
@@ -750,7 +755,8 @@
               </div>
             </button>
           </template>
-        </div>
+          </div>
+        </template>
       </section>
     </main>
 

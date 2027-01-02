@@ -184,7 +184,7 @@ const FLAG_BODIES = {
     <path d="M0 0L10.5 8L0 16M10.5 8H24" fill="none" stroke="#007749" stroke-width="3.6"/>
     <polygon points="0,2.6 7,8 0,13.4" fill="#ffb81c"/>
     <polygon points="0,4 5.2,8 0,12" fill="#111111"/>
-  `
+  `,
 };
 
 /**
@@ -194,7 +194,9 @@ const FLAG_BODIES = {
  * @returns {string}
  */
 export function getCountryFlagSvg(countryCode) {
-  const code = String(countryCode || '').trim().toUpperCase();
+  const code = String(countryCode || '')
+    .trim()
+    .toUpperCase();
   if (!code) return '';
   const body = FLAG_BODIES[code];
   if (body) {

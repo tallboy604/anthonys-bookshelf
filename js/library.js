@@ -33,7 +33,11 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
       authorEntry = authorsMap[rawAuthor];
     } else if (rawAuthor) {
       for (const candidate of Object.values(authorsMap)) {
-        if (candidate && typeof candidate === 'object' && formatAuthorDisplayName(candidate) === rawAuthor) {
+        if (
+          candidate &&
+          typeof candidate === 'object' &&
+          formatAuthorDisplayName(candidate) === rawAuthor
+        ) {
           authorEntry = candidate;
           break;
         }
@@ -41,7 +45,8 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
     }
   }
 
-  const author = formatAuthorDisplayName(authorEntry) || rawAuthor || 'Unknown Author';
+  const author =
+    formatAuthorDisplayName(authorEntry) || rawAuthor || 'Unknown Author';
   const authorLastName =
     authorEntry && typeof authorEntry === 'object' && authorEntry.lastName
       ? String(authorEntry.lastName).trim()
@@ -65,7 +70,9 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
       : authorEntry && typeof authorEntry === 'object'
         ? authorEntry.countryCode || authorEntry.country_code || ''
         : '';
-  const countryCode = String(codeRaw || '').trim().toUpperCase();
+  const countryCode = String(codeRaw || '')
+    .trim()
+    .toUpperCase();
 
   if (!countryCode) {
     return {
@@ -76,20 +83,29 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
       imageUrl,
       countryCode: '',
       countryName: '',
-      flagSvg: ''
+      flagSvg: '',
     };
   }
 
   const countryFromMap =
-    countriesMap && typeof countriesMap === 'object' ? countriesMap[countryCode] : '';
+    countriesMap && typeof countriesMap === 'object'
+      ? countriesMap[countryCode]
+      : '';
   let countryName =
     typeof countryFromMap === 'string'
       ? countryFromMap.trim()
-      : countryFromMap && typeof countryFromMap === 'object' && countryFromMap.name
+      : countryFromMap &&
+          typeof countryFromMap === 'object' &&
+          countryFromMap.name
         ? String(countryFromMap.name).trim()
         : '';
 
-  if (!countryName && authorEntry && typeof authorEntry === 'object' && authorEntry.country) {
+  if (
+    !countryName &&
+    authorEntry &&
+    typeof authorEntry === 'object' &&
+    authorEntry.country
+  ) {
     countryName = String(authorEntry.country).trim();
   }
   if (!countryName && regionDisplayNames) {
@@ -109,7 +125,7 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
     imageUrl,
     countryCode,
     countryName,
-    flagSvg: getCountryFlagSvg(countryCode)
+    flagSvg: getCountryFlagSvg(countryCode),
   };
 }
 
@@ -122,7 +138,9 @@ function resolveAuthorInfo(raw, authorsMap = {}, countriesMap = {}) {
  */
 export function resolveTranslatorInfo(raw, authorsMap = {}) {
   const ref =
-    raw.translatorId !== undefined && raw.translatorId !== null && raw.translatorId !== ''
+    raw.translatorId !== undefined &&
+    raw.translatorId !== null &&
+    raw.translatorId !== ''
       ? raw.translatorId
       : raw.translator !== undefined && raw.translator !== null
         ? raw.translator
@@ -146,11 +164,13 @@ export function resolveTranslatorInfo(raw, authorsMap = {}) {
       names.push(formatAuthorDisplayName(entry) || id);
     }
     const translator =
-      names.length <= 2 ? names.join(' & ') : `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
+      names.length <= 2
+        ? names.join(' & ')
+        : `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
     return {
       translator,
       translatorId: ids.join('-'),
-      translatorIds: ids
+      translatorIds: ids,
     };
   }
 
@@ -160,7 +180,10 @@ export function resolveTranslatorInfo(raw, authorsMap = {}) {
   }
 
   if (rawStr.includes(',')) {
-    const parts = rawStr.split(',').map((p) => p.trim()).filter(Boolean);
+    const parts = rawStr
+      .split(',')
+      .map((p) => p.trim())
+      .filter(Boolean);
     const ids = [];
     const names = [];
     for (const part of parts) {
@@ -172,11 +195,13 @@ export function resolveTranslatorInfo(raw, authorsMap = {}) {
       names.push(formatAuthorDisplayName(entry) || part);
     }
     const translator =
-      names.length <= 2 ? names.join(' & ') : `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
+      names.length <= 2
+        ? names.join(' & ')
+        : `${names.slice(0, -1).join(', ')} & ${names[names.length - 1]}`;
     return {
       translator,
       translatorId: rawStr,
-      translatorIds: ids
+      translatorIds: ids,
     };
   }
 
@@ -190,7 +215,8 @@ export function resolveTranslatorInfo(raw, authorsMap = {}) {
       if (
         candidate &&
         typeof candidate === 'object' &&
-        (candidate.displayName === rawStr || formatAuthorDisplayName(candidate) === rawStr)
+        (candidate.displayName === rawStr ||
+          formatAuthorDisplayName(candidate) === rawStr)
       ) {
         entry = candidate;
         break;
@@ -202,7 +228,7 @@ export function resolveTranslatorInfo(raw, authorsMap = {}) {
   return {
     translator,
     translatorId: rawStr,
-    translatorIds: [rawStr]
+    translatorIds: [rawStr],
   };
 }
 
@@ -218,7 +244,7 @@ const CURATED_COVER_PALETTE = [
   { spineColor: '#C9963B', textColor: '#261910' },
   { spineColor: '#E3D9C6', textColor: '#231F1D' },
   { spineColor: '#1E1F23', textColor: '#D4A857' },
-  { spineColor: '#455360', textColor: '#F1ECE3' }
+  { spineColor: '#455360', textColor: '#F1ECE3' },
 ];
 
 /**
@@ -241,10 +267,12 @@ export function hashString(input) {
  * @returns {string}
  */
 export function getAuthorLastName(book) {
-  if (book.authorLastName && book.authorLastName.trim()) {
+  if (book.authorLastName?.trim()) {
     return book.authorLastName.trim();
   }
-  const parts = String(book.author || 'Unknown').trim().split(/\s+/);
+  const parts = String(book.author || 'Unknown')
+    .trim()
+    .split(/\s+/);
   return parts[parts.length - 1] || 'Unknown';
 }
 
@@ -285,7 +313,9 @@ export function extractYear(dateValue) {
     return Number(adMatch[1]);
   }
 
-  const centuryMatch = text.match(/\b(\d{1,2})(?:st|nd|rd|th)\s+century\s*(BC|BCE)?/i);
+  const centuryMatch = text.match(
+    /\b(\d{1,2})(?:st|nd|rd|th)\s+century\s*(BC|BCE)?/i,
+  );
   if (centuryMatch) {
     const century = Number(centuryMatch[1]);
     const approx = (century - 1) * 100 + 50;
@@ -301,7 +331,10 @@ export function extractYear(dateValue) {
  * @param {string | number | undefined | null} fallbackDateValue
  * @returns {string}
  */
-export function formatOriginalYearBadge(originalDateValue, fallbackDateValue = '') {
+export function formatOriginalYearBadge(
+  originalDateValue,
+  fallbackDateValue = '',
+) {
   const primary = String(originalDateValue ?? '').trim();
   const fallback = String(fallbackDateValue ?? '').trim();
   const text = primary || fallback;
@@ -317,7 +350,9 @@ export function formatOriginalYearBadge(originalDateValue, fallbackDateValue = '
     return `${adMatch[1]} AD`;
   }
 
-  const centuryMatch = text.match(/\b(\d{1,2}(?:st|nd|rd|th))\s+century\s*(BC|BCE|AD|CE)?/i);
+  const centuryMatch = text.match(
+    /\b(\d{1,2}(?:st|nd|rd|th))\s+century\s*(BC|BCE|AD|CE)?/i,
+  );
   if (centuryMatch) {
     const era = centuryMatch[2]
       ? ` ${centuryMatch[2].toUpperCase().replace('BCE', 'BC').replace('CE', 'AD')}`
@@ -362,7 +397,9 @@ export function getPageThicknessRatio(pages, minPages = 32, maxPages = 1600) {
   const cleanPages = Number(pages) || 0;
   if (cleanPages <= 0) return 0.25;
   const clamped = Math.min(maxPages, Math.max(minPages, cleanPages));
-  return Math.round(((clamped - minPages) / (maxPages - minPages)) * 1000) / 1000;
+  return (
+    Math.round(((clamped - minPages) / (maxPages - minPages)) * 1000) / 1000
+  );
 }
 
 /**
@@ -372,7 +409,9 @@ export function getPageThicknessRatio(pages, minPages = 32, maxPages = 1600) {
  */
 export function formatWordCount(words) {
   if (words === null || words === undefined || words === '') return '';
-  const cleanWords = String(words).replace(/[,\s~]+/g, '').trim();
+  const cleanWords = String(words)
+    .replace(/[,\s~]+/g, '')
+    .trim();
   if (!cleanWords) return '';
 
   const num = Number(cleanWords);
@@ -418,8 +457,16 @@ export function formatLengthSummary(pages, words) {
  * @param {Record<string, any>} [ratingsMap={}]
  * @returns {{ id: string, letter: string, name: string, label: string, color: string, value: number, tierClass: string } | null}
  */
-export function getRatingTier(ratingIdOrValue, ratingLabel = '', ratingsMap = {}) {
-  if (ratingIdOrValue === null || ratingIdOrValue === undefined || ratingIdOrValue === '') {
+export function getRatingTier(
+  ratingIdOrValue,
+  ratingLabel = '',
+  ratingsMap = {},
+) {
+  if (
+    ratingIdOrValue === null ||
+    ratingIdOrValue === undefined ||
+    ratingIdOrValue === ''
+  ) {
     const rawLabel = String(ratingLabel || '').trim();
     if (!rawLabel) return null;
     const m = rawLabel.match(/^([SABCD])\b/i);
@@ -433,7 +480,11 @@ export function getRatingTier(ratingIdOrValue, ratingLabel = '', ratingsMap = {}
     letter = map[ratingIdOrValue] || '';
   } else {
     const raw = String(ratingIdOrValue).trim();
-    if (ratingsMap && typeof ratingsMap === 'object' && (ratingsMap[raw] || ratingsMap[raw.toUpperCase()])) {
+    if (
+      ratingsMap &&
+      typeof ratingsMap === 'object' &&
+      (ratingsMap[raw] || ratingsMap[raw.toUpperCase()])
+    ) {
       letter = (ratingsMap[raw] ? raw : raw.toUpperCase()).trim();
     } else {
       const prefixMatch = raw.match(/^([SABCD])\b/i);
@@ -448,23 +499,23 @@ export function getRatingTier(ratingIdOrValue, ratingLabel = '', ratingsMap = {}
     A: { name: 'Standout', color: '#16a34a', value: 4 },
     B: { name: 'Solid', color: '#2563eb', value: 3 },
     C: { name: 'Fair', color: '#d97706', value: 2 },
-    D: { name: 'Weak', color: '#dc2626', value: 1 }
+    D: { name: 'Weak', color: '#dc2626', value: 1 },
   };
 
   const lookup =
     ratingsMap && typeof ratingsMap === 'object'
-      ? ratingsMap[letter] || ratingsMap[letter.toUpperCase()] || ratingsMap[letter.toLowerCase()]
+      ? ratingsMap[letter] ||
+        ratingsMap[letter.toUpperCase()] ||
+        ratingsMap[letter.toLowerCase()]
       : null;
 
-  const name =
-    lookup && lookup.name
-      ? String(lookup.name).trim()
-      : defaultMeta[letter]?.name || letter;
+  const name = lookup?.name
+    ? String(lookup.name).trim()
+    : defaultMeta[letter]?.name || letter;
 
-  const color =
-    lookup && lookup.color
-      ? String(lookup.color).trim()
-      : defaultMeta[letter]?.color || '#6b7280';
+  const color = lookup?.color
+    ? String(lookup.color).trim()
+    : defaultMeta[letter]?.color || '#6b7280';
 
   const value =
     lookup && typeof lookup.value === 'number'
@@ -479,7 +530,7 @@ export function getRatingTier(ratingIdOrValue, ratingLabel = '', ratingsMap = {}
     label: `${letter} - ${name}`,
     color,
     value,
-    tierClass: `tier-${letter.toLowerCase()}`
+    tierClass: `tier-${letter.toLowerCase()}`,
   };
 }
 
@@ -509,7 +560,10 @@ export function parseAwardEntry(rawItem) {
   if (rawItem && typeof rawItem === 'object') {
     const award = rawItem.award ? String(rawItem.award).trim() : '';
     const place = rawItem.place ? String(rawItem.place).trim() : 'Winner';
-    const year = rawItem.year !== undefined && rawItem.year !== null ? String(rawItem.year).trim() : '';
+    const year =
+      rawItem.year !== undefined && rawItem.year !== null
+        ? String(rawItem.year).trim()
+        : '';
     const notes = rawItem.notes ? String(rawItem.notes).trim() : '';
     return award ? { award, place, year, notes } : null;
   }
@@ -522,7 +576,10 @@ export function parseAwardEntry(rawItem) {
   const parenMatch = text.match(/\s*\(([^)]+)\)\s*$/);
   if (parenMatch) {
     text = text.slice(0, parenMatch.index).trim();
-    const parts = parenMatch[1].split(',').map((s) => s.trim()).filter(Boolean);
+    const parts = parenMatch[1]
+      .split(',')
+      .map((s) => s.trim())
+      .filter(Boolean);
     const yearParts = [];
     const noteParts = [];
     for (const p of parts) {
@@ -545,14 +602,16 @@ export function parseAwardEntry(rawItem) {
 }
 
 export function formatAwardEntryText(entry) {
-  if (!entry || !entry.award) return '';
+  if (!entry?.award) return '';
   const details = [];
   if (entry.place && entry.place.toLowerCase() !== 'winner') {
     details.push(entry.place);
   }
   if (entry.year) details.push(entry.year);
   if (entry.notes) details.push(entry.notes);
-  return details.length > 0 ? `${entry.award} (${details.join(', ')})` : entry.award;
+  return details.length > 0
+    ? `${entry.award} (${details.join(', ')})`
+    : entry.award;
 }
 
 export function normalizeAwardsList(rawAwards) {
@@ -576,7 +635,7 @@ function matchMajorAward(entryOrText) {
       shortLabel: 'N',
       name: `Nobel Prize in Literature${suffix}`,
       badgeClass: 'award-nobel',
-      isDimmed
+      isDimmed,
     };
   }
   if (lower.includes('pulitzer prize')) {
@@ -585,17 +644,19 @@ function matchMajorAward(entryOrText) {
       shortLabel: 'P',
       name: `Pulitzer Prize${suffix}`,
       badgeClass: 'award-pulitzer',
-      isDimmed
+      isDimmed,
     };
   }
   if (lower.includes('booker prize')) {
-    const baseName = lower.includes('international booker') ? 'International Booker Prize' : 'Booker Prize';
+    const baseName = lower.includes('international booker')
+      ? 'International Booker Prize'
+      : 'Booker Prize';
     return {
       key: 'booker',
       shortLabel: 'B',
       name: `${baseName}${suffix}`,
       badgeClass: 'award-booker',
-      isDimmed
+      isDimmed,
     };
   }
   if (lower.includes('national book award')) {
@@ -604,17 +665,19 @@ function matchMajorAward(entryOrText) {
       shortLabel: 'NBA',
       name: `National Book Award${suffix}`,
       badgeClass: 'award-nba',
-      isDimmed
+      isDimmed,
     };
   }
   if (lower.includes('hugo award')) {
-    const baseName = lower.includes('retro hugo') ? 'Retro Hugo Award' : 'Hugo Award';
+    const baseName = lower.includes('retro hugo')
+      ? 'Retro Hugo Award'
+      : 'Hugo Award';
     return {
       key: 'hugo',
       shortLabel: 'H',
       name: `${baseName}${suffix}`,
       badgeClass: 'award-hugo',
-      isDimmed
+      isDimmed,
     };
   }
   if (lower.includes('nebula award')) {
@@ -623,7 +686,7 @@ function matchMajorAward(entryOrText) {
       shortLabel: 'Nb',
       name: `Nebula Award${suffix}`,
       badgeClass: 'award-nebula',
-      isDimmed
+      isDimmed,
     };
   }
   return {
@@ -631,7 +694,7 @@ function matchMajorAward(entryOrText) {
     shortLabel: '★',
     name: formatAwardEntryText(entry),
     badgeClass: 'award-other',
-    isDimmed
+    isDimmed,
   };
 }
 
@@ -654,7 +717,10 @@ export function getMajorAwards(rawAwards) {
       if (existing.isDimmed && !badge.isDimmed) {
         existing.isDimmed = false;
         existing.name = badge.name;
-      } else if (badge.key === 'other' && existing.isDimmed === badge.isDimmed) {
+      } else if (
+        badge.key === 'other' &&
+        existing.isDimmed === badge.isDimmed
+      ) {
         existing.name = `${existing.name}, ${badge.name}`;
       }
     }
@@ -671,7 +737,7 @@ export function getAwardEntries(rawAwards) {
   return normalizeAwardsList(rawAwards).map((entry) => ({
     ...entry,
     text: formatAwardEntryText(entry),
-    badge: matchMajorAward(entry)
+    badge: matchMajorAward(entry),
   }));
 }
 
@@ -686,7 +752,8 @@ export function getLuminance(hex) {
   const r = parseInt(clean.slice(0, 2), 16) / 255;
   const g = parseInt(clean.slice(2, 4), 16) / 255;
   const b = parseInt(clean.slice(4, 6), 16) / 255;
-  const toLinear = (c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
+  const toLinear = (c) =>
+    c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
   return 0.2126 * toLinear(r) + 0.7152 * toLinear(g) + 0.0722 * toLinear(b);
 }
 
@@ -732,7 +799,7 @@ export function cleanDescription(rawDescription, maxChars = 320) {
   const lastSentenceEnd = Math.max(
     slice.lastIndexOf('. '),
     slice.lastIndexOf('! '),
-    slice.lastIndexOf('? ')
+    slice.lastIndexOf('? '),
   );
 
   let shortText;
@@ -746,7 +813,7 @@ export function cleanDescription(rawDescription, maxChars = 320) {
   return {
     shortText,
     fullText,
-    isTruncated: shortText.length < fullText.length
+    isTruncated: shortText.length < fullText.length,
   };
 }
 
@@ -764,12 +831,12 @@ export function buildCoverCandidates(cleanIsbn, openLibraryCoverId, size) {
   const cleanCoverId = String(openLibraryCoverId ?? '').trim();
   if (cleanCoverId) {
     candidates.push(
-      `https://covers.openlibrary.org/b/id/${encodeURIComponent(cleanCoverId)}-${size}.jpg?default=false`
+      `https://covers.openlibrary.org/b/id/${encodeURIComponent(cleanCoverId)}-${size}.jpg?default=false`,
     );
   }
   if (cleanIsbn) {
     candidates.push(
-      `https://covers.openlibrary.org/b/isbn/${encodeURIComponent(cleanIsbn)}-${size}.jpg?default=false`
+      `https://covers.openlibrary.org/b/isbn/${encodeURIComponent(cleanIsbn)}-${size}.jpg?default=false`,
     );
   }
   return candidates;
@@ -798,7 +865,8 @@ function resolveBookGenres(rawGenres, rawGenre, genresMap = {}) {
     const token = String(item || '').trim();
     if (!token) continue;
     genreIds.push(token);
-    const mapped = genresMap && typeof genresMap === 'object' ? genresMap[token] : null;
+    const mapped =
+      genresMap && typeof genresMap === 'object' ? genresMap[token] : null;
     const label =
       typeof mapped === 'string'
         ? mapped.trim()
@@ -812,7 +880,7 @@ function resolveBookGenres(rawGenres, rawGenre, genresMap = {}) {
   return {
     genreIds,
     genres: finalGenres,
-    genreDisplay: finalGenres.join(', ')
+    genreDisplay: finalGenres.join(', '),
   };
 }
 
@@ -832,7 +900,7 @@ export function normalizeBook(
   genresMap = {},
   countriesMap = {},
   readingLogMap = {},
-  ratingsMap = {}
+  ratingsMap = {},
 ) {
   const title = String(raw.title || 'Untitled Volume').trim();
   const authorInfo = resolveAuthorInfo(raw, authorsMap, countriesMap);
@@ -845,13 +913,16 @@ export function normalizeBook(
     .replace(/^-|-$/g, '');
 
   const seed = hashString(`${title}-${author}`);
-  const fallbackColors = CURATED_COVER_PALETTE[seed % CURATED_COVER_PALETTE.length];
+  const fallbackColors =
+    CURATED_COVER_PALETTE[seed % CURATED_COVER_PALETTE.length];
   const spineColor = raw.spineColor || fallbackColors.spineColor;
   const isLightSpine = getLuminance(spineColor) > 0.45;
   const textColor = raw.textColor || (isLightSpine ? '#231E1A' : '#F6EFE3');
 
   const cleanIsbn = String(raw.isbn || '').replace(/[^0-9Xx]/g, '');
-  const openLibraryCoverId = String(raw.openLibraryCoverId ?? raw.coverId ?? '').trim();
+  const openLibraryCoverId = String(
+    raw.openLibraryCoverId ?? raw.coverId ?? '',
+  ).trim();
 
   const publishedYear = extractYear(raw.publishedDate);
   const originalYear = extractYear(raw.originalPublishedDate);
@@ -865,14 +936,29 @@ export function normalizeBook(
 
   const resolvedGenres = resolveBookGenres(raw.genres, raw.genre, genresMap);
 
-  const coverThumbUrls = buildCoverCandidates(cleanIsbn, openLibraryCoverId, 'M');
-  const coverLargeUrls = buildCoverCandidates(cleanIsbn, openLibraryCoverId, 'L');
+  const coverThumbUrls = buildCoverCandidates(
+    cleanIsbn,
+    openLibraryCoverId,
+    'M',
+  );
+  const coverLargeUrls = buildCoverCandidates(
+    cleanIsbn,
+    openLibraryCoverId,
+    'L',
+  );
   const pages = Number(raw.pages) || 0;
   const parsedWords =
     typeof raw.words === 'number'
       ? raw.words
-      : Number(String(raw.words || '').replace(/[,\s~]+/g, '').trim());
-  const words = Number.isFinite(parsedWords) && parsedWords > 0 ? Math.round(parsedWords) : 0;
+      : Number(
+          String(raw.words || '')
+            .replace(/[,\s~]+/g, '')
+            .trim(),
+        );
+  const words =
+    Number.isFinite(parsedWords) && parsedWords > 0
+      ? Math.round(parsedWords)
+      : 0;
 
   const workKey = raw.workKey ? String(raw.workKey).trim() : '';
   const openLibraryUrl = workKey
@@ -882,7 +968,7 @@ export function normalizeBook(
       : `https://openlibrary.org/search?q=${encodeURIComponent(`${title} ${author}`)}`;
 
   const goodreadsUrl = `https://www.goodreads.com/search?q=${encodeURIComponent(
-    cleanIsbn || `${title} ${author}`
+    cleanIsbn || `${title} ${author}`,
   )}`;
 
   const bookReadEntries =
@@ -898,7 +984,7 @@ export function normalizeBook(
     raw.ratingId || null,
     parsedBookRating,
     bookRatingLabel,
-    ratingsMap
+    ratingsMap,
   );
   const readHistory = sortReadHistoryEntries(dateReadEntries);
   const latestReadEntry = readHistory[0] || null;
@@ -906,14 +992,22 @@ export function normalizeBook(
     readHistory.find(
       (entry) =>
         entry.ratingTier !== null ||
-        (entry.ratingId !== null && entry.ratingId !== undefined && entry.ratingId !== '') ||
+        (entry.ratingId !== null &&
+          entry.ratingId !== undefined &&
+          entry.ratingId !== '') ||
         entry.rating !== null ||
-        entry.ratingLabel !== ''
+        entry.ratingLabel !== '',
     ) || null;
 
-  const parsedRating = latestRatedEntry ? latestRatedEntry.rating : parsedBookRating;
-  const ratingLabel = latestRatedEntry ? latestRatedEntry.ratingLabel : bookRatingLabel;
-  const ratingId = latestRatedEntry ? latestRatedEntry.ratingId : (raw.ratingId || null);
+  const parsedRating = latestRatedEntry
+    ? latestRatedEntry.rating
+    : parsedBookRating;
+  const ratingLabel = latestRatedEntry
+    ? latestRatedEntry.ratingLabel
+    : bookRatingLabel;
+  const ratingId = latestRatedEntry
+    ? latestRatedEntry.ratingId
+    : raw.ratingId || null;
   const ratingTier = latestRatedEntry
     ? latestRatedEntry.ratingTier
     : getRatingTier(ratingId || parsedRating, ratingLabel, ratingsMap);
@@ -921,7 +1015,9 @@ export function normalizeBook(
   const inReadingLog = dateReadEntries.length > 0;
   const status = latestReadEntry ? latestReadEntry.status : null;
   const isReading = status === 'READING';
-  const read = readHistory.some((entry) => entry.status === 'FINISHED' || entry.status === 'DNF');
+  const read = readHistory.some(
+    (entry) => entry.status === 'FINISHED' || entry.status === 'DNF',
+  );
   const dnf = status === 'DNF';
   const notes =
     latestReadEntry?.notes ||
@@ -933,11 +1029,15 @@ export function normalizeBook(
     .map((entry) => {
       if (entry.status === 'READING') {
         const formatted = formatDateReadText(entry.date);
-        return formatted ? `Currently reading (${formatted})` : 'Currently reading';
+        return formatted
+          ? `Currently reading (${formatted})`
+          : 'Currently reading';
       }
       const formatted = formatDateReadText(entry.date);
       if (!formatted) return '';
-      return readHistory.length > 1 && entry.status === 'DNF' ? `${formatted} (DNF)` : formatted;
+      return readHistory.length > 1 && entry.status === 'DNF'
+        ? `${formatted} (DNF)`
+        : formatted;
     })
     .filter(Boolean)
     .join(', ');
@@ -964,8 +1064,13 @@ export function normalizeBook(
     lengthLabel: getLengthLabel(raw),
     lengthDisplay: formatLengthSummary(pages, words),
     publishedDate: raw.publishedDate ? String(raw.publishedDate).trim() : '',
-    originalPublishedDate: raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : '',
-    originalYearDisplay: formatOriginalYearBadge(raw.originalPublishedDate, raw.publishedDate),
+    originalPublishedDate: raw.originalPublishedDate
+      ? String(raw.originalPublishedDate).trim()
+      : '',
+    originalYearDisplay: formatOriginalYearBadge(
+      raw.originalPublishedDate,
+      raw.publishedDate,
+    ),
     effectiveYear,
     translator,
     translatorId,
@@ -985,12 +1090,16 @@ export function normalizeBook(
     inReadingLog,
     isReading,
     dnf,
-    finishedInfo: formatRelativeDateFinished(latestReadEntry?.date || '', new Date(), status || 'FINISHED'),
+    finishedInfo: formatRelativeDateFinished(
+      latestReadEntry?.date || '',
+      new Date(),
+      status || 'FINISHED',
+    ),
     spineColor,
     textColor,
     isLightSpine,
     read,
-    ratingId: ratingTier ? ratingTier.id : (ratingId || null),
+    ratingId: ratingTier ? ratingTier.id : ratingId || null,
     rating: parsedRating,
     ratingLabel,
     ratingTier,
@@ -1013,21 +1122,28 @@ export function normalizeBook(
       normalizeAwardsList(raw.awards).map(formatAwardEntryText).join(' '),
       cleanIsbn,
       raw.publishedDate ? String(raw.publishedDate).trim() : '',
-      raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : ''
+      raw.originalPublishedDate ? String(raw.originalPublishedDate).trim() : '',
     ]
       .join(' ')
-      .toLowerCase()
+      .toLowerCase(),
   };
 }
 
-function parseReadEntryRating(rawRatingId, rawRating, rawRatingLabel, ratingsMap = {}) {
+function parseReadEntryRating(
+  rawRatingId,
+  rawRating,
+  rawRatingLabel,
+  ratingsMap = {},
+) {
   let ratingId = rawRatingId;
   let rating = rawRating;
   let label = rawRatingLabel;
   let map = ratingsMap;
 
   if (
-    (typeof rawRatingId === 'number' || rawRatingId === null || rawRatingId === undefined) &&
+    (typeof rawRatingId === 'number' ||
+      rawRatingId === null ||
+      rawRatingId === undefined) &&
     typeof rawRating === 'string' &&
     (typeof rawRatingLabel === 'object' || rawRatingLabel === undefined)
   ) {
@@ -1047,13 +1163,19 @@ function parseReadEntryRating(rawRatingId, rawRating, rawRatingLabel, ratingsMap
   return {
     ratingId: tier ? tier.id : null,
     rating: tier ? tier.value : null,
-    ratingLabel: tier ? tier.label : (label ? String(label).trim() : ''),
-    ratingTier: tier
+    ratingLabel: tier ? tier.label : label ? String(label).trim() : '',
+    ratingTier: tier,
   };
 }
 
-export function normalizeReadingStatus(rawStatus, legacyDnf = false, fallback = 'FINISHED') {
-  const clean = String(rawStatus || '').trim().toUpperCase();
+export function normalizeReadingStatus(
+  rawStatus,
+  legacyDnf = false,
+  fallback = 'FINISHED',
+) {
+  const clean = String(rawStatus || '')
+    .trim()
+    .toUpperCase();
   if (clean === 'FINISHED' || clean === 'READING' || clean === 'DNF') {
     return clean;
   }
@@ -1094,20 +1216,29 @@ export function normalizeReadEntries(
   arg5 = null,
   arg6 = null,
   arg7 = '',
-  arg8 = {}
+  arg8 = {},
 ) {
   let fallbackRatingId = null;
   let fallbackRating = null;
   let fallbackRatingLabel = '';
   let ratingsMap = {};
 
-  if (typeof arg5 === 'object' && arg5 !== null && !Array.isArray(arg5) && arg6 === null && arg7 === '') {
+  if (
+    typeof arg5 === 'object' &&
+    arg5 !== null &&
+    !Array.isArray(arg5) &&
+    arg6 === null &&
+    arg7 === ''
+  ) {
     ratingsMap = arg5;
   } else if (typeof arg7 === 'object' && arg7 !== null) {
     fallbackRating = arg5;
     fallbackRatingLabel = String(arg6 || '');
     ratingsMap = arg7;
-  } else if (typeof arg5 === 'string' && (arg5.length <= 2 || ['S', 'A', 'B', 'C', 'D'].includes(arg5.toUpperCase()))) {
+  } else if (
+    typeof arg5 === 'string' &&
+    (arg5.length <= 2 || ['S', 'A', 'B', 'C', 'D'].includes(arg5.toUpperCase()))
+  ) {
     fallbackRatingId = arg5;
     fallbackRating = arg6;
     fallbackRatingLabel = String(arg7 || '');
@@ -1115,7 +1246,12 @@ export function normalizeReadEntries(
   } else {
     fallbackRating = arg5;
     fallbackRatingLabel = typeof arg6 === 'string' ? arg6 : '';
-    ratingsMap = typeof arg7 === 'object' && arg7 !== null ? arg7 : (typeof arg8 === 'object' && arg8 !== null ? arg8 : {});
+    ratingsMap =
+      typeof arg7 === 'object' && arg7 !== null
+        ? arg7
+        : typeof arg8 === 'object' && arg8 !== null
+          ? arg8
+          : {};
   }
 
   const fallbackNotes = legacyNotes ? String(legacyNotes).trim() : '';
@@ -1123,7 +1259,7 @@ export function normalizeReadEntries(
     fallbackRatingId,
     fallbackRating,
     fallbackRatingLabel,
-    ratingsMap
+    ratingsMap,
   );
 
   if (Array.isArray(rawDateRead)) {
@@ -1132,13 +1268,22 @@ export function normalizeReadEntries(
       .map((entry) => {
         const date = entry.date ? String(entry.date).trim() : '';
         const parsedDate = parseFinishedDate(date);
-        const status = normalizeReadingStatus(entry.status, Boolean(entry.dnf), 'FINISHED');
+        const status = normalizeReadingStatus(
+          entry.status,
+          Boolean(entry.dnf),
+          'FINISHED',
+        );
         const hasOwnRating =
           entry.ratingId !== undefined ||
           entry.rating !== undefined ||
           entry.ratingLabel !== undefined;
         const ratingInfo = hasOwnRating
-          ? parseReadEntryRating(entry.ratingId, entry.rating, entry.ratingLabel, ratingsMap)
+          ? parseReadEntryRating(
+              entry.ratingId,
+              entry.rating,
+              entry.ratingLabel,
+              ratingsMap,
+            )
           : fallbackRatingInfo;
 
         const dateDisplay = date
@@ -1155,7 +1300,7 @@ export function normalizeReadEntries(
           isReading: status === 'READING',
           ...ratingInfo,
           notes: entry.notes ? String(entry.notes).trim() : '',
-          timestamp: parsedDate ? parsedDate.timestamp : -1
+          timestamp: parsedDate ? parsedDate.timestamp : -1,
         };
       });
   }
@@ -1177,7 +1322,7 @@ export function normalizeReadEntries(
           isReading: false,
           ...fallbackRatingInfo,
           notes: idx === matches.length - 1 ? parsedNotes : '',
-          timestamp: parsedDate ? parsedDate.timestamp : -1
+          timestamp: parsedDate ? parsedDate.timestamp : -1,
         };
       });
     }
@@ -1191,12 +1336,12 @@ export function normalizeReadEntries(
         isReading: false,
         ...fallbackRatingInfo,
         notes: parsedNotes,
-        timestamp: parsedDate ? parsedDate.timestamp : -1
-      }
+        timestamp: parsedDate ? parsedDate.timestamp : -1,
+      },
     ];
   }
 
-  if (Boolean(legacyRead) || Boolean(legacyDnf) || fallbackNotes) {
+  if (legacyRead || legacyDnf || fallbackNotes) {
     const legacyStatus = legacyDnf ? 'DNF' : 'FINISHED';
     return [
       {
@@ -1207,8 +1352,8 @@ export function normalizeReadEntries(
         isReading: false,
         ...fallbackRatingInfo,
         notes: fallbackNotes,
-        timestamp: -1
-      }
+        timestamp: -1,
+      },
     ];
   }
 
@@ -1260,7 +1405,7 @@ export function parseFinishedDate(dateReadStr) {
   const noteMatch = text.match(/\(([^)]+)\)/);
   return {
     ...latest,
-    contextNote: noteMatch ? noteMatch[1].trim() : ''
+    contextNote: noteMatch ? noteMatch[1].trim() : '',
   };
 }
 
@@ -1276,7 +1421,7 @@ const MONTH_NAMES = [
   'September',
   'October',
   'November',
-  'December'
+  'December',
 ];
 
 /**
@@ -1321,7 +1466,7 @@ export function formatDateReadText(dateReadStr) {
 export function formatRelativeDateFinished(
   dateReadStr,
   referenceDate = new Date(),
-  statusOrDnf = 'FINISHED'
+  statusOrDnf = 'FINISHED',
 ) {
   const status =
     typeof statusOrDnf === 'boolean'
@@ -1331,28 +1476,32 @@ export function formatRelativeDateFinished(
       : normalizeReadingStatus(statusOrDnf, false, 'FINISHED');
 
   const parsed = parseFinishedDate(dateReadStr);
-  const dnfDetected = status === 'DNF' || /\bdnf\b|\bdid not finish\b/i.test(String(dateReadStr || ''));
+  const dnfDetected =
+    status === 'DNF' ||
+    /\bdnf\b|\bdid not finish\b/i.test(String(dateReadStr || ''));
 
   if (status === 'READING') {
     if (!parsed) {
       return {
         text: 'Currently reading',
         contextNote: '',
-        timestamp: -1
+        timestamp: -1,
       };
     }
     return {
       text: `Currently reading (started ${formatIsoDateParts(parsed.year, parsed.month, parsed.day)})`,
       contextNote: parsed.contextNote,
-      timestamp: parsed.timestamp
+      timestamp: parsed.timestamp,
     };
   }
 
   if (!parsed) {
     return {
-      text: dnfDetected ? 'DNF (date not recorded)' : 'Read (date not recorded)',
+      text: dnfDetected
+        ? 'DNF (date not recorded)'
+        : 'Read (date not recorded)',
       contextNote: '',
-      timestamp: -1
+      timestamp: -1,
     };
   }
 
@@ -1386,7 +1535,8 @@ export function formatRelativeDateFinished(
     relative = `${verb} 1 month ago`;
   } else if (fullMonths < 12) {
     const months = Math.max(1, fullMonths);
-    relative = months === 1 ? `${verb} 1 month ago` : `${verb} ${months} months ago`;
+    relative =
+      months === 1 ? `${verb} 1 month ago` : `${verb} ${months} months ago`;
   } else {
     const years = Math.floor(fullMonths / 12);
     relative = years <= 1 ? `${verb} 1 year ago` : `${verb} ${years} years ago`;
@@ -1394,14 +1544,12 @@ export function formatRelativeDateFinished(
 
   const rawNote = parsed.contextNote;
   const contextNote =
-    dnfDetected && /^(dnf|did not finish)$/i.test(rawNote)
-      ? ''
-      : rawNote;
+    dnfDetected && /^(dnf|did not finish)$/i.test(rawNote) ? '' : rawNote;
 
   return {
     text: `${relative} (${formatIsoDateParts(parsed.year, parsed.month, parsed.day)})`,
     contextNote,
-    timestamp: parsed.timestamp
+    timestamp: parsed.timestamp,
   };
 }
 
@@ -1422,7 +1570,9 @@ function compareText(a, b) {
 }
 
 function getBookTitleKey(book) {
-  return book.titleSortKey !== undefined ? book.titleSortKey : getTitleSortKey(book.title);
+  return book.titleSortKey !== undefined
+    ? book.titleSortKey
+    : getTitleSortKey(book.title);
 }
 
 export function sortReadingLogBooks(books) {
@@ -1573,7 +1723,7 @@ export function matchesFilters(book, filters, preNormalizedQuery) {
         book.awards.map(formatAwardEntryText).join(' '),
         book.isbn,
         book.publishedDate,
-        book.originalPublishedDate
+        book.originalPublishedDate,
       ]
         .join(' ')
         .toLowerCase();
@@ -1589,7 +1739,11 @@ export function matchesFilters(book, filters, preNormalizedQuery) {
     return false;
   }
 
-  if (filters.publisher && filters.publisher !== 'all' && book.publisher !== filters.publisher) {
+  if (
+    filters.publisher &&
+    filters.publisher !== 'all' &&
+    book.publisher !== filters.publisher
+  ) {
     return false;
   }
 
@@ -1597,19 +1751,31 @@ export function matchesFilters(book, filters, preNormalizedQuery) {
     const year = book.effectiveYear;
     if (year === null) return false;
     if (filters.era === 'pre-1950' && year >= 1950) return false;
-    if (filters.era === '1950-1989' && (year < 1950 || year > 1989)) return false;
-    if (filters.era === '1990-2009' && (year < 1990 || year > 2009)) return false;
+    if (filters.era === '1950-1989' && (year < 1950 || year > 1989))
+      return false;
+    if (filters.era === '1990-2009' && (year < 1990 || year > 2009))
+      return false;
     if (filters.era === '2010-plus' && year < 2010) return false;
   }
 
-  if (filters.country && filters.country !== 'all' && book.authorCountryCode !== filters.country) {
+  if (
+    filters.country &&
+    filters.country !== 'all' &&
+    book.authorCountryCode !== filters.country
+  ) {
     return false;
   }
 
   if (filters.readStatus === 'read' && !book.read) return false;
-  if (filters.readStatus === 'reading' && book.status !== 'READING') return false;
-  if (filters.readStatus === 'unread' && (book.read || book.status === 'READING')) return false;
-  if (filters.readStatus === 'logged' && !(book.inReadingLog || book.read)) return false;
+  if (filters.readStatus === 'reading' && book.status !== 'READING')
+    return false;
+  if (
+    filters.readStatus === 'unread' &&
+    (book.read || book.status === 'READING')
+  )
+    return false;
+  if (filters.readStatus === 'logged' && !(book.inReadingLog || book.read))
+    return false;
 
   if (filters.minRating !== 'all') {
     const min = Number(filters.minRating);
@@ -1656,14 +1822,14 @@ export function packCoversIntoShelves(sortedBooks, shelfInnerWidth) {
       return {
         book,
         sameAuthorPrev: Boolean(prev && prev.author === book.author),
-        sameAuthorNext: Boolean(next && next.author === book.author)
+        sameAuthorNext: Boolean(next && next.author === book.author),
       };
     });
 
     shelves.push({
       shelfIndex: shelves.length,
       cols,
-      items
+      items,
     });
   }
 

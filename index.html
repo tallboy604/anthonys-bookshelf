@@ -17,11 +17,11 @@
     <meta name="twitter:card" content="summary_large_image" />
 
     <script>
-      (function () {
+      (() => {
         try {
-          var theme = localStorage.getItem('bookshelf-theme');
+          const theme = localStorage.getItem('bookshelf-theme');
           if (theme === 'light') document.documentElement.classList.remove('dark');
-        } catch (e) {}
+        } catch {}
       })();
     </script>
 

@@ -314,6 +314,14 @@
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Michael_Cunningham",
     "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Michael_Cunningham_JB_by_David_Shankbone.jpg/330px-Michael_Cunningham_JB_by_David_Shankbone.jpg"
   },
+  "dazai-osamu": {
+    "firstName": "Osamu",
+    "middleName": "",
+    "lastName": "Dazai",
+    "countryCode": "JP",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Osamu_Dazai",
+    "imageUrl": "https://covers.openlibrary.org/a/id/8139734-M.jpg?default=false"
+  },
   "de-selincourt-aubrey": {
     "firstName": "Aubrey",
     "middleName": "de",
@@ -763,6 +771,14 @@
     "lastName": "Keeland",
     "countryCode": "US",
     "wikipediaUrl": "https://en.wikipedia.org/wiki/Steven_T._Murray",
+    "imageUrl": ""
+  },
+  "keene-donald": {
+    "firstName": "Donald",
+    "middleName": "",
+    "lastName": "Keene",
+    "countryCode": "US",
+    "wikipediaUrl": "https://en.wikipedia.org/wiki/Donald_Keene",
     "imageUrl": ""
   },
   "kerrigan-anthony": {

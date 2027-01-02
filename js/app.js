@@ -1,11 +1,11 @@
 import Alpine from '../vendor/alpine.esm.js';
 import {
-  normalizeBook,
-  sortBooksByAuthorAndTitle,
-  sortBooks,
+  cleanDescription,
   matchesFilters,
+  normalizeBook,
   packCoversIntoShelves,
-  cleanDescription
+  sortBooks,
+  sortBooksByAuthorAndTitle,
 } from './library.js';
 
 const DEFAULT_FILTERS = {
@@ -17,7 +17,7 @@ const DEFAULT_FILTERS = {
   country: 'all',
   readStatus: 'all',
   minRating: 'all',
-  hasAwards: false
+  hasAwards: false,
 };
 
 const THEME_STORAGE_KEY = 'bookshelf-theme';
@@ -123,7 +123,10 @@ function createBookshelfApp() {
         resolve(ok);
       };
 
-      const timer = window.setTimeout(() => finish(false), COVER_PROBE_TIMEOUT_MS);
+      const timer = window.setTimeout(
+        () => finish(false),
+        COVER_PROBE_TIMEOUT_MS,
+      );
 
       img.referrerPolicy = 'no-referrer';
       img.decoding = 'async';
@@ -170,7 +173,7 @@ function createBookshelfApp() {
     activeView: 'shelf', // 'shelf' | 'log'
     sortByByView: {
       shelf: 'author',
-      log: 'recent-read'
+      log: 'recent-read',
     },
     theme: readStoredTheme(),
 
@@ -196,7 +199,9 @@ function createBookshelfApp() {
       this.setupCoverObserver();
       this.$watch('activeView', () => this.prioritizeActiveList());
       this.$watch('filters', () => this.prioritizeActiveList(), { deep: true });
-      this.$watch('sortByByView', () => this.prioritizeActiveList(), { deep: true });
+      this.$watch('sortByByView', () => this.prioritizeActiveList(), {
+        deep: true,
+      });
       await this.loadBooks();
     },
 
@@ -233,7 +238,7 @@ function createBookshelfApp() {
             this.prioritizeCoverIds(visibleIds);
           }
         },
-        { rootMargin: '320px 0px' }
+        { rootMargin: '320px 0px' },
       );
     },
 
@@ -334,7 +339,10 @@ function createBookshelfApp() {
       const entries = Object.entries(pendingCoverUpdates);
       if (entries.length === 0) return;
       pendingCoverUpdates = {};
-      this.loadedCoverUrls = { ...this.loadedCoverUrls, ...Object.fromEntries(entries) };
+      this.loadedCoverUrls = {
+        ...this.loadedCoverUrls,
+        ...Object.fromEntries(entries),
+      };
     },
 
     enqueueAllCovers(books) {
@@ -360,7 +368,8 @@ function createBookshelfApp() {
       const toPromote = [];
 
       for (const bookId of bookIds) {
-        if (!bookId || resolvedIds.has(bookId) || inFlightIds.has(bookId)) continue;
+        if (!bookId || resolvedIds.has(bookId) || inFlightIds.has(bookId))
+          continue;
         if (queuedIds.has(bookId)) {
           toPromote.push(bookId);
         }
@@ -389,7 +398,7 @@ function createBookshelfApp() {
         }
 
         const book = bookById.get(bookId);
-        if (!book || !book.coverThumbUrls || book.coverThumbUrls.length === 0) {
+        if (!book?.coverThumbUrls || book.coverThumbUrls.length === 0) {
           queuedIds.delete(bookId);
           resolvedIds.add(bookId);
           this.unobserveBookCover(bookId);
@@ -409,7 +418,9 @@ function createBookshelfApp() {
             if (winningUrl) {
               pendingCoverUpdates[bookId] = winningUrl;
               if (coverFlushRaf === null) {
-                coverFlushRaf = window.requestAnimationFrame(() => this.flushCoverUpdates());
+                coverFlushRaf = window.requestAnimationFrame(() =>
+                  this.flushCoverUpdates(),
+                );
               }
             }
           })
@@ -430,58 +441,76 @@ function createBookshelfApp() {
           genresResponse,
           countriesResponse,
           readingLogResponse,
-          ratingsResponse
+          ratingsResponse,
         ] = await Promise.all([
           fetch('./books.json', { cache: 'no-cache' }),
           fetch('./authors.json', { cache: 'no-cache' }).catch(() => null),
           fetch('./genres.json', { cache: 'no-cache' }).catch(() => null),
           fetch('./countries.json', { cache: 'no-cache' }).catch(() => null),
           fetch('./reading-log.json', { cache: 'no-cache' }).catch(() => null),
-          fetch('./ratings.json', { cache: 'no-cache' }).catch(() => null)
+          fetch('./ratings.json', { cache: 'no-cache' }).catch(() => null),
         ]);
         if (!booksResponse.ok) {
-          throw new Error(`HTTP ${booksResponse.status} while loading books.json`);
+          throw new Error(
+            `HTTP ${booksResponse.status} while loading books.json`,
+          );
         }
         const data = await booksResponse.json();
         if (!Array.isArray(data)) {
-          throw new Error('books.json must contain a JSON array of book objects.');
+          throw new Error(
+            'books.json must contain a JSON array of book objects.',
+          );
         }
         let authorsMap = {};
-        if (authorsResponse && authorsResponse.ok) {
+        if (authorsResponse?.ok) {
           const parsedAuthors = await authorsResponse.json();
-          if (parsedAuthors && typeof parsedAuthors === 'object' && !Array.isArray(parsedAuthors)) {
+          if (
+            parsedAuthors &&
+            typeof parsedAuthors === 'object' &&
+            !Array.isArray(parsedAuthors)
+          ) {
             authorsMap = parsedAuthors;
           }
         }
         let genresMap = {};
-        if (genresResponse && genresResponse.ok) {
+        if (genresResponse?.ok) {
           const parsedGenres = await genresResponse.json();
-          if (parsedGenres && typeof parsedGenres === 'object' && !Array.isArray(parsedGenres)) {
+          if (
+            parsedGenres &&
+            typeof parsedGenres === 'object' &&
+            !Array.isArray(parsedGenres)
+          ) {
             genresMap = parsedGenres;
           }
         }
         let countriesMap = {};
-        if (countriesResponse && countriesResponse.ok) {
+        if (countriesResponse?.ok) {
           const parsedCountries = await countriesResponse.json();
-          if (parsedCountries && typeof parsedCountries === 'object' && !Array.isArray(parsedCountries)) {
+          if (
+            parsedCountries &&
+            typeof parsedCountries === 'object' &&
+            !Array.isArray(parsedCountries)
+          ) {
             countriesMap = parsedCountries;
           }
         }
         let readingLogMap = {};
-        if (readingLogResponse && readingLogResponse.ok) {
+        if (readingLogResponse?.ok) {
           const parsedLog = await readingLogResponse.json();
           if (Array.isArray(parsedLog)) {
             for (const entry of parsedLog) {
-              if (!entry || typeof entry !== 'object' || !entry.bookId) continue;
-              if (!readingLogMap[entry.bookId]) readingLogMap[entry.bookId] = [];
+              if (!entry || typeof entry !== 'object' || !entry.bookId)
+                continue;
+              if (!readingLogMap[entry.bookId])
+                readingLogMap[entry.bookId] = [];
               readingLogMap[entry.bookId].push(entry);
             }
           } else if (parsedLog && typeof parsedLog === 'object') {
             readingLogMap = parsedLog;
           }
         }
-        let ratingsMap = {};
-        if (ratingsResponse && ratingsResponse.ok) {
+        const ratingsMap = {};
+        if (ratingsResponse?.ok) {
           const parsedRatings = await ratingsResponse.json();
           if (Array.isArray(parsedRatings)) {
             for (const r of parsedRatings) {
@@ -491,12 +520,24 @@ function createBookshelfApp() {
           } else if (parsedRatings && typeof parsedRatings === 'object') {
             for (const [k, v] of Object.entries(parsedRatings)) {
               if (!v || typeof v !== 'object') continue;
-              ratingsMap[String(v.id || k).trim().toUpperCase()] = { id: v.id || k, ...v };
+              ratingsMap[
+                String(v.id || k)
+                  .trim()
+                  .toUpperCase()
+              ] = { id: v.id || k, ...v };
             }
           }
         }
         const normalized = data.map((item, idx) =>
-          normalizeBook(item, idx, authorsMap, genresMap, countriesMap, readingLogMap, ratingsMap)
+          normalizeBook(
+            item,
+            idx,
+            authorsMap,
+            genresMap,
+            countriesMap,
+            readingLogMap,
+            ratingsMap,
+          ),
         );
         const sorted = sortBooksByAuthorAndTitle(normalized);
         rawBooks = sorted;
@@ -508,7 +549,10 @@ function createBookshelfApp() {
         this.dataVersion += 1;
         this.enqueueAllCovers(sorted);
       } catch (err) {
-        this.loadError = err instanceof Error ? err.message : 'Unable to load collection data.';
+        this.loadError =
+          err instanceof Error
+            ? err.message
+            : 'Unable to load collection data.';
       } finally {
         this.loading = false;
         this.attachResizeObserver();
@@ -535,7 +579,10 @@ function createBookshelfApp() {
           genreSet.add(g);
         }
         if (book.authorCountryCode && !countryMap.has(book.authorCountryCode)) {
-          countryMap.set(book.authorCountryCode, book.authorCountryName || book.authorCountryCode);
+          countryMap.set(
+            book.authorCountryCode,
+            book.authorCountryName || book.authorCountryCode,
+          );
         }
         if (book.publisher) {
           publisherSet.add(book.publisher);
@@ -551,7 +598,9 @@ function createBookshelfApp() {
       cachedUniqueCountries = [...countryMap.entries()]
         .map(([code, name]) => ({ code, name }))
         .sort((a, b) => a.name.localeCompare(b.name));
-      cachedUniquePublishers = [...publisherSet].sort((a, b) => a.localeCompare(b));
+      cachedUniquePublishers = [...publisherSet].sort((a, b) =>
+        a.localeCompare(b),
+      );
       cachedReadCount = readTotal;
       cachedReadingCount = readingTotal;
     },
@@ -579,20 +628,30 @@ function createBookshelfApp() {
     get activeFilterItems() {
       const items = [];
       if (this.filters.author !== 'all') {
-        items.push({ key: 'author', label: 'Author', value: this.filters.author });
+        items.push({
+          key: 'author',
+          label: 'Author',
+          value: this.filters.author,
+        });
       }
       if (this.filters.genre !== 'all') {
         items.push({ key: 'genre', label: 'Genre', value: this.filters.genre });
       }
       if (this.filters.publisher !== 'all') {
-        items.push({ key: 'publisher', label: 'Publisher', value: this.filters.publisher });
+        items.push({
+          key: 'publisher',
+          label: 'Publisher',
+          value: this.filters.publisher,
+        });
       }
       if (this.filters.country !== 'all') {
-        const match = this.uniqueCountries.find((c) => c.code === this.filters.country);
+        const match = this.uniqueCountries.find(
+          (c) => c.code === this.filters.country,
+        );
         items.push({
           key: 'country',
           label: 'Country',
-          value: match ? match.name : this.filters.country
+          value: match ? match.name : this.filters.country,
         });
       }
       if (this.filters.era !== 'all') {
@@ -600,36 +659,37 @@ function createBookshelfApp() {
           'pre-1950': 'Before 1950',
           '1950-1989': '1950 – 1989',
           '1990-2009': '1990 – 2009',
-          '2010-plus': '2010 – Present'
+          '2010-plus': '2010 – Present',
         };
         items.push({
           key: 'era',
           label: 'Published',
-          value: eraLabels[this.filters.era] || this.filters.era
+          value: eraLabels[this.filters.era] || this.filters.era,
         });
       }
       if (this.activeView === 'shelf' && this.filters.readStatus !== 'all') {
         const statusLabels = {
           read: 'Read',
           reading: 'Reading',
-          unread: 'Unread'
+          unread: 'Unread',
         };
         items.push({
           key: 'readStatus',
           label: 'Status',
-          value: statusLabels[this.filters.readStatus] || this.filters.readStatus
+          value:
+            statusLabels[this.filters.readStatus] || this.filters.readStatus,
         });
       }
       if (this.filters.minRating !== 'all') {
         const ratingLabels = {
-          '5': 'S - Masterpiece',
-          '4': 'A - Standout & up',
-          '3': 'B - Solid & up'
+          5: 'S - Masterpiece',
+          4: 'A - Standout & up',
+          3: 'B - Solid & up',
         };
         items.push({
           key: 'minRating',
           label: 'Min Rating',
-          value: ratingLabels[this.filters.minRating] || this.filters.minRating
+          value: ratingLabels[this.filters.minRating] || this.filters.minRating,
         });
       }
       if (this.filters.hasAwards) {
@@ -647,11 +707,15 @@ function createBookshelfApp() {
     },
 
     get currentSort() {
-      return this.sortByByView[this.activeView] || (this.activeView === 'log' ? 'recent-read' : 'author');
+      return (
+        this.sortByByView[this.activeView] ||
+        (this.activeView === 'log' ? 'recent-read' : 'author')
+      );
     },
 
     set currentSort(value) {
-      this.sortByByView[this.activeView] = value || (this.activeView === 'log' ? 'recent-read' : 'author');
+      this.sortByByView[this.activeView] =
+        value || (this.activeView === 'log' ? 'recent-read' : 'author');
     },
 
     get filteredBooks() {
@@ -675,18 +739,24 @@ function createBookshelfApp() {
 
       const query = this.filters.search.trim().toLowerCase();
       const logFilters = { ...this.filters, readStatus: 'logged' };
-      const matchingLogged = rawBooks.filter((book) => matchesFilters(book, logFilters, query));
+      const matchingLogged = rawBooks.filter((book) =>
+        matchesFilters(book, logFilters, query),
+      );
       cachedLogKey = cacheKey;
       cachedLogBooks = sortBooks(matchingLogged, sortKey);
       return cachedLogBooks;
     },
 
     get activeBookList() {
-      return this.activeView === 'log' ? this.readingLogBooks : this.filteredBooks;
+      return this.activeView === 'log'
+        ? this.readingLogBooks
+        : this.filteredBooks;
     },
 
     get matchedCount() {
-      return this.activeView === 'log' ? this.readingLogBooks.length : this.filteredBooks.length;
+      return this.activeView === 'log'
+        ? this.readingLogBooks.length
+        : this.filteredBooks.length;
     },
 
     get readCount() {
@@ -724,14 +794,15 @@ function createBookshelfApp() {
     },
 
     clearFilter(key) {
-      if (Object.prototype.hasOwnProperty.call(DEFAULT_FILTERS, key)) {
+      if (Object.hasOwn(DEFAULT_FILTERS, key)) {
         this.filters[key] = DEFAULT_FILTERS[key];
       }
     },
 
     setReadQuickFilter(status) {
       this.activeView = 'shelf';
-      this.filters.readStatus = this.filters.readStatus === status ? 'all' : status;
+      this.filters.readStatus =
+        this.filters.readStatus === status ? 'all' : status;
       this.$nextTick(() => {
         const bookcase = document.getElementById('bookcase');
         if (bookcase) {
@@ -786,7 +857,11 @@ function createBookshelfApp() {
       }
 
       const largeUrl = await probeCandidatesWithRetry(book.coverLargeUrls, 2);
-      if (token !== modalProbeToken || !this.selectedBook || this.selectedBook.id !== book.id) {
+      if (
+        token !== modalProbeToken ||
+        !this.selectedBook ||
+        this.selectedBook.id !== book.id
+      ) {
         return;
       }
 
@@ -804,13 +879,19 @@ function createBookshelfApp() {
 
       if (book.description) {
         this.descriptionData = cleanDescription(book.description);
-        this.descriptionStatus = this.descriptionData.shortText ? 'loaded' : 'empty';
+        this.descriptionStatus = this.descriptionData.shortText
+          ? 'loaded'
+          : 'empty';
         return;
       }
 
       const cacheKey = book.workKey || book.isbn;
       if (!cacheKey) {
-        this.descriptionData = { shortText: '', fullText: '', isTruncated: false };
+        this.descriptionData = {
+          shortText: '',
+          fullText: '',
+          isTruncated: false,
+        };
         this.descriptionStatus = 'empty';
         return;
       }
@@ -823,13 +904,19 @@ function createBookshelfApp() {
       }
 
       this.descriptionStatus = 'loading';
-      this.descriptionData = { shortText: '', fullText: '', isTruncated: false };
+      this.descriptionData = {
+        shortText: '',
+        fullText: '',
+        isTruncated: false,
+      };
 
       try {
         let rawDescription = '';
 
         if (book.workKey) {
-          const workResponse = await fetch(`https://openlibrary.org${book.workKey}.json`);
+          const workResponse = await fetch(
+            `https://openlibrary.org${book.workKey}.json`,
+          );
           if (workResponse.ok) {
             const workData = await workResponse.json();
             rawDescription = workData?.description || '';
@@ -845,7 +932,9 @@ function createBookshelfApp() {
             const details = payload?.[bibKey]?.details;
             rawDescription = details?.description || '';
             if (!rawDescription && details?.works?.[0]?.key) {
-              const workResponse = await fetch(`https://openlibrary.org${details.works[0].key}.json`);
+              const workResponse = await fetch(
+                `https://openlibrary.org${details.works[0].key}.json`,
+              );
               if (workResponse.ok) {
                 const workData = await workResponse.json();
                 rawDescription = workData?.description || '';
@@ -880,7 +969,8 @@ function createBookshelfApp() {
     },
 
     stepBook(delta) {
-      const list = this.activeBookList.length > 0 ? this.activeBookList : this.books;
+      const list =
+        this.activeBookList.length > 0 ? this.activeBookList : this.books;
       if (!this.selectedBook || list.length === 0) return;
       const currentIdx = list.findIndex((b) => b.id === this.selectedBook.id);
       const startIdx = currentIdx === -1 ? 0 : currentIdx;
@@ -893,11 +983,14 @@ function createBookshelfApp() {
     },
 
     pickRandomBook() {
-      const pool = this.activeBookList.length > 0 ? this.activeBookList : this.books;
+      const pool =
+        this.activeBookList.length > 0 ? this.activeBookList : this.books;
       if (pool.length === 0) return;
       const unreadPool = pool.filter((b) => !b.read && b.status !== 'READING');
       const candidates =
-        this.activeView === 'shelf' && unreadPool.length > 0 && this.filters.readStatus === 'all'
+        this.activeView === 'shelf' &&
+        unreadPool.length > 0 &&
+        this.filters.readStatus === 'all'
           ? unreadPool
           : pool;
       const choice = candidates[Math.floor(Math.random() * candidates.length)];
@@ -940,16 +1033,16 @@ function createBookshelfApp() {
       return {
         'is-author-start': !item.sameAuthorPrev && item.sameAuthorNext,
         'is-author-mid': item.sameAuthorPrev && item.sameAuthorNext,
-        'is-author-end': item.sameAuthorPrev && !item.sameAuthorNext
+        'is-author-end': item.sameAuthorPrev && !item.sameAuthorNext,
       };
     },
 
     coverBtnClasses(book) {
       return {
         'is-pulling': this.pullingBookId === book.id,
-        'is-selected': this.selectedBook && this.selectedBook.id === book.id
+        'is-selected': this.selectedBook && this.selectedBook.id === book.id,
       };
-    }
+    },
   };
 }
 
